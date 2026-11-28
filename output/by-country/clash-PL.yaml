@@ -4,47 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 24110K 🇨🇳 - NEKO
-  server: 201.58.178.207
-  port: 443
+- name: 🇵🇱 波兰 (Poland) 01 ⚠S2424K ⚠P - NEKO
+  server: 217.30.10.44
+  port: 9062
   udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
-    short-id: fd417540c0fab072
-  servername: lesson2.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 02 24883K 🇨🇳 - NEKO
-  server: 201.58.178.197
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
-    short-id: 0df067145606c0b0
-  servername: lesson4.schoolpizorbz.xyz
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 03 24934K 🇨🇳 - NEKO
-  server: 201.58.178.236
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
-    short-id: d14566fcec627162
-  servername: lesson1.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 04 25877K 🇨🇳 - NEKO
-  server: 177.202.76.30
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 (Poland) 02 12747K 🇨🇳 - NEKO
+  server: lesson14.schoolpizorbz.xyz
   port: 443
   udp: true
   type: vless
@@ -56,7 +24,7 @@ proxies:
     short-id: d52f9a703c9bf2d9
   servername: lesson14.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 05 24330K 🇨🇳 - NEKO
+- name: 🇵🇱 波兰 (Poland) 03 448K 🇨🇳 - NEKO
   server: 48.102.174.147
   port: 443
   udp: true
@@ -69,69 +37,21 @@ proxies:
     short-id: 4e1a1a1c3d18869e
   servername: lesson15.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 06 3981K 🇨🇳 - NEKO
-  server: 82.118.20.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: ba373a70-295f-482d-a471-8bc17b54e23b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ
-    short-id: 27350908de933e09
-  servername: lanternbay.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 07 8120K 🇨🇳 - NEKO
-  server: 144.31.3.148
-  port: 443
-  udp: true
-  type: hysteria2
-  password: b1490307-d693-4392-8f32-a3f7cc139202
-  sni: headerruntime.bezl-self.co.uk
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 08 9133K ⚠P - NEKO
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 09 9693K 🇨🇳 - NEKO
-  server: kiosklist.comparecarprices.org
-  port: 443
-  udp: true
-  type: hysteria2
-  password: b1490307-d693-4392-8f32-a3f7cc139202
-  sni: kiosklist.comparecarprices.org
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 24110K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 24883K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 24934K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 04 25877K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 05 24330K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 06 3981K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 07 8120K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 08 9133K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 09 9693K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 01 ⚠S2424K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 02 12747K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 448K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 24110K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 24883K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 24934K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 04 25877K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 05 24330K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 06 3981K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 07 8120K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 08 9133K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 09 9693K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 01 ⚠S2424K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 02 12747K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 448K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

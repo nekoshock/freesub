@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 6099K ⚠P - NEKO
-  server: 2.26.204.46
-  port: 31001
+- name: 🇭🇰 中国香港 (Hong Kong) 01 12978K 🇨🇳 - NEKO
+  server: jp2game.xyy123.win
+  port: 443
   udp: true
   type: vless
-  uuid: 12a4f736-2238-49ee-831f-5516f15cc951
+  uuid: 330a570e-c0ba-4a9d-8e37-d20540cc8eaa
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: lzpIiMqHXas_qayw-HvrySb78FNkVroBOqniwqPXPzY
-    short-id: 39793bc4708abbbb
-  servername: mensura.cdn-apple.com
-  client-fingerprint: firefox
+    public-key: KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4
+    short-id: 6a3c0a718181
+  servername: stg.nvbugspro.nvidia.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 6099K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 12978K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 6099K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 12978K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

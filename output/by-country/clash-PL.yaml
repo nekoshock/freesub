@@ -4,33 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 14916K 🇨🇳 - NEKO
-  server: 177.202.76.30
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
-    short-id: d52f9a703c9bf2d9
-  servername: lesson14.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 02 16371K 🇨🇳 - NEKO
-  server: 201.58.178.236
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
-    short-id: d14566fcec627162
-  servername: lesson1.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 03 13939K 🇨🇳 - NEKO
+- name: 🇵🇱 波兰 (Poland) 01 9345K 🇨🇳 - NEKO
   server: 201.58.178.197
   port: 443
   udp: true
@@ -43,7 +17,20 @@ proxies:
     short-id: 0df067145606c0b0
   servername: lesson4.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 04 13393K 🇨🇳 - NEKO
+- name: 🇵🇱 波兰 (Poland) 02 10608K 🇨🇳 - NEKO
+  server: 201.58.178.236
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: d14566fcec627162
+  servername: lesson1.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 03 8797K 🇨🇳 - NEKO
   server: 201.58.178.207
   port: 443
   udp: true
@@ -56,7 +43,20 @@ proxies:
     short-id: fd417540c0fab072
   servername: lesson2.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 05 13314K 🇨🇳 - NEKO
+- name: 🇵🇱 波兰 (Poland) 04 8770K 🇨🇳 - NEKO
+  server: 177.202.76.30
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
+    short-id: d52f9a703c9bf2d9
+  servername: lesson14.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 05 8554K 🇨🇳 - NEKO
   server: 48.102.174.147
   port: 443
   udp: true
@@ -69,40 +69,25 @@ proxies:
     short-id: 4e1a1a1c3d18869e
   servername: lesson15.schoolpizorbz.xyz
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 06 14817K 🇨🇳 - NEKO
-  server: pl2r-a.hpdata.click
-  port: 443
-  udp: true
-  type: vless
-  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg
-    short-id: b41a7f2ce963d81a
-  servername: wargaming.net
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 14916K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 16371K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 13939K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 04 13393K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 05 13314K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 06 14817K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 01 9345K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 10608K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 8797K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 04 8770K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 05 8554K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 14916K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 16371K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 13939K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 04 13393K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 05 13314K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 06 14817K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 01 9345K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 10608K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 8797K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 04 8770K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 05 8554K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

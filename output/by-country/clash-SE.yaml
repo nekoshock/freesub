@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇪 瑞典 (Sweden) 01 26341K ⚠P - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 01 12784K ⚠P - NEKO
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -17,25 +17,14 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 02 13053K ⚠P - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 02 8772K ⚠P - NEKO
   server: 138.199.55.243
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 03 13825K ⚠P - NEKO
-  server: 138.199.55.230
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 04 14483K ⚠P - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 03 10474K ⚠P - NEKO
   server: 62.93.166.184
   port: 1270
   udp: true
@@ -46,23 +35,44 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 04 10272K ⚠P - NEKO
+  server: 138.199.55.230
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 05 3382K ⚠P⚠U - NEKO
+  server: 213.165.32.210
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: 6345ee32-7b62-4584-902d-07cfe588a02e
+  sni: se-213-165-32-210.sslip.io
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇪 瑞典 (Sweden) 01 26341K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 02 13053K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 03 13825K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 04 14483K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 01 12784K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 02 8772K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 03 10474K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 04 10272K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 05 3382K ⚠P⚠U - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪 瑞典 (Sweden) 01 26341K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 02 13053K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 03 13825K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 04 14483K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 01 12784K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 02 8772K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 03 10474K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 04 10272K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 05 3382K ⚠P⚠U - NEKO
 rules:
 - MATCH,PROXIES

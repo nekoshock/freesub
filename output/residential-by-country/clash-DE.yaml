@@ -4,24 +4,33 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (移动家宽) 13403K ⚠L20% 🇨🇳 - NEKO
-  server: 8.209.80.17
+- name: 🇩🇪 德国 (Germany) 01 (移动家宽) 18341K 🇨🇳 - NEKO
+  server: 18.175.44.176
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇩🇪 德国 (Germany) 02 (移动家宽) 16530K 🇨🇳 - NEKO
+  server: 18.132.195.197
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (移动家宽) 13403K ⚠L20% 🇨🇳 - NEKO
+  - 🇩🇪 德国 (Germany) 01 (移动家宽) 18341K 🇨🇳 - NEKO
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) 16530K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (移动家宽) 13403K ⚠L20% 🇨🇳 - NEKO
+  - 🇩🇪 德国 (Germany) 01 (移动家宽) 18341K 🇨🇳 - NEKO
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) 16530K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

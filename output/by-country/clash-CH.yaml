@@ -4,14 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇭 瑞士 (Switzerland) 01 9582K ⚠P - NEKO
+- name: 🇨🇭 瑞士 (Switzerland) 01 10529K ⚠P - NEKO
   server: 23.166.88.189
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 02 8414K 🇨🇳 - NEKO
+- name: 🇨🇭 瑞士 (Switzerland) 02 10162K ⚠P - NEKO
+  server: 186.190.215.251
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 03 10068K ⚠P - NEKO
+  server: 23.166.88.127
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 04 11255K 🇨🇳 - NEKO
   server: 208.69.78.217
   port: 2053
   udp: true
@@ -23,32 +37,32 @@ proxies:
     short-id: e5bf7369f94cab43
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇨🇭 瑞士 (Switzerland) 03 11051K ⚠P - NEKO
-  server: 186.190.215.4
-  port: 1270
+- name: 🇨🇭 瑞士 (Switzerland) 05 504K ⚠P - NEKO
+  server: 79.127.184.104
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇭 瑞士 (Switzerland) 01 9582K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 02 8414K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 03 11051K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 01 10529K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 02 10162K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 03 10068K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 04 11255K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 05 504K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇭 瑞士 (Switzerland) 01 9582K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 02 8414K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 03 11051K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 01 10529K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 02 10162K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 03 10068K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 04 11255K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 05 504K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

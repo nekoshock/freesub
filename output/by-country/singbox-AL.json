@@ -1,0 +1,43 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "hysteria2",
+      "tag": "🇦🇱 AL 01 5423K ⚠P⚠U - NEKO",
+      "server": "31.59.74.181",
+      "server_port": 31443,
+      "password": "0beec9ba-b59c-506d-ab9f-6a408cbc8972",
+      "tls": {
+        "enabled": true,
+        "server_name": "tia.kunisosi.bid",
+        "insecure": false
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇦🇱 AL 01 5423K ⚠P⚠U - NEKO"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇦🇱 AL 01 5423K ⚠P⚠U - NEKO"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

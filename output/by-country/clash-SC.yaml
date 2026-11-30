@@ -1,0 +1,63 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇸🇨 塞舌尔 (Seychelles) 01 8186K 🇨🇳 - NEKO
+  server: 45.145.56.39
+  port: 443
+  udp: true
+  type: vless
+  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
+  tls: true
+  servername: de.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 25354K 🇨🇳 - NEKO
+  server: 185.126.67.30
+  port: 443
+  udp: true
+  type: vless
+  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
+  tls: true
+  servername: de4.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 600K 🇨🇳 - NEKO
+  server: 193.41.86.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
+  tls: true
+  servername: 193.41.86.1
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇸🇨 塞舌尔 (Seychelles) 01 8186K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 02 25354K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 03 600K 🇨🇳 - NEKO
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇸🇨 塞舌尔 (Seychelles) 01 8186K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 02 25354K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 03 600K 🇨🇳 - NEKO
+rules:
+- MATCH,PROXIES

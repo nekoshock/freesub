@@ -1,0 +1,98 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 8186K 🇨🇳 - NEKO",
+      "server": "45.145.56.39",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "de.omgcloud.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 25354K 🇨🇳 - NEKO",
+      "server": "185.126.67.30",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "de4.omgcloud.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 600K 🇨🇳 - NEKO",
+      "server": "193.41.86.1",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "193.41.86.1",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇸🇨 塞舌尔 (Seychelles) 01 8186K 🇨🇳 - NEKO",
+        "🇸🇨 塞舌尔 (Seychelles) 02 25354K 🇨🇳 - NEKO",
+        "🇸🇨 塞舌尔 (Seychelles) 03 600K 🇨🇳 - NEKO"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇸🇨 塞舌尔 (Seychelles) 01 8186K 🇨🇳 - NEKO",
+        "🇸🇨 塞舌尔 (Seychelles) 02 25354K 🇨🇳 - NEKO",
+        "🇸🇨 塞舌尔 (Seychelles) 03 600K 🇨🇳 - NEKO"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

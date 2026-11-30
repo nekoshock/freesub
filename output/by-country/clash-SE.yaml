@@ -4,7 +4,27 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇪 瑞典 (Sweden) 01 12922K ⚠P - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 01 25749K 🇨🇳 - NEKO
+  server: 144.31.179.240
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 87438aed-8cb5-4542-95e3-42b0d7fbb8ef
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649
+  servername: www.samsung.com
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 02 31075K ⚠P - NEKO
+  server: 13.49.210.251
+  port: 2088
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: bxT/Ep9yGAuxzL3/E8J8iM+poJ02g618I0nef8TbMjI=:eIVbxnNerPW2hTw24XikoGUlVFaFj0XYLAWaBnThcgI=
+- name: 🇸🇪 瑞典 (Sweden) 03 60448K ⚠P - NEKO
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -13,18 +33,30 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 02 9176K ⚠P - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 04 14856K 🇨🇳 - NEKO
+  server: 201.24.122.43
+  port: 443
+  udp: true
+  type: vless
+  uuid: d67f39d6-0838-029a-b945-bbae3335e332
+  tls: true
+  servername: gr.convexia.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇸🇪 瑞典 (Sweden) 05 7405K ⚠P - NEKO
   server: 138.199.55.243
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 03 9248K ⚠P - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 06 8751K ⚠P - NEKO
   server: 62.93.166.184
   port: 1270
   udp: true
@@ -35,7 +67,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 04 10590K ⚠P - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 07 5584K ⚠P - NEKO
   server: 138.199.55.230
   port: 1270
   udp: true
@@ -51,18 +83,24 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇸🇪 瑞典 (Sweden) 01 12922K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 02 9176K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 03 9248K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 04 10590K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 01 25749K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 02 31075K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 03 60448K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 04 14856K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 05 7405K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 06 8751K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 07 5584K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪 瑞典 (Sweden) 01 12922K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 02 9176K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 03 9248K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 04 10590K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 01 25749K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 02 31075K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 03 60448K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 04 14856K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 05 7405K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 06 8751K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 07 5584K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,26 +4,84 @@
   },
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 01 6101K 🇨🇳 - NEKO",
+      "server": "185.67.126.88",
+      "server_port": 443,
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "tls": {
+        "enabled": true,
+        "server_name": "kuruish.org",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 02 5808K 🇨🇳 - NEKO",
+      "server": "178.212.35.198",
+      "server_port": 443,
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
+        }
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇮🇳 印度 (India) 01 4424K ⚠P - NEKO",
+      "tag": "🇮🇳 印度 (India) 03 4963K ⚠P - NEKO",
       "server": "64.227.160.216",
       "server_port": 12502,
       "method": "aes-128-gcm",
       "password": "Kjg1G8DFYQoxLm0wrHKjZQunu1J6ryoH"
     },
     {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 04 6485K ⚠P - NEKO",
+      "server": "194.61.31.126",
+      "server_port": 2053,
+      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
+          "short_id": "83877c9bc8b1934e"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇳 印度 (India) 01 4424K ⚠P - NEKO"
+        "🇮🇳 印度 (India) 01 6101K 🇨🇳 - NEKO",
+        "🇮🇳 印度 (India) 02 5808K 🇨🇳 - NEKO",
+        "🇮🇳 印度 (India) 03 4963K ⚠P - NEKO",
+        "🇮🇳 印度 (India) 04 6485K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇳 印度 (India) 01 4424K ⚠P - NEKO"
+        "🇮🇳 印度 (India) 01 6101K 🇨🇳 - NEKO",
+        "🇮🇳 印度 (India) 02 5808K 🇨🇳 - NEKO",
+        "🇮🇳 印度 (India) 03 4963K ⚠P - NEKO",
+        "🇮🇳 印度 (India) 04 6485K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

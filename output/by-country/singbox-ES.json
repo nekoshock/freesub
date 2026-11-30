@@ -4,24 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 01 8212K ⚠P - NEKO",
-      "server": "5.188.181.201",
-      "server_port": 9019,
-      "method": "aes-256-cfb",
-      "password": "GA9KzeEgvfxNrgmM"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 02 8217K ⚠P - NEKO",
-      "server": "5.188.181.201",
-      "server_port": 9030,
-      "method": "aes-256-cfb",
-      "password": "GeregetR8cvQHzYr"
-    },
-    {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 03 ⚠S42415K 🇨🇳 - NEKO",
+      "tag": "🇪🇸 西班牙 (Spain) 01 8468K 🇨🇳 - NEKO",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -30,7 +14,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -40,62 +24,100 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇪🇸 西班牙 (Spain) 02 9193K ⚠P - NEKO",
+      "server": "213.182.201.136",
+      "server_port": 3090,
+      "uuid": "97a70fd1-6a78-4671-a0e2-736f7f82e6bf",
+      "transport": {
+        "type": "grpc",
+        "service_name": "vless"
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 04 ⚠S6755K - NEKO",
+      "tag": "🇪🇸 西班牙 (Spain) 03 7792K 🇨🇳 - NEKO",
       "server": "108.181.121.178",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "WSyL4XTwNsdv"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 05 6290K ⚠P - NEKO",
-      "server": "5.188.181.201",
-      "server_port": 9027,
-      "method": "aes-256-cfb",
-      "password": "EXN3S3eQpjE7EJu8"
+      "type": "vless",
+      "tag": "🇪🇸 西班牙 (Spain) 04 6010K 🇨🇳 - NEKO",
+      "server": "194.58.60.228",
+      "server_port": 443,
+      "uuid": "bbbee51e-021e-4e65-ba03-bf7de175116f",
+      "tls": {
+        "enabled": true,
+        "server_name": "node43.lmdscdn.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA",
+          "short_id": "c5548af15927b698"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "livestreamcontent"
+      }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 06 ⚠S6702K - NEKO",
+      "tag": "🇪🇸 西班牙 (Spain) 05 ⚠S8844K - NEKO",
       "server": "108.181.121.170",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "qItG8SueYQcP"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 07 10053K ⚠P - NEKO",
-      "server": "108.181.71.154",
-      "server_port": 15996,
-      "method": "aes-128-gcm",
-      "password": "9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB"
+      "type": "vless",
+      "tag": "🇪🇸 西班牙 (Spain) 06 306K 🇨🇳 - NEKO",
+      "server": "7aa271t.es9.h1clayd.click",
+      "server_port": 443,
+      "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "7aa271t.es9.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE",
+          "short_id": "42426c882c5fcd41"
+        }
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇸 西班牙 (Spain) 01 8212K ⚠P - NEKO",
-        "🇪🇸 西班牙 (Spain) 02 8217K ⚠P - NEKO",
-        "🇪🇸 西班牙 (Spain) 03 ⚠S42415K 🇨🇳 - NEKO",
-        "🇪🇸 西班牙 (Spain) 04 ⚠S6755K - NEKO",
-        "🇪🇸 西班牙 (Spain) 05 6290K ⚠P - NEKO",
-        "🇪🇸 西班牙 (Spain) 06 ⚠S6702K - NEKO",
-        "🇪🇸 西班牙 (Spain) 07 10053K ⚠P - NEKO"
+        "🇪🇸 西班牙 (Spain) 01 8468K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 02 9193K ⚠P - NEKO",
+        "🇪🇸 西班牙 (Spain) 03 7792K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 04 6010K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 05 ⚠S8844K - NEKO",
+        "🇪🇸 西班牙 (Spain) 06 306K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇸 西班牙 (Spain) 01 8212K ⚠P - NEKO",
-        "🇪🇸 西班牙 (Spain) 02 8217K ⚠P - NEKO",
-        "🇪🇸 西班牙 (Spain) 03 ⚠S42415K 🇨🇳 - NEKO",
-        "🇪🇸 西班牙 (Spain) 04 ⚠S6755K - NEKO",
-        "🇪🇸 西班牙 (Spain) 05 6290K ⚠P - NEKO",
-        "🇪🇸 西班牙 (Spain) 06 ⚠S6702K - NEKO",
-        "🇪🇸 西班牙 (Spain) 07 10053K ⚠P - NEKO"
+        "🇪🇸 西班牙 (Spain) 01 8468K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 02 9193K ⚠P - NEKO",
+        "🇪🇸 西班牙 (Spain) 03 7792K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 04 6010K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 05 ⚠S8844K - NEKO",
+        "🇪🇸 西班牙 (Spain) 06 306K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

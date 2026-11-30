@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇹 意大利 (Italy) 01 9967K 🇨🇳 - NEKO
+- name: 🇮🇹 意大利 (Italy) 01 23078K 🇨🇳 - NEKO
   server: 82.118.16.189
   port: 443
   udp: true
@@ -17,28 +17,19 @@ proxies:
     short-id: 1e9a49dd374c1191
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 02 11566K ⚠P - NEKO
-  server: 202.50.253.45
-  port: 19999
+- name: 🇮🇹 意大利 (Italy) 02 24302K 🇨🇳 - NEKO
+  server: 57.131.38.163
+  port: 2053
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 03 32568K ⚠P - NEKO
-  server: 202.50.253.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 04 9244K ⚠P - NEKO
-  server: 185.164.175.81
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 05 11241K 🇨🇳 - NEKO
+  type: vless
+  uuid: 06184d34-c8c0-403b-9df7-f5cbd865650f
+  tls: true
+  reality-opts:
+    public-key: r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI
+    short-id: 26add55edd7d1e11
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇮🇹 意大利 (Italy) 03 28907K 🇨🇳 - NEKO
   server: 217.60.57.76
   port: 8443
   udp: true
@@ -51,8 +42,49 @@ proxies:
     short-id: c41e35299956dfb4
   servername: glyphs.larchstatic.com
   client-fingerprint: ''
-- name: 🇮🇹 意大利 (Italy) 06 10014K ⚠P - NEKO
+- name: 🇮🇹 意大利 (Italy) 04 34861K ⚠P - NEKO
   server: 202.50.253.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 05 23530K ⚠P - NEKO
+  server: 202.50.253.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 06 23139K ⚠P - NEKO
+  server: 202.50.253.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 07 23319K ⚠P - NEKO
+  server: 202.50.253.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 08 7441K 🇨🇳 - NEKO
+  server: 168.113.143.31
+  port: 443
+  udp: true
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+  servername: glyphs.larchstatic.com
+  client-fingerprint: safari
+- name: 🇮🇹 意大利 (Italy) 09 23142K ⚠P - NEKO
+  server: 202.50.253.36
   port: 19999
   udp: true
   type: ss
@@ -63,22 +95,28 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇹 意大利 (Italy) 01 9967K 🇨🇳 - NEKO
-  - 🇮🇹 意大利 (Italy) 02 11566K ⚠P - NEKO
-  - 🇮🇹 意大利 (Italy) 03 32568K ⚠P - NEKO
-  - 🇮🇹 意大利 (Italy) 04 9244K ⚠P - NEKO
-  - 🇮🇹 意大利 (Italy) 05 11241K 🇨🇳 - NEKO
-  - 🇮🇹 意大利 (Italy) 06 10014K ⚠P - NEKO
+  - 🇮🇹 意大利 (Italy) 01 23078K 🇨🇳 - NEKO
+  - 🇮🇹 意大利 (Italy) 02 24302K 🇨🇳 - NEKO
+  - 🇮🇹 意大利 (Italy) 03 28907K 🇨🇳 - NEKO
+  - 🇮🇹 意大利 (Italy) 04 34861K ⚠P - NEKO
+  - 🇮🇹 意大利 (Italy) 05 23530K ⚠P - NEKO
+  - 🇮🇹 意大利 (Italy) 06 23139K ⚠P - NEKO
+  - 🇮🇹 意大利 (Italy) 07 23319K ⚠P - NEKO
+  - 🇮🇹 意大利 (Italy) 08 7441K 🇨🇳 - NEKO
+  - 🇮🇹 意大利 (Italy) 09 23142K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇹 意大利 (Italy) 01 9967K 🇨🇳 - NEKO
-  - 🇮🇹 意大利 (Italy) 02 11566K ⚠P - NEKO
-  - 🇮🇹 意大利 (Italy) 03 32568K ⚠P - NEKO
-  - 🇮🇹 意大利 (Italy) 04 9244K ⚠P - NEKO
-  - 🇮🇹 意大利 (Italy) 05 11241K 🇨🇳 - NEKO
-  - 🇮🇹 意大利 (Italy) 06 10014K ⚠P - NEKO
+  - 🇮🇹 意大利 (Italy) 01 23078K 🇨🇳 - NEKO
+  - 🇮🇹 意大利 (Italy) 02 24302K 🇨🇳 - NEKO
+  - 🇮🇹 意大利 (Italy) 03 28907K 🇨🇳 - NEKO
+  - 🇮🇹 意大利 (Italy) 04 34861K ⚠P - NEKO
+  - 🇮🇹 意大利 (Italy) 05 23530K ⚠P - NEKO
+  - 🇮🇹 意大利 (Italy) 06 23139K ⚠P - NEKO
+  - 🇮🇹 意大利 (Italy) 07 23319K ⚠P - NEKO
+  - 🇮🇹 意大利 (Italy) 08 7441K 🇨🇳 - NEKO
+  - 🇮🇹 意大利 (Italy) 09 23142K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

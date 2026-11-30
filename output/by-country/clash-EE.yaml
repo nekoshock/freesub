@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01 9510K 🇨🇳 - NEKO
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 16471K 🇨🇳 - NEKO
   server: 31.58.212.76
   port: 8443
   udp: true
@@ -16,62 +16,18 @@ proxies:
     public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
     short-id: 8c5d1aac44870976
   servername: frames.larchstatic.com
-  client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 10198K 🇨🇳 - NEKO
-  server: 82.202.182.12
-  port: 5269
-  udp: true
-  type: vless
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  tls: true
-  reality-opts:
-    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
-    short-id: 9473acb8aaf08627
-  servername: max.ru
-  client-fingerprint: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 8141K 🇨🇳 - NEKO
-  server: 82.202.182.32
-  port: 5269
-  udp: true
-  type: vless
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  tls: true
-  reality-opts:
-    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
-    short-id: 4b198dc3bfffb7af
-  servername: max.ru
-  client-fingerprint: qq
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 4620K 🇨🇳 - NEKO
-  server: 5.42.121.114
-  port: 8881
-  udp: true
-  type: vless
-  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-  tls: true
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-  servername: dl.google.com
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 9510K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 10198K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 8141K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 4620K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 16471K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 9510K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 10198K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 8141K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 4620K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 16471K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

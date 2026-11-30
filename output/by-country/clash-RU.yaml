@@ -4,22 +4,52 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 5575K ⚠P - NEKO
+- name: 🇷🇺 俄罗斯 (Russia) 01 16278K 🇨🇳 - NEKO
+  server: vps3.nemnogogo.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
+  servername: vps3.nemnogogo.com
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 🇷🇺 俄罗斯 (Russia) 02 6165K 🇨🇳 - NEKO
+  server: 147.45.175.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xssite.webredirect.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-ru
+- name: 🇷🇺 俄罗斯 (Russia) 03 7872K ⚠P - NEKO
   server: 194.87.69.12
   port: 18443
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
-- name: 🇷🇺 俄罗斯 (Russia) 02 3517K ⚠U⚠C - NEKO
-  server: 136.148.83.69
+- name: 🇷🇺 俄罗斯 (Russia) 04 14434K 🇨🇳 - NEKO
+  server: 5.23.53.44
   port: 443
   udp: true
-  type: hysteria2
-  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
-  sni: szqbx-ru-77dc.my-fade.cloud
+  type: vless
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  tls: true
+  servername: baza221.wba-pn.ru
   skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 (Russia) 03 12441K 🇨🇳 - NEKO
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇷🇺 俄罗斯 (Russia) 05 11179K 🇨🇳 - NEKO
   server: 201.34.129.176
   port: 443
   udp: true
@@ -28,44 +58,10 @@ proxies:
   tls: true
   servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
   skip-cert-verify: false
-  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 04 11612K 🇨🇳 - NEKO
-  server: 201.51.12.98
-  port: 443
-  udp: true
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  tls: true
-  servername: vps3.nemnogogo.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇷🇺 俄罗斯 (Russia) 05 217K ⚠P - NEKO
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
-- name: 🇷🇺 俄罗斯 (Russia) 06 4450K 🇨🇳 - NEKO
-  server: 83.141.70.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
-    short-id: 8b8dd8a1c0c468d3
-  servername: ch.primarymaster.online
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 07 12305K ⚠P - NEKO
+- name: 🇷🇺 俄罗斯 (Russia) 06 9022K ⚠P - NEKO
   server: 201.34.129.176
   port: 8443
   udp: true
@@ -74,64 +70,91 @@ proxies:
   tls: true
   servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: ios
   network: grpc
   grpc-opts:
     grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 08 8858K 🇨🇳 - NEKO
-  server: 147.45.175.81
-  port: 443
+- name: 🇷🇺 俄罗斯 (Russia) 07 1190K ⚠P - NEKO
+  server: 159.194.197.39
+  port: 8443
   udp: true
   type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: f292f543-0e0c-4e36-9b38-970c50dac445
   tls: true
-  servername: xsru2.freeddns.org
+  servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
   skip-cert-verify: false
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 09 8898K 🇨🇳 - NEKO
-  server: 201.51.11.65
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 08 11174K 🇨🇳 - NEKO
+  server: 159.194.229.179
   port: 443
   udp: true
   type: vless
-  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
+  uuid: de541dcc-653b-42a9-9609-ce3646cb81d1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8
-  servername: absolute-disaster.org
-  client-fingerprint: edge
+    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
+    short-id: '00000000'
+  servername: static.rutube.ru
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 09 516K 🇨🇳 - NEKO
+  server: 45.80.69.225
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 10 1673K 🇨🇳 - NEKO
+  server: 45.80.69.225
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 5575K ⚠P - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 3517K ⚠U⚠C - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 03 12441K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 04 11612K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 05 217K ⚠P - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 06 4450K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 07 12305K ⚠P - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 08 8858K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 09 8898K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 16278K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 6165K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 03 7872K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 04 14434K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 05 11179K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 06 9022K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 07 1190K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 08 11174K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 09 516K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 10 1673K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 5575K ⚠P - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 3517K ⚠U⚠C - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 03 12441K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 04 11612K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 05 217K ⚠P - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 06 4450K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 07 12305K ⚠P - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 08 8858K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 09 8898K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 16278K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 6165K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 03 7872K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 04 14434K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 05 11179K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 06 9022K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 07 1190K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 08 11174K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 09 516K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 10 1673K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

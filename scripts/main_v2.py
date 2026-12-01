@@ -141,6 +141,11 @@ SOURCE_URLS = [
     "https://raw.githack.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt",
     "https://raw.githubusercontent.com/wenxig/free-nodes-sub/refs/heads/main/data/sub.txt",
     "https://d.zrfme.com/vless-base64",
+    "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/base64.txt",
+    "https://d.zrfme.com/vless-base64",
+    "https://github.com/roosterkid/openproxylist/blob/main/V2RAY_BASE64.txt",
+    "https://raw.githubusercontent.com/hello-world-1989/cn-news/main/end-gfw-free",
+    "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_base64_Sub.txt",
 ]
 
 OUTPUT_DIR = "output"

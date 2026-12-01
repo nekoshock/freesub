@@ -4,43 +4,36 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 15478K 🇨🇳 - NEKO
-  server: aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com
+- name: 🇭🇰 中国香港 (Hong Kong) 01 5650K 🇨🇳 - NEKO
+  server: 91.199.84.134
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 02 6602K 🇨🇳 - NEKO
+  server: 116.48.34.227
   port: 443
   udp: true
   type: hysteria2
-  password: 526a1128-7487-11ee-9bca-f23c913c8d2b
-  sni: aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com
+  password: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
+  sni: 1749fd7b-tnlc00-u6l8xy-g43g.hk3.hyhuawei.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 02 4296K ⚠P - NEKO
-  server: b.g.o.3.4.u.2.e.d.hk05-ae5.entry.v51124-5.qpon
-  port: 1815
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
-- name: 🇭🇰 中国香港 (Hong Kong) 03 3658K ⚠P - NEKO
-  server: b.4.h.h.v.u.6.e.d.hk03-ae5.entry.v51124-5.qpon
-  port: 763
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 9d8f5e99-b5d6-33e3-9843-c6e1dbfd6558
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 15478K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 02 4296K ⚠P - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 03 3658K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 5650K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 02 6602K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 15478K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 02 4296K ⚠P - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 03 3658K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 5650K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 02 6602K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

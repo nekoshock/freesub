@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 01 6687K ⚠P - NEKO",
+      "tag": "🇦🇹 奥地利 (Austria) 01 12334K ⚠P - NEKO",
       "server": "82.110.60.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,7 +13,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 02 386K ⚠P - NEKO",
+      "tag": "🇦🇹 奥地利 (Austria) 02 289K ⚠P - NEKO",
       "server": "154.47.19.225",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -25,20 +25,37 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇦🇹 奥地利 (Austria) 03 14979K 🇨🇳 - NEKO",
+      "server": "ancient-haze-d203.vpnetwork3567.workers.dev",
+      "server_port": 443,
+      "uuid": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "tls": {
+        "enabled": true,
+        "server_name": "ancient-haze-d203.vpnetwork3567.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇹 奥地利 (Austria) 01 6687K ⚠P - NEKO",
-        "🇦🇹 奥地利 (Austria) 02 386K ⚠P - NEKO"
+        "🇦🇹 奥地利 (Austria) 01 12334K ⚠P - NEKO",
+        "🇦🇹 奥地利 (Austria) 02 289K ⚠P - NEKO",
+        "🇦🇹 奥地利 (Austria) 03 14979K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇹 奥地利 (Austria) 01 6687K ⚠P - NEKO",
-        "🇦🇹 奥地利 (Austria) 02 386K ⚠P - NEKO"
+        "🇦🇹 奥地利 (Austria) 01 12334K ⚠P - NEKO",
+        "🇦🇹 奥地利 (Austria) 02 289K ⚠P - NEKO",
+        "🇦🇹 奥地利 (Austria) 03 14979K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

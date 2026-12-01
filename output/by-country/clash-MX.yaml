@@ -4,7 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇽 墨西哥 (Mexico) 01 ⚠S11683K ⚠P - NEKO
+- name: 🇲🇽 墨西哥 (Mexico) 01 19283K 🇨🇳 - NEKO
+  server: 40.233.14.223
+  port: 61263
+  udp: true
+  type: vless
+  uuid: 5445f463-c444-47f7-aeb6-9800b6f89715
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇲🇽 墨西哥 (Mexico) 02 7377K ⚠P - NEKO
   server: 38.60.224.173
   port: 32153
   udp: true
@@ -17,12 +30,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇲🇽 墨西哥 (Mexico) 01 ⚠S11683K ⚠P - NEKO
+  - 🇲🇽 墨西哥 (Mexico) 01 19283K 🇨🇳 - NEKO
+  - 🇲🇽 墨西哥 (Mexico) 02 7377K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇽 墨西哥 (Mexico) 01 ⚠S11683K ⚠P - NEKO
+  - 🇲🇽 墨西哥 (Mexico) 01 19283K 🇨🇳 - NEKO
+  - 🇲🇽 墨西哥 (Mexico) 02 7377K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

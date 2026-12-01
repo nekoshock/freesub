@@ -4,40 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 4548K 🇨🇳 - NEKO
-  server: 138.16.200.248
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 14452K 🇨🇳 - NEKO
+  server: 185.99.96.81
   port: 443
   udp: true
   type: vless
-  uuid: 7961285d-ede4-4548-841f-65cb7ed37bf9
-  flow: xtls-rprx-vision
+  uuid: 3b97a1fb-c3c3-0002-82bf-0fb60af4f50e
   tls: true
-  reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: 305321c34191f1f3
-  servername: kz1.stich.my
-  client-fingerprint: ios
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 3332K 🇨🇳 - NEKO
-  server: n51.neproxy.net
-  port: 443
-  udp: true
-  type: hysteria2
-  password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k
-  sni: n51.neproxy.net
+  servername: edgequote.comparecarprices.org
   skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /media/ws/
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 4548K 🇨🇳 - NEKO
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 3332K 🇨🇳 - NEKO
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 14452K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 4548K 🇨🇳 - NEKO
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 3332K 🇨🇳 - NEKO
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 14452K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

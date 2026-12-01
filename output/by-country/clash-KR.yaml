@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 5461K ⚠P⚠U - NEKO
+- name: 🇰🇷 韩国 (South Korea) 01 5555K ⚠P⚠U - NEKO
   server: 193.122.106.29
   port: 20000
   udp: true
@@ -14,7 +14,20 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: C0DD7bgChaltqnh/T2az6ijM
-- name: 🇰🇷 韩国 (South Korea) 02 5388K ⚠P - NEKO
+- name: 🇰🇷 韩国 (South Korea) 02 9127K - NEKO
+  server: 132.145.80.230
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: none
+- name: 🇰🇷 韩国 (South Korea) 03 1785K ⚠P - NEKO
   server: 152.69.226.63
   port: 25555
   udp: true
@@ -25,19 +38,35 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 04 6980K ⚠P - NEKO
+  server: 151.245.106.49
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  tls: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  servername: www.cloudflare.com
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 5461K ⚠P⚠U - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 5388K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 5555K ⚠P⚠U - NEKO
+  - 🇰🇷 韩国 (South Korea) 02 9127K - NEKO
+  - 🇰🇷 韩国 (South Korea) 03 1785K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 04 6980K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 5461K ⚠P⚠U - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 5388K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 5555K ⚠P⚠U - NEKO
+  - 🇰🇷 韩国 (South Korea) 02 9127K - NEKO
+  - 🇰🇷 韩国 (South Korea) 03 1785K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 04 6980K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

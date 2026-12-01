@@ -4,26 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 905K ⚠P - NEKO
-  server: 156.245.236.104
-  port: 59317
+- name: 🇱🇰 斯里兰卡 (Sri Lanka) 01 6736K ⚠P - NEKO
+  server: 104.18.30.133
+  port: 8080
   udp: true
   type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
   ws-opts:
-    path: /adac6223
+    path: /
+    headers:
+      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 905K ⚠P - NEKO
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 01 6736K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 905K ⚠P - NEKO
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 01 6736K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,24 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大 (Canada) 01 8260K 🇨🇳 - NEKO
-  server: 134.195.198.163
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
-- name: 🇨🇦 加拿大 (Canada) 02 3114K 🇨🇳 - NEKO
-  server: 66.163.113.197
-  port: 443
-  udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 03 10570K 🇨🇳 - NEKO
+- name: 🇨🇦 加拿大 (Canada) 01 22047K 🇨🇳 - NEKO
   server: 66.70.179.198
   port: 2053
   udp: true
@@ -33,29 +16,14 @@ proxies:
     short-id: d9706edfd06bbdd1
   servername: www.google.com
   client-fingerprint: edge
-- name: 🇨🇦 加拿大 (Canada) 04 9544K ⚠P - NEKO
-  server: 134.195.196.211
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇨🇦 加拿大 (Canada) 05 2623K ⚠P - NEKO
-  server: 184.107.106.77
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇨🇦 加拿大 (Canada) 06 11540K ⚠P - NEKO
-  server: 54.39.96.233
-  port: 8080
+- name: 🇨🇦 加拿大 (Canada) 02 26217K 🇨🇳 - NEKO
+  server: 134.195.198.163
+  port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: gpw3chbi1bquce0s
-- name: 🇨🇦 加拿大 (Canada) 07 8362K ⚠P - NEKO
+  password: PmCqK98WqhSC
+- name: 🇨🇦 加拿大 (Canada) 03 ⚠S3290K ⚠P - NEKO
   server: 23.162.200.198
   port: 18000
   udp: true
@@ -63,38 +31,49 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-- name: 🇨🇦 加拿大 (Canada) 08 4550K ⚠P - NEKO
-  server: 85.155.226.232
-  port: 31
+- name: 🇨🇦 加拿大 (Canada) 04 ⚠S4225K ⚠P - NEKO
+  server: 134.195.196.211
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇦 加拿大 (Canada) 05 25659K ⚠P - NEKO
+  server: 54.39.96.233
+  port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+  password: gpw3chbi1bquce0s
+- name: 🇨🇦 加拿大 (Canada) 06 19911K ⚠L20% ⚠P⚠C - NEKO
+  server: 184.107.106.77
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇦 加拿大 (Canada) 01 8260K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 02 3114K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 03 10570K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 04 9544K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 05 2623K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 06 11540K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 07 8362K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 08 4550K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 01 22047K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 02 26217K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 03 ⚠S3290K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 04 ⚠S4225K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 05 25659K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 06 19911K ⚠L20% ⚠P⚠C - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 (Canada) 01 8260K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 02 3114K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 03 10570K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 04 9544K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 05 2623K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 06 11540K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 07 8362K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 08 4550K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 01 22047K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 02 26217K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 03 ⚠S3290K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 04 ⚠S4225K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 05 25659K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 06 19911K ⚠L20% ⚠P⚠C - NEKO
 rules:
 - MATCH,PROXIES

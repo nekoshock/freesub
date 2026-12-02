@@ -4,45 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇸 西班牙 (Spain) 01 12148K ⚠P - NEKO
-  server: 213.182.201.136
-  port: 3090
-  udp: true
-  type: vless
-  uuid: 97a70fd1-6a78-4671-a0e2-736f7f82e6bf
-  network: grpc
-  grpc-opts:
-    grpc-service-name: vless
-- name: 🇪🇸 西班牙 (Spain) 02 5826K - NEKO
-  server: 108.181.121.170
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 03 5807K - NEKO
-  server: 108.181.121.178
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 04 4316K 🇨🇳 - NEKO
-  server: 194.58.60.228
-  port: 443
-  udp: true
-  type: vless
-  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
-  tls: true
-  reality-opts:
-    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
-    short-id: c5548af15927b698
-  servername: node43.lmdscdn.ru
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: livestreamcontent
-- name: 🇪🇸 西班牙 (Spain) 05 12805K 🇨🇳 - NEKO
+- name: 🇪🇸 西班牙 (Spain) 01 8365K 🇨🇳 - NEKO
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -54,7 +16,7 @@ proxies:
     short-id: 385366c80310403d
   servername: www.apple.com
   client-fingerprint: random
-- name: 🇪🇸 西班牙 (Spain) 06 4595K 🇨🇳 - NEKO
+- name: 🇪🇸 西班牙 (Spain) 02 ⚠S3824K 🇨🇳 - NEKO
   server: 196.196.149.80
   port: 443
   udp: true
@@ -67,27 +29,60 @@ proxies:
     short-id: 42426c882c5fcd41
   servername: 7aa271t.es1.h1clayd.click
   client-fingerprint: random
+- name: 🇪🇸 西班牙 (Spain) 03 4701K ⚠P - NEKO
+  server: 5.188.181.201
+  port: 9027
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+- name: 🇪🇸 西班牙 (Spain) 04 ⚠S8351K - NEKO
+  server: 108.181.121.170
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇪🇸 西班牙 (Spain) 05 ⚠S8062K - NEKO
+  server: 108.181.121.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 06 2406K 🇨🇳 - NEKO
+  server: 196.242.3.9
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: 81aa48dc17a132ee
+  servername: c12d96t.es7.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇸 西班牙 (Spain) 01 12148K ⚠P - NEKO
-  - 🇪🇸 西班牙 (Spain) 02 5826K - NEKO
-  - 🇪🇸 西班牙 (Spain) 03 5807K - NEKO
-  - 🇪🇸 西班牙 (Spain) 04 4316K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 05 12805K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 06 4595K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 01 8365K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 02 ⚠S3824K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 03 4701K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 04 ⚠S8351K - NEKO
+  - 🇪🇸 西班牙 (Spain) 05 ⚠S8062K - NEKO
+  - 🇪🇸 西班牙 (Spain) 06 2406K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇸 西班牙 (Spain) 01 12148K ⚠P - NEKO
-  - 🇪🇸 西班牙 (Spain) 02 5826K - NEKO
-  - 🇪🇸 西班牙 (Spain) 03 5807K - NEKO
-  - 🇪🇸 西班牙 (Spain) 04 4316K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 05 12805K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 06 4595K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 01 8365K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 02 ⚠S3824K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 03 4701K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 04 ⚠S8351K - NEKO
+  - 🇪🇸 西班牙 (Spain) 05 ⚠S8062K - NEKO
+  - 🇪🇸 西班牙 (Spain) 06 2406K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

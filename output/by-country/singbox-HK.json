@@ -4,14 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 6075K 🇨🇳 - NEKO",
-      "server": "91.199.84.134",
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 3492K 🇨🇳 - NEKO",
+      "server": "3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com",
       "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "password": "9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9",
       "tls": {
         "enabled": true,
-        "server_name": "kuruish.org",
+        "server_name": "3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 4801K 🇨🇳 - NEKO",
+      "server": "e40c3fff-tpneo0-tqqtmn-6gn6.hk3.hyhuawei.com",
+      "server_port": 443,
+      "password": "c12f73f6-e8c7-11ed-9246-f23c9164ca5d",
+      "tls": {
+        "enabled": true,
+        "server_name": "e40c3fff-tpneo0-tqqtmn-6gn6.hk3.hyhuawei.com",
         "insecure": false
       }
     },
@@ -20,14 +32,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 6075K 🇨🇳 - NEKO"
+        "🇭🇰 中国香港 (Hong Kong) 01 3492K 🇨🇳 - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 02 4801K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 6075K 🇨🇳 - NEKO"
+        "🇭🇰 中国香港 (Hong Kong) 01 3492K 🇨🇳 - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 02 4801K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

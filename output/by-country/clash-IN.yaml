@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇳 印度 (India) 01 3847K 🇨🇳 - NEKO
-  server: india.fastdbn.com
+- name: 🇮🇳 印度 (India) 01 4889K 🇨🇳 - NEKO
+  server: 187.127.191.9
   port: 8443
   udp: true
   type: vless
@@ -18,42 +18,17 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ftp.debian.org
-- name: 🇮🇳 印度 (India) 02 4210K 🇨🇳 - NEKO
-  server: 178.212.35.198
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 03 5408K 🇨🇳 - NEKO
-  server: 185.67.126.88
-  port: 443
-  udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇳 印度 (India) 01 3847K 🇨🇳 - NEKO
-  - 🇮🇳 印度 (India) 02 4210K 🇨🇳 - NEKO
-  - 🇮🇳 印度 (India) 03 5408K 🇨🇳 - NEKO
+  - 🇮🇳 印度 (India) 01 4889K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇳 印度 (India) 01 3847K 🇨🇳 - NEKO
-  - 🇮🇳 印度 (India) 02 4210K 🇨🇳 - NEKO
-  - 🇮🇳 印度 (India) 03 5408K 🇨🇳 - NEKO
+  - 🇮🇳 印度 (India) 01 4889K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

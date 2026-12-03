@@ -4,29 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 236K ⚠P - NEKO",
-      "server": "156.245.236.104",
-      "server_port": 59317,
-      "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
-      "transport": {
-        "type": "ws",
-        "path": "/adac6223"
-      }
+      "type": "shadowsocks",
+      "tag": "🇪🇬 埃及 (Egypt) 01 7267K - NEKO",
+      "server": "38.54.59.102",
+      "server_port": 443,
+      "method": "aes-256-gcm",
+      "password": "pKEW8JPByTVTLtM"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 236K ⚠P - NEKO"
+        "🇪🇬 埃及 (Egypt) 01 7267K - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 236K ⚠P - NEKO"
+        "🇪🇬 埃及 (Egypt) 01 7267K - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

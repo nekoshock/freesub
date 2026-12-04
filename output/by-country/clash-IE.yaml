@@ -4,22 +4,22 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 爱尔兰 (Ireland) 01 9414K 🇨🇳 - NEKO
-  server: 34.253.72.154
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇮🇪 爱尔兰 (Ireland) 02 9488K 🇨🇳 - NEKO
+- name: 🇮🇪 爱尔兰 (Ireland) 01 13759K - NEKO
   server: 3.250.223.188
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇮🇪 爱尔兰 (Ireland) 03 9008K - NEKO
+- name: 🇮🇪 爱尔兰 (Ireland) 02 13058K - NEKO
   server: 34.240.234.237
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇮🇪 爱尔兰 (Ireland) 03 11496K 🇨🇳 - NEKO
+  server: 34.253.72.154
   port: 443
   udp: true
   type: ss
@@ -30,16 +30,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 爱尔兰 (Ireland) 01 9414K 🇨🇳 - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 02 9488K 🇨🇳 - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 03 9008K - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 01 13759K - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 02 13058K - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 03 11496K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 爱尔兰 (Ireland) 01 9414K 🇨🇳 - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 02 9488K 🇨🇳 - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 03 9008K - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 01 13759K - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 02 13058K - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 03 11496K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

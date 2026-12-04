@@ -4,24 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 4475K ⚠P - NEKO
-  server: tt.good2026.com
-  port: 12951
+- name: 🇰🇷 韩国 (South Korea) 01 7239K ⚠P - NEKO
+  server: 151.245.106.49
+  port: 2053
   udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: 2f0c7e37-2534-48dc-9615-d85ae800c41f
+  type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  tls: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  servername: www.cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 4475K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 7239K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 4475K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 7239K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

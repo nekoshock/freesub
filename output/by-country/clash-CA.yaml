@@ -4,29 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大 (Canada) 01 32563K 🇨🇳 - NEKO
+- name: 🇨🇦 加拿大 (Canada) 01 12936K 🇨🇳 - NEKO
   server: 134.195.198.163
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: PmCqK98WqhSC
-- name: 🇨🇦 加拿大 (Canada) 02 34514K ⚠P - NEKO
-  server: 54.39.96.233
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: gpw3chbi1bquce0s
-- name: 🇨🇦 加拿大 (Canada) 03 7469K ⚠P - NEKO
-  server: 23.162.200.198
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇨🇦 加拿大 (Canada) 04 8928K ⚠P - NEKO
+- name: 🇨🇦 加拿大 (Canada) 02 3904K ⚠P - NEKO
   server: 134.195.196.211
   port: 18000
   udp: true
@@ -34,23 +19,52 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
+- name: 🇨🇦 加拿大 (Canada) 03 12403K ⚠P - NEKO
+  server: 54.39.96.233
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: gpw3chbi1bquce0s
+- name: 🇨🇦 加拿大 (Canada) 04 8801K ⚠P - NEKO
+  server: 23.162.200.198
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇦 加拿大 (Canada) 05 5714K ⚠L20% ⚠P⚠C - NEKO
+  server: 103.106.229.177
+  port: 21003
+  udp: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: f3602a3a1cf928b7
+  servername: www.cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇦 加拿大 (Canada) 01 32563K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 02 34514K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 03 7469K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 04 8928K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 01 12936K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 02 3904K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 03 12403K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 04 8801K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 05 5714K ⚠L20% ⚠P⚠C - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 (Canada) 01 32563K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 02 34514K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 03 7469K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 04 8928K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 01 12936K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 02 3904K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 03 12403K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 04 8801K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 05 5714K ⚠L20% ⚠P⚠C - NEKO
 rules:
 - MATCH,PROXIES

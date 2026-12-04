@@ -4,35 +4,35 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) 13178K 🇨🇳 - NEKO
-  server: 12.217.32.106
-  port: 443
-  udp: true
-  type: trojan
-  password: 5DBEA857D0AAD6AF2D056DC38500E67E
-  sni: a7x2a06a22.boredgamings.xyz
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) 15428K 🇨🇳 - NEKO
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) 13262K 🇨🇳 - NEKO
   server: 203.198.86.142
   port: 443
   udp: true
   type: hysteria2
-  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
-  sni: 5d3edf35-tpneo0-tphvvu-gacy.nw4.hyhuawei.com
+  password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
+  sni: d1d96090-tpneo0-tsr0v9-4lg6.nw4.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) 3048K 🇨🇳 - NEKO
+  server: 119.236.249.180
+  port: 443
+  udp: true
+  type: hysteria2
+  password: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
+  sni: 5880eef0-tpsyo0-tr7ru7-141tv.hk3.hyhuawei.com
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) 13178K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) 15428K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) 13262K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) 3048K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) 13178K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) 15428K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) 13262K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) 3048K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

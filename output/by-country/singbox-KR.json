@@ -4,26 +4,38 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 01 4475K ⚠P - NEKO",
-      "server": "tt.good2026.com",
-      "server_port": 12951,
-      "method": "aes-128-gcm",
-      "password": "2f0c7e37-2534-48dc-9615-d85ae800c41f"
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 01 7239K ⚠P - NEKO",
+      "server": "151.245.106.49",
+      "server_port": 2053,
+      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY",
+          "short_id": "c78cf8492031bfb0"
+        }
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 4475K ⚠P - NEKO"
+        "🇰🇷 韩国 (South Korea) 01 7239K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 4475K ⚠P - NEKO"
+        "🇰🇷 韩国 (South Korea) 01 7239K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

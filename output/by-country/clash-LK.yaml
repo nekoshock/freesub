@@ -1,0 +1,44 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇰 斯里兰卡 (Sri Lanka) 01 5797K - NEKO
+  server: support.zoom.us
+  port: 80
+  udp: true
+  type: vless
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  network: ws
+  ws-opts:
+    path: /@Mr_crazy_Heart_Hacker
+    headers:
+      Host: lk-free.crazyhearthacker.store
+- name: 🇱🇰 斯里兰卡 (Sri Lanka) 02 7436K ⚠P - NEKO
+  server: 188.114.99.0
+  port: 8080
+  udp: true
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 01 5797K - NEKO
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 02 7436K ⚠P - NEKO
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 01 5797K - NEKO
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 02 7436K ⚠P - NEKO
+rules:
+- MATCH,PROXIES

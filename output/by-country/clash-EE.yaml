@@ -4,7 +4,22 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01 8429K 🇨🇳 - NEKO
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 8751K 🇨🇳 - NEKO
+  server: 82.47.22.201
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
+  tls: true
+  reality-opts:
+    public-key: B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI
+    short-id: 4a5f04a5ea205fc3
+  servername: ee.aksay.pro
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 12613K 🇨🇳 - NEKO
   server: 2.27.243.120
   port: 443
   udp: true
@@ -24,12 +39,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 8429K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 8751K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 12613K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 8429K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 8751K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 12613K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

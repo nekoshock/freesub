@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 10028K 🇨🇳 - NEKO
+- name: 🇯🇵 日本 (Japan) 01 6291K 🇨🇳 - NEKO
   server: 104.105.139.38
   port: 443
   udp: true
@@ -17,7 +17,7 @@ proxies:
   udp-relay-mode: native
   alpn:
   - h3
-- name: 🇯🇵 日本 (Japan) 02 6838K 🇨🇳 - NEKO
+- name: 🇯🇵 日本 (Japan) 02 9146K 🇨🇳 - NEKO
   server: 209.33.171.73
   port: 443
   udp: true
@@ -25,7 +25,15 @@ proxies:
   password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
   sni: counterorder.newbuzideas.org
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 03 13499K 🇨🇳 - NEKO
+- name: 🇯🇵 日本 (Japan) 03 8476K 🇨🇳 - NEKO
+  server: 156.246.93.237
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
+  sni: jpk.wentibuxiaobuda.xyz
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 04 9631K 🇨🇳 - NEKO
   server: 158.101.151.157
   port: 443
   udp: true
@@ -38,16 +46,23 @@ proxies:
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
   client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 04 15074K 🇨🇳 - NEKO
-  server: 172.105.197.24
+- name: 🇯🇵 日本 (Japan) 05 10047K ⚠P - NEKO
+  server: 103.106.228.33
+  port: 17938
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: 2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3
+- name: 🇯🇵 日本 (Japan) 06 10213K 🇨🇳 - NEKO
+  server: 45.76.100.165
   port: 443
   udp: true
   type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
   tls: true
   reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -55,22 +70,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 05 12124K ⚠P - NEKO
-  server: vlqwhbh-g03.jp04-1d-vm0.entry.fr0528.art
-  port: 446
-  udp: true
-  type: vmess
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  alterId: 1
-  cipher: auto
-- name: 🇯🇵 日本 (Japan) 06 15277K ⚠P⚠B - NEKO
-  server: 8.209.197.190
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 07 23246K 🇨🇳 - NEKO
+- name: 🇯🇵 日本 (Japan) 07 9501K 🇨🇳 - NEKO
   server: 139.162.91.182
   port: 443
   udp: true
@@ -87,7 +87,50 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 08 22594K 🇨🇳 - NEKO
+- name: 🇯🇵 日本 (Japan) 08 13166K 🇨🇳 - NEKO
+  server: 139.162.91.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 09 9261K ⚠P - NEKO
+  server: 161.33.20.255
+  port: 8880
+  udp: true
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 10 8979K ⚠P - NEKO
+  server: 168.110.63.247
+  port: 8081
+  udp: true
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 11 11654K 🇨🇳 - NEKO
   server: 139.162.91.137
   port: 443
   udp: true
@@ -104,84 +147,69 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 09 12141K ⚠P - NEKO
-  server: 8wgwtvh-g03.jp05-h6-vm0.entry.fr0528.art
-  port: 46484
+- name: 🇯🇵 日本 (Japan) 12 9563K ⚠P - NEKO
+  server: 45.32.57.15
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  alterId: 1
-  cipher: auto
-- name: 🇯🇵 日本 (Japan) 10 11786K ⚠P - NEKO
-  server: 168.110.63.247
-  port: 8081
-  udp: true
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 11 11761K ⚠P - NEKO
-  server: 161.33.20.255
-  port: 8880
-  udp: true
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 12 13059K ⚠P - NEKO
-  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  port: 21583
-  udp: true
-  type: vmess
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  alterId: 1
-  cipher: auto
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
   tls: true
-  servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
+  servername: senflarelink-node-nwz76h.pages.dev
   skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /flow=fp=chrome
+    headers:
+      Host: senflarelink-node-nwz76h.pages.dev
+- name: 🇯🇵 日本 (Japan) 13 9379K ⚠P - NEKO
+  server: 45.32.57.15
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  tls: true
+  servername: senflarelink-node-nwz76h.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: senflarelink-node-nwz76h.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 10028K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 02 6838K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 03 13499K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 04 15074K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 05 12124K ⚠P - NEKO
-  - 🇯🇵 日本 (Japan) 06 15277K ⚠P⚠B - NEKO
-  - 🇯🇵 日本 (Japan) 07 23246K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 08 22594K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 09 12141K ⚠P - NEKO
-  - 🇯🇵 日本 (Japan) 10 11786K ⚠P - NEKO
-  - 🇯🇵 日本 (Japan) 11 11761K ⚠P - NEKO
-  - 🇯🇵 日本 (Japan) 12 13059K ⚠P - NEKO
+  - 🇯🇵 日本 (Japan) 01 6291K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 02 9146K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 03 8476K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 04 9631K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 05 10047K ⚠P - NEKO
+  - 🇯🇵 日本 (Japan) 06 10213K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 07 9501K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 08 13166K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 09 9261K ⚠P - NEKO
+  - 🇯🇵 日本 (Japan) 10 8979K ⚠P - NEKO
+  - 🇯🇵 日本 (Japan) 11 11654K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 12 9563K ⚠P - NEKO
+  - 🇯🇵 日本 (Japan) 13 9379K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 10028K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 02 6838K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 03 13499K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 04 15074K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 05 12124K ⚠P - NEKO
-  - 🇯🇵 日本 (Japan) 06 15277K ⚠P⚠B - NEKO
-  - 🇯🇵 日本 (Japan) 07 23246K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 08 22594K 🇨🇳 - NEKO
-  - 🇯🇵 日本 (Japan) 09 12141K ⚠P - NEKO
-  - 🇯🇵 日本 (Japan) 10 11786K ⚠P - NEKO
-  - 🇯🇵 日本 (Japan) 11 11761K ⚠P - NEKO
-  - 🇯🇵 日本 (Japan) 12 13059K ⚠P - NEKO
+  - 🇯🇵 日本 (Japan) 01 6291K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 02 9146K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 03 8476K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 04 9631K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 05 10047K ⚠P - NEKO
+  - 🇯🇵 日本 (Japan) 06 10213K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 07 9501K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 08 13166K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 09 9261K ⚠P - NEKO
+  - 🇯🇵 日本 (Japan) 10 8979K ⚠P - NEKO
+  - 🇯🇵 日本 (Japan) 11 11654K 🇨🇳 - NEKO
+  - 🇯🇵 日本 (Japan) 12 9563K ⚠P - NEKO
+  - 🇯🇵 日本 (Japan) 13 9379K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

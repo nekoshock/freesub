@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) 10405K 🇨🇳 - NEKO
+- name: 🇺🇸 美国 (United States) 01 (家宽) 13178K 🇨🇳 - NEKO
   server: 12.217.32.106
   port: 443
   udp: true
@@ -12,17 +12,27 @@ proxies:
   password: 5DBEA857D0AAD6AF2D056DC38500E67E
   sni: a7x2a06a22.boredgamings.xyz
   skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) 15428K 🇨🇳 - NEKO
+  server: 203.198.86.142
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+  sni: 5d3edf35-tpneo0-tphvvu-gacy.nw4.hyhuawei.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) 10405K 🇨🇳 - NEKO
+  - 🇺🇸 美国 (United States) 01 (家宽) 13178K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) 15428K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) 10405K 🇨🇳 - NEKO
+  - 🇺🇸 美国 (United States) 01 (家宽) 13178K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) 15428K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

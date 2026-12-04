@@ -4,28 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇪 阿联酋 (UAE) 01 15836K 🇨🇳 - NEKO
-  server: 2.27.244.54
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  tls: true
-  servername: pl4.mediacorp.fyi
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇦🇪 阿联酋 (UAE) 02 19007K ⚠P - NEKO
-  server: 151.241.19.36
+- name: 🇦🇪 阿联酋 (UAE) 01 51859K ⚠P - NEKO
+  server: 151.241.19.29
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 03 18873K ⚠P - NEKO
-  server: 151.241.19.29
+- name: 🇦🇪 阿联酋 (UAE) 02 8208K ⚠P - NEKO
+  server: 151.241.19.36
   port: 19999
   udp: true
   type: ss
@@ -36,16 +23,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇦🇪 阿联酋 (UAE) 01 15836K 🇨🇳 - NEKO
-  - 🇦🇪 阿联酋 (UAE) 02 19007K ⚠P - NEKO
-  - 🇦🇪 阿联酋 (UAE) 03 18873K ⚠P - NEKO
+  - 🇦🇪 阿联酋 (UAE) 01 51859K ⚠P - NEKO
+  - 🇦🇪 阿联酋 (UAE) 02 8208K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇪 阿联酋 (UAE) 01 15836K 🇨🇳 - NEKO
-  - 🇦🇪 阿联酋 (UAE) 02 19007K ⚠P - NEKO
-  - 🇦🇪 阿联酋 (UAE) 03 18873K ⚠P - NEKO
+  - 🇦🇪 阿联酋 (UAE) 01 51859K ⚠P - NEKO
+  - 🇦🇪 阿联酋 (UAE) 02 8208K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

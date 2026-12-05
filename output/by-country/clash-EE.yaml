@@ -4,7 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01 8760K 🇨🇳 - NEKO
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 8322K ⚠P - NEKO
+  server: 216.24.57.1
+  port: 2095
+  udp: true
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 2772K 🇨🇳 - NEKO
   server: 2.27.243.120
   port: 443
   udp: true
@@ -13,38 +24,25 @@ proxies:
   tls: true
   servername: germanyhetz.onlineblog.ir
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: httpupgrade
   httpupgrade-opts:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 9103K 🇨🇳 - NEKO
-  server: 168.113.141.142
-  port: 443
-  udp: true
-  type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 8760K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 9103K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 8322K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 2772K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 8760K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 9103K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 8322K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 2772K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

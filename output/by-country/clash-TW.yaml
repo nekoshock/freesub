@@ -4,41 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 7797K 🇨🇳 - NEKO
-  server: 103.246.219.152
+- name: 🇹🇼 中国台湾 (Taiwan) 01 4711K 🇨🇳 - NEKO
+  server: sky1.tw.fastline0927.com
   port: 443
   udp: true
-  type: vless
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: 5524f861c3b5d537
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 (Taiwan) 02 1252K ⚠P - NEKO
-  server: 156.245.236.104
-  port: 59317
-  udp: true
-  type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  network: ws
-  ws-opts:
-    path: /adac6223
+  type: hysteria2
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  sni: sky1.tw.fastline0927.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 7797K 🇨🇳 - NEKO
-  - 🇹🇼 中国台湾 (Taiwan) 02 1252K ⚠P - NEKO
+  - 🇹🇼 中国台湾 (Taiwan) 01 4711K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 7797K 🇨🇳 - NEKO
-  - 🇹🇼 中国台湾 (Taiwan) 02 1252K ⚠P - NEKO
+  - 🇹🇼 中国台湾 (Taiwan) 01 4711K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

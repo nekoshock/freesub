@@ -5,35 +5,59 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇦🇪 阿联酋 (UAE) 01 8596K ⚠P - NEKO",
-      "server": "151.241.19.36",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇪 阿联酋 (UAE) 02 8400K ⚠P - NEKO",
+      "tag": "🇦🇪 阿联酋 (UAE) 01 25872K ⚠P - NEKO",
       "server": "151.241.19.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇦🇪 阿联酋 (UAE) 02 29532K ⚠P - NEKO",
+      "server": "151.241.19.36",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 2419K 🇨🇳 - NEKO",
+      "server": "217.60.147.54",
+      "server_port": 443,
+      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
+      "tls": {
+        "enabled": true,
+        "server_name": "217.60.147.54",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇪 阿联酋 (UAE) 01 8596K ⚠P - NEKO",
-        "🇦🇪 阿联酋 (UAE) 02 8400K ⚠P - NEKO"
+        "🇦🇪 阿联酋 (UAE) 01 25872K ⚠P - NEKO",
+        "🇦🇪 阿联酋 (UAE) 02 29532K ⚠P - NEKO",
+        "🇦🇪 阿联酋 (UAE) 03 2419K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇪 阿联酋 (UAE) 01 8596K ⚠P - NEKO",
-        "🇦🇪 阿联酋 (UAE) 02 8400K ⚠P - NEKO"
+        "🇦🇪 阿联酋 (UAE) 01 25872K ⚠P - NEKO",
+        "🇦🇪 阿联酋 (UAE) 02 29532K ⚠P - NEKO",
+        "🇦🇪 阿联酋 (UAE) 03 2419K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

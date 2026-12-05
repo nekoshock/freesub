@@ -4,21 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 434K 🇨🇳 - NEKO
-  server: 3.36.73.23
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
-  servername: momentivemate.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 02 3412K 🇨🇳 - NEKO
-  server: 27.102.129.91
+- name: 🇰🇷 韩国 (South Korea) 01 1330K 🇨🇳 - NEKO
+  server: kd1.kr.fastline0927.com
   port: 443
   udp: true
   type: vless
@@ -30,19 +17,32 @@ proxies:
     short-id: 0a8811f9c2090394
   servername: erp.earsheen.com
   client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 02 223K 🇨🇳 - NEKO
+  server: 3.36.119.66
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: skdosirak.naviyam.co.kr
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 434K 🇨🇳 - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 3412K 🇨🇳 - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 1330K 🇨🇳 - NEKO
+  - 🇰🇷 韩国 (South Korea) 02 223K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 434K 🇨🇳 - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 3412K 🇨🇳 - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 1330K 🇨🇳 - NEKO
+  - 🇰🇷 韩国 (South Korea) 02 223K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

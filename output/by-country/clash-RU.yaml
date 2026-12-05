@@ -4,39 +4,79 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 36294K 🇨🇳 - NEKO
-  server: 145.249.109.248
+- name: 🇷🇺 俄罗斯 (Russia) 01 14706K 🇨🇳 - NEKO
+  server: 46.243.234.101
+  port: 445
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇷🇺 俄罗斯 (Russia) 02 13042K 🇨🇳 - NEKO
+  server: 78.159.240.11
+  port: 445
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  servername: passport.yandex.ru
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇷🇺 俄罗斯 (Russia) 03 11680K 🇨🇳 - NEKO
+  server: baza221.wba-pn.ru
   port: 443
   udp: true
   type: vless
-  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
-  flow: xtls-rprx-vision
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  tls: true
+  servername: baza221.wba-pn.ru
+  skip-cert-verify: false
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇷🇺 俄罗斯 (Russia) 04 4743K 🇨🇳 - NEKO
+  server: 176.57.215.54
+  port: 37508
+  udp: true
+  type: vless
+  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
   tls: true
   reality-opts:
-    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
-    short-id: 29455a3a790acbd0
-  servername: mcsp.67resserv67.info
+    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
+    short-id: d3
+  servername: www.oracle.com
   client-fingerprint: ''
-- name: 🇷🇺 俄罗斯 (Russia) 02 743K ⚠P - NEKO
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 36294K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 743K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 14706K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 13042K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 03 11680K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 04 4743K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 36294K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 743K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 14706K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 13042K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 03 11680K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 04 4743K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

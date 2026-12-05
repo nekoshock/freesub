@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 7407K 🇨🇳 - NEKO
+- name: 🇷🇺 俄罗斯 (Russia) 01 36294K 🇨🇳 - NEKO
   server: 145.249.109.248
   port: 443
   udp: true
@@ -17,34 +17,26 @@ proxies:
     short-id: 29455a3a790acbd0
   servername: mcsp.67resserv67.info
   client-fingerprint: ''
-- name: 🇷🇺 俄罗斯 (Russia) 02 9944K ⚠P - NEKO
-  server: xinnusvpn.duckdns.org
-  port: 8443
+- name: 🇷🇺 俄罗斯 (Russia) 02 743K ⚠P - NEKO
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xinnusvpn.duckdns.org
-  skip-cert-verify: false
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /wsnl
-    headers:
-      Host: xinnusvpn.duckdns.org
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 7407K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 9944K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 36294K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 743K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 7407K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 9944K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 36294K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 743K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

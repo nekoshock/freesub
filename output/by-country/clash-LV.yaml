@@ -4,33 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇻 拉脱维亚 (Latvia) 01 8242K 🇨🇳 - NEKO
-  server: 195.123.213.28
-  port: 443
-  udp: true
-  type: vless
-  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
-    short-id: 5c256336e3b673fa
-  servername: www.cloudflare.com
-  client-fingerprint: edge
-- name: 🇱🇻 拉脱维亚 (Latvia) 02 8814K 🇨🇳 - NEKO
-  server: 195.123.213.28
-  port: 443
-  udp: true
-  type: vless
-  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
-    short-id: 5c256336e3b673fa
-  servername: www.cloudflare.com
-  client-fingerprint: ios
-- name: 🇱🇻 拉脱维亚 (Latvia) 03 7368K ⚠P - NEKO
+- name: 🇱🇻 拉脱维亚 (Latvia) 01 15908K ⚠P - NEKO
   server: 185.135.86.175
   port: 9094
   udp: true
@@ -42,16 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇱🇻 拉脱维亚 (Latvia) 01 8242K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 02 8814K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 03 7368K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 01 15908K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇻 拉脱维亚 (Latvia) 01 8242K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 02 8814K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 03 7368K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 01 15908K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

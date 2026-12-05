@@ -5,21 +5,43 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 01 7239K ⚠P - NEKO",
-      "server": "151.245.106.49",
-      "server_port": 2053,
-      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
+      "tag": "🇰🇷 韩国 (South Korea) 01 434K 🇨🇳 - NEKO",
+      "server": "3.36.73.23",
+      "server_port": 443,
+      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "momentivemate.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY",
-          "short_id": "c78cf8492031bfb0"
+          "public_key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
+          "short_id": "e04a526b0b09c765"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 02 3412K 🇨🇳 - NEKO",
+      "server": "27.102.129.91",
+      "server_port": 443,
+      "uuid": "3904fbb9-6981-4269-9ee3-a05ca187f964",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "erp.earsheen.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U",
+          "short_id": "0a8811f9c2090394"
         }
       }
     },
@@ -28,14 +50,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 7239K ⚠P - NEKO"
+        "🇰🇷 韩国 (South Korea) 01 434K 🇨🇳 - NEKO",
+        "🇰🇷 韩国 (South Korea) 02 3412K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 7239K ⚠P - NEKO"
+        "🇰🇷 韩国 (South Korea) 01 434K 🇨🇳 - NEKO",
+        "🇰🇷 韩国 (South Korea) 02 3412K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

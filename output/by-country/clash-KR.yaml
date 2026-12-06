@@ -4,39 +4,42 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 1472K 🇨🇳 - NEKO
-  server: 27.102.129.91
+- name: 🇰🇷 韩国 (South Korea) 01 12152K - NEKO
+  server: 3.36.122.11
   port: 443
   udp: true
-  type: vless
-  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
-    short-id: 0a8811f9c2090394
-  servername: erp.earsheen.com
-  client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 02 8660K - NEKO
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇰🇷 韩国 (South Korea) 02 10894K - NEKO
   server: 13.124.183.182
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
+- name: 🇰🇷 韩国 (South Korea) 03 295K ⚠P - NEKO
+  server: 203.236.144.48
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: NekoClaudeKorean2026!
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 1472K 🇨🇳 - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 8660K - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 12152K - NEKO
+  - 🇰🇷 韩国 (South Korea) 02 10894K - NEKO
+  - 🇰🇷 韩国 (South Korea) 03 295K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 1472K 🇨🇳 - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 8660K - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 12152K - NEKO
+  - 🇰🇷 韩国 (South Korea) 02 10894K - NEKO
+  - 🇰🇷 韩国 (South Korea) 03 295K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,7 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇴 挪威 (Norway) 01 16673K 🇨🇳 - NEKO
+- name: 🇳🇴 挪威 (Norway) 01 ⚠S2313K 🇨🇳 - NEKO
+  server: 91.217.206.61
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+    short-id: e956f10dc81ca4e0
+  servername: no2.starmy.store
+  client-fingerprint: chrome
+- name: 🇳🇴 挪威 (Norway) 02 10221K 🇨🇳 - NEKO
   server: 185.181.61.35
   port: 8443
   udp: true
@@ -16,48 +29,20 @@ proxies:
     public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
     short-id: 80658c8c412c90a1
   servername: no1.nfnpx.online
-  client-fingerprint: edge
-- name: 🇳🇴 挪威 (Norway) 02 18309K 🇨🇳 - NEKO
-  server: 87.120.104.60
-  port: 24443
-  udp: true
-  type: vless
-  uuid: e2ea4e27-3497-4174-a085-734d6473f2f2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: BdP6J16lFLZtQKwujGOU-EF0sDsKPxM6GREJTxo3mlE
-    short-id: e4
-  servername: cdn.shopify.com
-  client-fingerprint: firefox
-- name: 🇳🇴 挪威 (Norway) 03 15650K ⚠P - NEKO
-  server: 185.181.61.65
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 702d73b6-db80-436b-bd7f-69c820b24089
-  tls: true
-  servername: no.amplik.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇴 挪威 (Norway) 01 16673K 🇨🇳 - NEKO
-  - 🇳🇴 挪威 (Norway) 02 18309K 🇨🇳 - NEKO
-  - 🇳🇴 挪威 (Norway) 03 15650K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 01 ⚠S2313K 🇨🇳 - NEKO
+  - 🇳🇴 挪威 (Norway) 02 10221K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇴 挪威 (Norway) 01 16673K 🇨🇳 - NEKO
-  - 🇳🇴 挪威 (Norway) 02 18309K 🇨🇳 - NEKO
-  - 🇳🇴 挪威 (Norway) 03 15650K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 01 ⚠S2313K 🇨🇳 - NEKO
+  - 🇳🇴 挪威 (Norway) 02 10221K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

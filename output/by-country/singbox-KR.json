@@ -4,49 +4,46 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 01 1472K 🇨🇳 - NEKO",
-      "server": "27.102.129.91",
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 01 12152K - NEKO",
+      "server": "3.36.122.11",
       "server_port": 443,
-      "uuid": "3904fbb9-6981-4269-9ee3-a05ca187f964",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "erp.earsheen.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U",
-          "short_id": "0a8811f9c2090394"
-        }
-      }
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 02 8660K - NEKO",
+      "tag": "🇰🇷 韩国 (South Korea) 02 10894K - NEKO",
       "server": "13.124.183.182",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 03 295K ⚠P - NEKO",
+      "server": "203.236.144.48",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "NekoClaudeKorean2026!"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 1472K 🇨🇳 - NEKO",
-        "🇰🇷 韩国 (South Korea) 02 8660K - NEKO"
+        "🇰🇷 韩国 (South Korea) 01 12152K - NEKO",
+        "🇰🇷 韩国 (South Korea) 02 10894K - NEKO",
+        "🇰🇷 韩国 (South Korea) 03 295K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 1472K 🇨🇳 - NEKO",
-        "🇰🇷 韩国 (South Korea) 02 8660K - NEKO"
+        "🇰🇷 韩国 (South Korea) 01 12152K - NEKO",
+        "🇰🇷 韩国 (South Korea) 02 10894K - NEKO",
+        "🇰🇷 韩国 (South Korea) 03 295K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) 6484K 🇨🇳 - NEKO
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) 1363K 🇨🇳 - NEKO
   server: tww.cf.877774.xyz
   port: 443
   udp: true
@@ -18,17 +18,30 @@ proxies:
     path: /images
     headers:
       Host: tw1.bbusxxxh.top
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) 465K 🇨🇳 - NEKO
+  server: zhilegelian2.bpca2026.top
+  port: 443
+  udp: true
+  type: trojan
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  sni: zhilegelian2.bpca2026.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) 6484K 🇨🇳 - NEKO
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) 1363K 🇨🇳 - NEKO
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) 465K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) 6484K 🇨🇳 - NEKO
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) 1363K 🇨🇳 - NEKO
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) 465K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

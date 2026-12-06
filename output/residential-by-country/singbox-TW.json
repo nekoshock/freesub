@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) 6484K 🇨🇳 - NEKO",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) 1363K 🇨🇳 - NEKO",
       "server": "tww.cf.877774.xyz",
       "server_port": 443,
       "uuid": "2c366360-0333-4738-9423-6d5b378e3594",
@@ -23,18 +23,39 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) 465K 🇨🇳 - NEKO",
+      "server": "zhilegelian2.bpca2026.top",
+      "server_port": 443,
+      "password": "2c366360-0333-4738-9423-6d5b378e3594",
+      "tls": {
+        "enabled": true,
+        "server_name": "zhilegelian2.bpca2026.top",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "zhilegelian2.bpca2026.top"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) 6484K 🇨🇳 - NEKO"
+        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) 1363K 🇨🇳 - NEKO",
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) 465K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) 6484K 🇨🇳 - NEKO"
+        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) 1363K 🇨🇳 - NEKO",
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) 465K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

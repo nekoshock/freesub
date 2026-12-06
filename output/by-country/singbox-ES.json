@@ -4,24 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 01 ⚠S9970K 🇨🇳 - NEKO",
-      "server": "108.181.121.170",
+      "type": "vless",
+      "tag": "🇪🇸 西班牙 (Spain) 01 10345K 🇨🇳 - NEKO",
+      "server": "196.245.52.173",
       "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP"
+      "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240",
+      "tls": {
+        "enabled": true,
+        "server_name": "035677g.es2.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU",
+          "short_id": "a682bd9b1dc20feb"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fd7b2ebfdde7"
+      }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 02 ⚠S9812K 🇨🇳 - NEKO",
-      "server": "108.181.121.178",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "WSyL4XTwNsdv"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 03 ⚠S321K ⚠P - NEKO",
+      "tag": "🇪🇸 西班牙 (Spain) 02 658K ⚠P - NEKO",
       "server": "5.188.181.201",
       "server_port": 9000,
       "method": "aes-256-cfb",
@@ -29,15 +37,31 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 04 324K ⚠P - NEKO",
+      "tag": "🇪🇸 西班牙 (Spain) 03 ⚠S356K ⚠P - NEKO",
       "server": "5.188.181.201",
       "server_port": 9030,
       "method": "aes-256-cfb",
       "password": "GeregetR8cvQHzYr"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 04 ⚠S7763K - NEKO",
+      "server": "108.181.121.178",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "WSyL4XTwNsdv"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 05 ⚠S7691K - NEKO",
+      "server": "108.181.121.170",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "qItG8SueYQcP"
+    },
+    {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 05 8991K 🇨🇳 - NEKO",
+      "tag": "🇪🇸 西班牙 (Spain) 06 14469K 🇨🇳 - NEKO",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -46,7 +70,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -56,26 +80,74 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇪🇸 西班牙 (Spain) 07 12599K 🇨🇳 - NEKO",
+      "server": "46.28.71.247",
+      "server_port": 443,
+      "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
+          "short_id": "0dfc23fe80778c00"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇸 西班牙 (Spain) 08 9989K 🇨🇳 - NEKO",
+      "server": "179.255.176.26",
+      "server_port": 20113,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "betmenvpn.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY",
+          "short_id": "fcfff30694e4a94b"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇸 西班牙 (Spain) 01 ⚠S9970K 🇨🇳 - NEKO",
-        "🇪🇸 西班牙 (Spain) 02 ⚠S9812K 🇨🇳 - NEKO",
-        "🇪🇸 西班牙 (Spain) 03 ⚠S321K ⚠P - NEKO",
-        "🇪🇸 西班牙 (Spain) 04 324K ⚠P - NEKO",
-        "🇪🇸 西班牙 (Spain) 05 8991K 🇨🇳 - NEKO"
+        "🇪🇸 西班牙 (Spain) 01 10345K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 02 658K ⚠P - NEKO",
+        "🇪🇸 西班牙 (Spain) 03 ⚠S356K ⚠P - NEKO",
+        "🇪🇸 西班牙 (Spain) 04 ⚠S7763K - NEKO",
+        "🇪🇸 西班牙 (Spain) 05 ⚠S7691K - NEKO",
+        "🇪🇸 西班牙 (Spain) 06 14469K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 07 12599K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 08 9989K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇸 西班牙 (Spain) 01 ⚠S9970K 🇨🇳 - NEKO",
-        "🇪🇸 西班牙 (Spain) 02 ⚠S9812K 🇨🇳 - NEKO",
-        "🇪🇸 西班牙 (Spain) 03 ⚠S321K ⚠P - NEKO",
-        "🇪🇸 西班牙 (Spain) 04 324K ⚠P - NEKO",
-        "🇪🇸 西班牙 (Spain) 05 8991K 🇨🇳 - NEKO"
+        "🇪🇸 西班牙 (Spain) 01 10345K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 02 658K ⚠P - NEKO",
+        "🇪🇸 西班牙 (Spain) 03 ⚠S356K ⚠P - NEKO",
+        "🇪🇸 西班牙 (Spain) 04 ⚠S7763K - NEKO",
+        "🇪🇸 西班牙 (Spain) 05 ⚠S7691K - NEKO",
+        "🇪🇸 西班牙 (Spain) 06 14469K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 07 12599K 🇨🇳 - NEKO",
+        "🇪🇸 西班牙 (Spain) 08 9989K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,7 +4,42 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01 8322K ⚠P - NEKO
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 9740K 🇨🇳 - NEKO
+  server: 31.56.187.52
+  port: 443
+  udp: true
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: ex.physics.rest
+  skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 11543K 🇨🇳 - NEKO
+  server: 82.47.22.205
+  port: 443
+  udp: true
+  type: vless
+  uuid: e2ea4e27-3497-4174-a085-734d6473f2f2
+  tls: true
+  reality-opts:
+    public-key: ClG6fvriBTK8donGsTlKusJ0dwRCgVDDTAGzAtZzJDY
+    short-id: 0194fcff4c551692
+  servername: ee.aksay.pro
+  client-fingerprint: firefox
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 20904K 🇨🇳 - NEKO
+  server: 2.27.243.120
+  port: 443
+  udp: true
+  type: vless
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  tls: true
+  servername: germanyhetz.onlineblog.ir
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 17288K ⚠P - NEKO
   server: 216.24.57.1
   port: 2095
   udp: true
@@ -15,34 +50,23 @@ proxies:
     path: /
     headers:
       Host: xn--alspeedtest.net.onlinewebsite24.ir
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 2772K 🇨🇳 - NEKO
-  server: 2.27.243.120
-  port: 443
-  udp: true
-  type: vless
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  tls: true
-  servername: germanyhetz.onlineblog.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
-    headers:
-      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 8322K ⚠P - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 2772K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 9740K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 11543K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 20904K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 17288K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 8322K ⚠P - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 2772K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 9740K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 11543K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 20904K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 17288K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

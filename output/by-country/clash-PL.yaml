@@ -4,8 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 6072K 🇨🇳 - NEKO
-  server: 89.40.1.66
+- name: 🇵🇱 波兰 (Poland) 01 20923K 🇨🇳 - NEKO
+  server: 144.31.171.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 02 10779K 🇨🇳 - NEKO
+  server: 4f008dg.pl9.nodegate.club
   port: 443
   udp: true
   type: vless
@@ -15,24 +28,36 @@ proxies:
     public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
     short-id: 5a315c38f545398e
   servername: 4f008dg.pl9.nodegate.club
-  client-fingerprint: firefox
+  client-fingerprint: safari
   network: grpc
   grpc-opts:
     grpc-service-name: c93d46252fef
-- name: 🇵🇱 波兰 (Poland) 02 4142K 🇨🇳 - NEKO
-  server: 191.217.253.12
+- name: 🇵🇱 波兰 (Poland) 03 14384K 🇨🇳 - NEKO
+  server: 91.92.49.233
   port: 443
   udp: true
   type: vless
-  uuid: c9dcf142-10a2-4864-8359-71d4a211b512
+  uuid: e2ea4e27-3497-4174-a085-734d6473f2f2
+  tls: true
+  reality-opts:
+    public-key: ClG6fvriBTK8donGsTlKusJ0dwRCgVDDTAGzAtZzJDY
+    short-id: 0194fcff4c551692
+  servername: waw.projectcube.tech
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 04 19796K 🇨🇳 - NEKO
+  server: 164.5.225.123
+  port: 443
+  udp: true
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  servername: 191.217.253.12
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 03 1094K 🇨🇳 - NEKO
+    public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
+    short-id: 187fa174c9540a27
+  servername: d6ae3ft.pl4.nodegate.club
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 05 749K 🇨🇳 - NEKO
   server: 153.56.231.249
   port: 443
   udp: true
@@ -45,83 +70,43 @@ proxies:
     short-id: 9f1abc4b96082001
   servername: 3dbd67t.pl11.hopnode.icu
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 04 30050K 🇨🇳 - NEKO
-  server: 177.3.252.240
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 0067e012-5c5b-44e1-83b2-e718483837ce
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI
-    short-id: a1ab5a56bccba12e
-  servername: hub.zadonat.net
-  client-fingerprint: safari
-- name: 🇵🇱 波兰 (Poland) 05 16765K ⚠P - NEKO
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 06 16668K ⚠P - NEKO
+- name: 🇵🇱 波兰 (Poland) 06 641K ⚠P - NEKO
   server: 217.30.10.44
   port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 07 13990K 🇨🇳 - NEKO
-  server: 144.31.171.12
-  port: 443
+- name: 🇵🇱 波兰 (Poland) 07 301K ⚠P - NEKO
+  server: 51.83.225.123
+  port: 1080
   udp: true
-  type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 08 7083K 🇨🇳 - NEKO
-  server: 3c9afat.pl4.nodegate.club
-  port: 443
-  udp: true
-  type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  tls: true
-  reality-opts:
-    public-key: yZq38R9ZNPnB6UVZtz6VxfMqJtRtQuuN7BbvSIN5CVY
-    short-id: e8744db3979e7814
-  servername: 3c9afat.pl4.nodegate.club
-  client-fingerprint: firefox
+  type: ss
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 6072K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 4142K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 1094K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 04 30050K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 05 16765K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 06 16668K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 07 13990K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 08 7083K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 01 20923K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 10779K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 14384K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 04 19796K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 05 749K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 06 641K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 07 301K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 6072K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 4142K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 1094K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 04 30050K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 05 16765K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 06 16668K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 07 13990K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 08 7083K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 01 20923K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 10779K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 14384K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 04 19796K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 05 749K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 06 641K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 07 301K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

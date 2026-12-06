@@ -4,14 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇭 瑞士 (Switzerland) 01 ⚠S9681K 🇨🇳 - NEKO
+- name: 🇨🇭 瑞士 (Switzerland) 01 5841K 🇨🇳 - NEKO
+  server: 132.243.167.204
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: ch.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 02 ⚠S7235K 🇨🇳 - NEKO
   server: 208.69.78.133
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: ncIkubmoDGslAA
-- name: 🇨🇭 瑞士 (Switzerland) 02 18172K 🇨🇳 - NEKO
+- name: 🇨🇭 瑞士 (Switzerland) 03 15435K ⚠P - NEKO
+  server: 79.127.184.75
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 04 14988K 🇨🇳 - NEKO
   server: 134.195.199.16
   port: 52014
   udp: true
@@ -23,15 +38,15 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: safari
-- name: 🇨🇭 瑞士 (Switzerland) 03 13782K ⚠P - NEKO
-  server: 23.166.88.189
+  client-fingerprint: edge
+- name: 🇨🇭 瑞士 (Switzerland) 05 10463K ⚠P - NEKO
+  server: 79.127.184.104
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 04 17714K 🇨🇳 - NEKO
+- name: 🇨🇭 瑞士 (Switzerland) 06 15482K 🇨🇳 - NEKO
   server: 23.166.88.229
   port: 52014
   udp: true
@@ -43,8 +58,52 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇭 瑞士 (Switzerland) 07 12895K ⚠P - NEKO
+  server: 23.166.88.189
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 08 16212K 🇨🇳 - NEKO
+  server: 208.69.78.217
+  port: 2053
+  udp: true
+  type: vless
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  tls: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: e5bf7369f94cab43
+  servername: www.apple.com
   client-fingerprint: edge
-- name: 🇨🇭 瑞士 (Switzerland) 05 18667K 🇨🇳 - NEKO
+- name: 🇨🇭 瑞士 (Switzerland) 09 11922K ⚠P - NEKO
+  server: 186.190.215.251
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 10 11617K ⚠P - NEKO
+  server: 23.166.88.127
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 11 15476K ⚠P - NEKO
+  server: 186.190.215.4
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇭 瑞士 (Switzerland) 12 12350K ⚠P - NEKO
   server: 186.190.215.47
   port: 52014
   udp: true
@@ -56,22 +115,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇭 瑞士 (Switzerland) 06 15591K ⚠P - NEKO
-  server: 23.166.88.127
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 07 5446K ⚠P - NEKO
-  server: 79.127.184.75
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 08 18481K 🇨🇳 - NEKO
+  client-fingerprint: firefox
+- name: 🇨🇭 瑞士 (Switzerland) 13 13391K ⚠P - NEKO
   server: 186.190.215.12
   port: 52014
   udp: true
@@ -84,67 +129,57 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇨🇭 瑞士 (Switzerland) 09 15970K 🇨🇳 - NEKO
-  server: 208.69.78.217
-  port: 2053
+- name: 🇨🇭 瑞士 (Switzerland) 14 8628K 🇨🇳 - NEKO
+  server: 8.6.112.0
+  port: 443
   udp: true
   type: vless
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  uuid: 2e52995e-daf9-55cf-8040-117616f60ef5
   tls: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-    short-id: e5bf7369f94cab43
-  servername: www.apple.com
-  client-fingerprint: ios
-- name: 🇨🇭 瑞士 (Switzerland) 10 14745K ⚠P - NEKO
-  server: 186.190.215.251
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 11 18930K ⚠P - NEKO
-  server: 186.190.215.4
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
+  servername: pl1.v2less.site
   skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: pl1.v2less.site
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇭 瑞士 (Switzerland) 01 ⚠S9681K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 02 18172K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 03 13782K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 04 17714K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 05 18667K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 06 15591K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 07 5446K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 08 18481K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 09 15970K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 10 14745K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 11 18930K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 01 5841K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 02 ⚠S7235K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 03 15435K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 04 14988K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 05 10463K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 06 15482K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 07 12895K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 08 16212K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 09 11922K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 10 11617K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 11 15476K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 12 12350K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 13 13391K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 14 8628K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇭 瑞士 (Switzerland) 01 ⚠S9681K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 02 18172K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 03 13782K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 04 17714K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 05 18667K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 06 15591K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 07 5446K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 08 18481K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 09 15970K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 10 14745K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 11 18930K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 01 5841K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 02 ⚠S7235K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 03 15435K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 04 14988K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 05 10463K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 06 15482K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 07 12895K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 08 16212K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 09 11922K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 10 11617K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 11 15476K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 12 12350K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 13 13391K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 14 8628K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

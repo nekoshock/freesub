@@ -4,48 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 14706K 🇨🇳 - NEKO
-  server: 46.243.234.101
-  port: 445
-  udp: true
-  type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  tls: true
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇷🇺 俄罗斯 (Russia) 02 13042K 🇨🇳 - NEKO
-  server: 78.159.240.11
-  port: 445
-  udp: true
-  type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  tls: true
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇷🇺 俄罗斯 (Russia) 03 11680K 🇨🇳 - NEKO
-  server: baza221.wba-pn.ru
+- name: 🇷🇺 俄罗斯 (Russia) 01 20624K 🇨🇳 - NEKO
+  server: 187.55.160.228
   port: 443
   udp: true
   type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  uuid: c02437b5-e6cb-4359-8b0d-0ab6d2c49edf
   tls: true
-  servername: baza221.wba-pn.ru
+  servername: dune-vale.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 04 4743K 🇨🇳 - NEKO
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: yjeyys0xs3d98qcd
+- name: 🇷🇺 俄罗斯 (Russia) 02 16914K 🇨🇳 - NEKO
   server: 176.57.215.54
   port: 37508
   udp: true
@@ -60,23 +32,44 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
+- name: 🇷🇺 俄罗斯 (Russia) 03 4211K ⚠P - NEKO
+  server: 95.129.234.108
+  port: 8443
+  udp: true
+  type: vless
+  uuid: d86e6fda-e519-46ab-98eb-9ff9a9da5984
+  tls: true
+  servername: rowan-quay.cdn.cachefleet.com
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 01ef4cdceb3b3439
+- name: 🇷🇺 俄罗斯 (Russia) 04 7809K ⚠C - NEKO
+  server: 176.114.83.147
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: okaqyrrjjtgvihuows.fcloudservices.site
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 14706K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 13042K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 03 11680K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 04 4743K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 20624K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 16914K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 03 4211K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 04 7809K ⚠C - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 14706K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 13042K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 03 11680K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 04 4743K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 20624K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 16914K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 03 4211K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 04 7809K ⚠C - NEKO
 rules:
 - MATCH,PROXIES

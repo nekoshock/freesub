@@ -4,48 +4,33 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇪 阿联酋 (UAE) 01 25872K ⚠P - NEKO
-  server: 151.241.19.29
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 02 29532K ⚠P - NEKO
+- name: 🇦🇪 阿联酋 (UAE) 01 16015K ⚠P - NEKO
   server: 151.241.19.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 03 2419K 🇨🇳 - NEKO
-  server: 217.60.147.54
-  port: 443
+- name: 🇦🇪 阿联酋 (UAE) 02 15013K ⚠P - NEKO
+  server: 151.241.19.29
+  port: 19999
   udp: true
-  type: vless
-  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
-  tls: true
-  servername: 217.60.147.54
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇪 阿联酋 (UAE) 01 25872K ⚠P - NEKO
-  - 🇦🇪 阿联酋 (UAE) 02 29532K ⚠P - NEKO
-  - 🇦🇪 阿联酋 (UAE) 03 2419K 🇨🇳 - NEKO
+  - 🇦🇪 阿联酋 (UAE) 01 16015K ⚠P - NEKO
+  - 🇦🇪 阿联酋 (UAE) 02 15013K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇪 阿联酋 (UAE) 01 25872K ⚠P - NEKO
-  - 🇦🇪 阿联酋 (UAE) 02 29532K ⚠P - NEKO
-  - 🇦🇪 阿联酋 (UAE) 03 2419K 🇨🇳 - NEKO
+  - 🇦🇪 阿联酋 (UAE) 01 16015K ⚠P - NEKO
+  - 🇦🇪 阿联酋 (UAE) 02 15013K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

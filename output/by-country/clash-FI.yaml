@@ -4,20 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 芬兰 (Finland) 01 23155K 🇨🇳 - NEKO
-  server: 144.31.119.115
-  port: 4443
+- name: 🇫🇮 芬兰 (Finland) 01 9845K 🇨🇳 - NEKO
+  server: 177.202.65.183
+  port: 443
   udp: true
-  type: vless
-  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
-    short-id: b6e0c5d0f2d5f45d
-  servername: bobaibiba.site
-  client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 02 6343K 🇨🇳 - NEKO
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: fi.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 02 8923K 🇨🇳 - NEKO
   server: 2.27.122.255
   port: 443
   udp: true
@@ -29,8 +24,8 @@ proxies:
     public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
     short-id: d52d3ecf49447c2a
   servername: sun9-37.userapi.com
-  client-fingerprint: random
-- name: 🇫🇮 芬兰 (Finland) 03 15594K 🇨🇳 - NEKO
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 13201K ⚠P - NEKO
   server: 72.35.246.39
   port: 2053
   udp: true
@@ -42,8 +37,8 @@ proxies:
     public-key: TSOm7XIZvGzYoCbh_lFFA9PTQJqI-JU5kKIAffGmUWg
     short-id: 5e39e518bfac6392
   servername: vk.ru
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 7522K ⚠P - NEKO
+  client-fingerprint: ''
+- name: 🇫🇮 芬兰 (Finland) 04 10526K ⚠P - NEKO
   server: 45.144.234.157
   port: 14430
   udp: true
@@ -52,23 +47,38 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
+- name: 🇫🇮 芬兰 (Finland) 05 677K 🇨🇳 - NEKO
+  server: cd1416t.fi20.nodegate.club
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: C2aHjTW2xg_kF8Pd-f_FT1ovRxvo4E92EQSgcAVDIVI
+    short-id: 48a9ae8dcf5b68f5
+  servername: cd1416t.fi20.nodegate.club
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇮 芬兰 (Finland) 01 23155K 🇨🇳 - NEKO
-  - 🇫🇮 芬兰 (Finland) 02 6343K 🇨🇳 - NEKO
-  - 🇫🇮 芬兰 (Finland) 03 15594K 🇨🇳 - NEKO
-  - 🇫🇮 芬兰 (Finland) 04 7522K ⚠P - NEKO
+  - 🇫🇮 芬兰 (Finland) 01 9845K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 02 8923K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 03 13201K ⚠P - NEKO
+  - 🇫🇮 芬兰 (Finland) 04 10526K ⚠P - NEKO
+  - 🇫🇮 芬兰 (Finland) 05 677K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 芬兰 (Finland) 01 23155K 🇨🇳 - NEKO
-  - 🇫🇮 芬兰 (Finland) 02 6343K 🇨🇳 - NEKO
-  - 🇫🇮 芬兰 (Finland) 03 15594K 🇨🇳 - NEKO
-  - 🇫🇮 芬兰 (Finland) 04 7522K ⚠P - NEKO
+  - 🇫🇮 芬兰 (Finland) 01 9845K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 02 8923K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 03 13201K ⚠P - NEKO
+  - 🇫🇮 芬兰 (Finland) 04 10526K ⚠P - NEKO
+  - 🇫🇮 芬兰 (Finland) 05 677K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

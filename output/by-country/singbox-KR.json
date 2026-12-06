@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 01 1330K 🇨🇳 - NEKO",
-      "server": "kd1.kr.fastline0927.com",
+      "tag": "🇰🇷 韩国 (South Korea) 01 1472K 🇨🇳 - NEKO",
+      "server": "27.102.129.91",
       "server_port": 443,
       "uuid": "3904fbb9-6981-4269-9ee3-a05ca187f964",
       "flow": "xtls-rprx-vision",
@@ -25,41 +25,28 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 02 223K 🇨🇳 - NEKO",
-      "server": "3.36.119.66",
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 02 8660K - NEKO",
+      "server": "13.124.183.182",
       "server_port": 443,
-      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "skdosirak.naviyam.co.kr",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
-          "short_id": "e04a526b0b09c765"
-        }
-      }
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 1330K 🇨🇳 - NEKO",
-        "🇰🇷 韩国 (South Korea) 02 223K 🇨🇳 - NEKO"
+        "🇰🇷 韩国 (South Korea) 01 1472K 🇨🇳 - NEKO",
+        "🇰🇷 韩国 (South Korea) 02 8660K - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 1330K 🇨🇳 - NEKO",
-        "🇰🇷 韩国 (South Korea) 02 223K 🇨🇳 - NEKO"
+        "🇰🇷 韩国 (South Korea) 01 1472K 🇨🇳 - NEKO",
+        "🇰🇷 韩国 (South Korea) 02 8660K - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

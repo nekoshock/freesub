@@ -4,23 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 14875K ⚠P - NEKO
-  server: 188.132.174.237
-  port: 44309
+- name: 🇹🇷 土耳其 (Turkey) 01 1111K - NEKO
+  server: 194.87.41.228
+  port: 443
   udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: JU2q16VbzePsdasZEbPXWT
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 14875K ⚠P - NEKO
+  - 🇹🇷 土耳其 (Turkey) 01 1111K - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 14875K ⚠P - NEKO
+  - 🇹🇷 土耳其 (Turkey) 01 1111K - NEKO
 rules:
 - MATCH,PROXIES

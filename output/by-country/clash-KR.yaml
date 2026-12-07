@@ -4,42 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 12152K - NEKO
-  server: 3.36.122.11
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 02 10894K - NEKO
+- name: 🇰🇷 韩国 (South Korea) 01 6812K - NEKO
   server: 13.124.183.182
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 03 295K ⚠P - NEKO
-  server: 203.236.144.48
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: NekoClaudeKorean2026!
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 12152K - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 10894K - NEKO
-  - 🇰🇷 韩国 (South Korea) 03 295K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 6812K - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 12152K - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 10894K - NEKO
-  - 🇰🇷 韩国 (South Korea) 03 295K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 6812K - NEKO
 rules:
 - MATCH,PROXIES

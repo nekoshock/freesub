@@ -4,8 +4,73 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大 (Canada) 01 2149K 🇨🇳 - NEKO
-  server: avgobeat.org
+- name: 🇨🇦 加拿大 (Canada) 01 25413K 🇨🇳 - NEKO
+  server: 66.70.179.198
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
+  tls: true
+  reality-opts:
+    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
+    short-id: d9706edfd06bbdd1
+  servername: www.google.com
+  client-fingerprint: edge
+- name: 🇨🇦 加拿大 (Canada) 02 31422K 🇨🇳 - NEKO
+  server: 172.67.143.104
+  port: 443
+  udp: true
+  type: vless
+  uuid: a214d671-56eb-4064-ae03-94f84c1ff1ea
+  tls: true
+  servername: wallweb-a214.acq.lat
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-a214.acq.lat
+- name: 🇨🇦 加拿大 (Canada) 03 2631K 🇨🇳 - NEKO
+  server: 149.248.55.175
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 758a3b08-dbf2-4ab6-9f32-92cceafe6d6d
+  tls: true
+  servername: e6pk0ecg.easyiran.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: e6pk0ecg.easyiran.org
+- name: 🇨🇦 加拿大 (Canada) 04 24760K ⚠P - NEKO
+  server: 54.39.96.233
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: gpw3chbi1bquce0s
+- name: 🇨🇦 加拿大 (Canada) 05 6204K ⚠P - NEKO
+  server: 23.162.200.198
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇦 加拿大 (Canada) 06 8410K ⚠P - NEKO
+  server: 134.195.196.211
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇦 加拿大 (Canada) 07 7214K 🇨🇳 - NEKO
+  server: 158.51.123.34
   port: 443
   udp: true
   type: vmess
@@ -18,59 +83,40 @@ proxies:
   network: ws
   ws-opts:
     path: /linkvws
-- name: 🇨🇦 加拿大 (Canada) 02 11926K 🇨🇳 - NEKO
+    headers:
+      Host: avgobeat.org
+- name: 🇨🇦 加拿大 (Canada) 08 23360K 🇨🇳 - NEKO
   server: 134.195.198.163
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: PmCqK98WqhSC
-- name: 🇨🇦 加拿大 (Canada) 03 10418K ⚠P - NEKO
-  server: 23.162.200.198
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇨🇦 加拿大 (Canada) 04 8254K ⚠P - NEKO
-  server: 54.39.96.233
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: gpw3chbi1bquce0s
-- name: 🇨🇦 加拿大 (Canada) 05 16068K 🇨🇳 - NEKO
-  server: 66.70.179.198
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
-  tls: true
-  reality-opts:
-    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-    short-id: d9706edfd06bbdd1
-  servername: www.google.com
-  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇦 加拿大 (Canada) 01 2149K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 02 11926K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 03 10418K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 04 8254K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 05 16068K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 01 25413K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 02 31422K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 03 2631K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 04 24760K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 05 6204K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 06 8410K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 07 7214K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 08 23360K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 (Canada) 01 2149K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 02 11926K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 03 10418K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 04 8254K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 05 16068K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 01 25413K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 02 31422K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 03 2631K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 04 24760K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 05 6204K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 06 8410K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 07 7214K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 08 23360K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

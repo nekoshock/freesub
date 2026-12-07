@@ -1,0 +1,32 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇭🇰 中国香港 (Hong Kong) 01 289K 🇨🇳 - NEKO
+  server: 82.29.36.252
+  port: 443
+  udp: true
+  type: vless
+  uuid: df0afe5d-4300-43fa-ae10-fece8bc90ee4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U
+  servername: www.mtr.com.hk
+  client-fingerprint: chrome
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇭🇰 中国香港 (Hong Kong) 01 289K 🇨🇳 - NEKO
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇭🇰 中国香港 (Hong Kong) 01 289K 🇨🇳 - NEKO
+rules:
+- MATCH,PROXIES

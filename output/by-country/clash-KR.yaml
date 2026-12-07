@@ -4,24 +4,57 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 6812K - NEKO
+- name: 🇰🇷 韩国 (South Korea) 01 8396K - NEKO
+  server: 3.36.122.11
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇰🇷 韩国 (South Korea) 02 8394K - NEKO
   server: 13.124.183.182
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
+- name: 🇰🇷 韩国 (South Korea) 03 360K 🇨🇳 - NEKO
+  server: 54.180.133.10
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: api-as.apivenue.com
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 04 399K ⚠P - NEKO
+  server: 54.180.133.10
+  port: 8443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 6812K - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 8396K - NEKO
+  - 🇰🇷 韩国 (South Korea) 02 8394K - NEKO
+  - 🇰🇷 韩国 (South Korea) 03 360K 🇨🇳 - NEKO
+  - 🇰🇷 韩国 (South Korea) 04 399K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 6812K - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 8396K - NEKO
+  - 🇰🇷 韩国 (South Korea) 02 8394K - NEKO
+  - 🇰🇷 韩国 (South Korea) 03 360K 🇨🇳 - NEKO
+  - 🇰🇷 韩国 (South Korea) 04 399K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

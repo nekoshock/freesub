@@ -4,32 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大 (Canada) 01 (家宽) 2078K 🇨🇳 - NEKO
-  server: 184.107.141.234
+- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 8650K 🇨🇳 - NEKO
+  server: 6eceedt.tr2.safetunn.shop
   port: 443
   udp: true
   type: vless
-  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
   tls: true
-  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇦 加拿大 (Canada) 01 (家宽) 2078K 🇨🇳 - NEKO
+  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 8650K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 (Canada) 01 (家宽) 2078K 🇨🇳 - NEKO
+  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 8650K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 01 11987K 🇨🇳 - NEKO",
+      "tag": "🇫🇮 芬兰 (Finland) 01 ⚠S12396K 🇨🇳 - NEKO",
       "server": "85.192.48.101",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-139b-b0a6-18597bca5c11",
@@ -26,28 +26,52 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 02 11002K 🇨🇳 - NEKO",
-      "server": "45.14.201.96",
+      "tag": "🇫🇮 芬兰 (Finland) 02 18907K 🇨🇳 - NEKO",
+      "server": "143.246.200.104",
       "server_port": 443,
-      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+      "uuid": "8de4d0ce-9cef-4192-b579-f88066d0101b",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "c3b9d8t.fi7.nodegate.club",
+        "server_name": "fi3.yndx-game.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 03 772K 🇨🇳 - NEKO",
+      "server": "fi-hel-1.opentun.net",
+      "server_port": 8443,
+      "uuid": "faf1e445-794c-4c2d-8838-ccd886c99e8b",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE",
-          "short_id": "470f6bb244a06faa"
+          "public_key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
+          "short_id": "be7988e8"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "opentun-grpc"
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 12036K 🇨🇳 - NEKO",
+      "tag": "🇫🇮 芬兰 (Finland) 04 18557K 🇨🇳 - NEKO",
       "server": "95.216.27.15",
       "server_port": 2054,
       "uuid": "68015e8f-7a89-458d-88e0-fb31d607c3e0",
@@ -66,40 +90,24 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 25145K 🇨🇳 - NEKO",
-      "server": "docs.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.plumstatic.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 芬兰 (Finland) 01 11987K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 02 11002K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 03 12036K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 04 25145K 🇨🇳 - NEKO"
+        "🇫🇮 芬兰 (Finland) 01 ⚠S12396K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 02 18907K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 03 772K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 04 18557K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 芬兰 (Finland) 01 11987K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 02 11002K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 03 12036K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 04 25145K 🇨🇳 - NEKO"
+        "🇫🇮 芬兰 (Finland) 01 ⚠S12396K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 02 18907K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 03 772K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 04 18557K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,58 +4,75 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 15789K 🇨🇳 - NEKO
-  server: 144.31.171.1
+- name: 🇵🇱 波兰 (Poland) 01 18571K 🇨🇳 - NEKO
+  server: 2.26.188.42
   port: 443
   udp: true
   type: vless
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: dab82fd3-2ca5-4379-bf52-28aff793c106
+  flow: xtls-rprx-vision
   tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 02 624K ⚠P - NEKO
+  reality-opts:
+    public-key: FLQuXYIBNP3fvac0E06vV99qN-643NkUvTEVaDDD83Q
+    short-id: 4b
+  servername: pl2-balancer.gmsc.store
+  client-fingerprint: qq
+- name: 🇵🇱 波兰 (Poland) 02 739K ⚠P - NEKO
   server: 217.30.10.44
   port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 03 587K ⚠P - NEKO
+- name: 🇵🇱 波兰 (Poland) 03 723K ⚠P - NEKO
   server: 217.30.10.44
   port: 9062
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 04 13447K 🇨🇳 - NEKO
+- name: 🇵🇱 波兰 (Poland) 04 15543K 🇨🇳 - NEKO
   server: 151.115.101.137
   port: 443
   udp: true
   type: trojan
-  password: Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v
+  password: BYJqNZa-zcV4DwuboogRHBc2RknDEKHV
   sni: static.24ip.me
   skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 05 6071K 🇨🇳 - NEKO
+  server: 217.11.164.195
+  port: 443
+  udp: true
+  type: vless
+  uuid: 743aa979-b073-4884-a4fb-a67ad7683d25
+  tls: true
+  reality-opts:
+    public-key: rUieohAZhBAPoON4i4OIOZiJexdEZfQEIaq5uDc7nH0
+    short-id: fc88b09e96dd89ad
+  servername: 8cb1f8g.pl5.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: b5211231c2f7
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 15789K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 624K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 03 587K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 04 13447K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 01 18571K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 739K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 03 723K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 04 15543K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 05 6071K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 15789K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 624K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 03 587K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 04 13447K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 01 18571K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 739K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 03 723K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 04 15543K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 05 6071K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

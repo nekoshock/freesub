@@ -4,8 +4,23 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01 12308K ⚠L20% ⚠P⚠C - NEKO
-  server: 196.198.111.205
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 2716K 🇨🇳 - NEKO
+  server: 2.27.243.120
+  port: 443
+  udp: true
+  type: vless
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  tls: true
+  servername: germanyhetz.onlineblog.ir
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 809K ⚠P - NEKO
+  server: 196.198.111.198
   port: 8443
   udp: true
   type: vless
@@ -19,12 +34,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 12308K ⚠L20% ⚠P⚠C - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 2716K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 809K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 12308K ⚠L20% ⚠P⚠C - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 2716K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 809K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

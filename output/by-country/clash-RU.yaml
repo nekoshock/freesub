@@ -1,0 +1,50 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇷🇺 俄罗斯 (Russia) 01 8175K 🇨🇳 - NEKO
+  server: 222.167.237.236
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
+  tls: true
+  servername: tansy-crest.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
+- name: 🇷🇺 俄罗斯 (Russia) 02 9224K 🇨🇳 - NEKO
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  type: vless
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  tls: true
+  servername: baza221.wba-pn.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: baza221.wba-pn.ru
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇷🇺 俄罗斯 (Russia) 01 8175K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 9224K 🇨🇳 - NEKO
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇷🇺 俄罗斯 (Russia) 01 8175K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 9224K 🇨🇳 - NEKO
+rules:
+- MATCH,PROXIES

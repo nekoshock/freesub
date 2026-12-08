@@ -4,28 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇾 马来西亚 (Malaysia) 01 5881K 🇨🇳 - NEKO
-  server: 47.250.37.244
+- name: 🇲🇾 马来西亚 (Malaysia) 01 3397K 🇨🇳 - NEKO
+  server: 47.250.209.214
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇲🇾 马来西亚 (Malaysia) 02 5809K 🇨🇳 - NEKO
-  server: 47.250.217.116
+- name: 🇲🇾 马来西亚 (Malaysia) 02 3858K 🇨🇳 - NEKO
+  server: 47.250.219.141
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇲🇾 马来西亚 (Malaysia) 03 5887K 🇨🇳 - NEKO
-  server: 47.250.51.167
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇲🇾 马来西亚 (Malaysia) 04 5927K 🇨🇳 - NEKO
+- name: 🇲🇾 马来西亚 (Malaysia) 03 3244K 🇨🇳 - NEKO
   server: 47.254.200.156
   port: 443
   udp: true
@@ -37,18 +30,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇲🇾 马来西亚 (Malaysia) 01 5881K 🇨🇳 - NEKO
-  - 🇲🇾 马来西亚 (Malaysia) 02 5809K 🇨🇳 - NEKO
-  - 🇲🇾 马来西亚 (Malaysia) 03 5887K 🇨🇳 - NEKO
-  - 🇲🇾 马来西亚 (Malaysia) 04 5927K 🇨🇳 - NEKO
+  - 🇲🇾 马来西亚 (Malaysia) 01 3397K 🇨🇳 - NEKO
+  - 🇲🇾 马来西亚 (Malaysia) 02 3858K 🇨🇳 - NEKO
+  - 🇲🇾 马来西亚 (Malaysia) 03 3244K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇾 马来西亚 (Malaysia) 01 5881K 🇨🇳 - NEKO
-  - 🇲🇾 马来西亚 (Malaysia) 02 5809K 🇨🇳 - NEKO
-  - 🇲🇾 马来西亚 (Malaysia) 03 5887K 🇨🇳 - NEKO
-  - 🇲🇾 马来西亚 (Malaysia) 04 5927K 🇨🇳 - NEKO
+  - 🇲🇾 马来西亚 (Malaysia) 01 3397K 🇨🇳 - NEKO
+  - 🇲🇾 马来西亚 (Malaysia) 02 3858K 🇨🇳 - NEKO
+  - 🇲🇾 马来西亚 (Malaysia) 03 3244K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇾 塞浦路斯 (Cyprus) 01 1656K 🇨🇳 - NEKO
-  server: 9a7c6ct.msk5.hopnode.icu
-  port: 443
+- name: 🇨🇾 塞浦路斯 (Cyprus) 01 ⚠S6147K 🇨🇳 - NEKO
+  server: 132.243.242.244
+  port: 9543
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: ''
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇾 塞浦路斯 (Cyprus) 01 1656K 🇨🇳 - NEKO
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 ⚠S6147K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇾 塞浦路斯 (Cyprus) 01 1656K 🇨🇳 - NEKO
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 ⚠S6147K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇷 法国 (France) 01 38993K 🇨🇳 - NEKO
-  server: fr3.starmy.store
+- name: 🇫🇷 法国 (France) 01 8410K 🇨🇳 - NEKO
+  server: 194.122.84.180
   port: 443
   udp: true
   type: vless
@@ -17,57 +17,46 @@ proxies:
     short-id: ee91aef543760cea
   servername: fr3.starmy.store
   client-fingerprint: random
-- name: 🇫🇷 法国 (France) 02 8868K 🇨🇳 - NEKO
-  server: presstv.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  tls: true
-  servername: d3cpw53jfl2hkb.cloudfront.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d3cpw53jfl2hkb.cloudfront.net
-- name: 🇫🇷 法国 (France) 03 22696K 🇨🇳 - NEKO
-  server: 78.17.208.185
-  port: 8444
-  udp: true
-  type: vless
-  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
-  tls: true
-  reality-opts:
-    public-key: ptE6ekYzSwe-1I300pZFUKuDyHHuoj6Cn6DgjnHSb0o
-    short-id: 3db7a121449d89da
-  servername: 78-17-208-185.sslip.io
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇫🇷 法国 (France) 04 8906K 🇨🇳 - NEKO
+- name: 🇫🇷 法国 (France) 02 ⚠S11573K 🇨🇳 - NEKO
   server: 23.162.152.245
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: ySGkGhr2sKHV
-- name: 🇫🇷 法国 (France) 05 41446K 🇨🇳 - NEKO
-  server: 62.210.91.2
-  port: 23576
+- name: 🇫🇷 法国 (France) 03 3031K 🇨🇳 - NEKO
+  server: upload.plumstatic.com
+  port: 443
   udp: true
   type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  tls: true
+  servername: upload.plumstatic.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇫🇷 法国 (France) 04 8207K 🇨🇳 - NEKO
+  server: 51.77.217.70
+  port: 2053
+  udp: true
+  type: vless
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
   tls: true
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 06 8065K 🇨🇳 - NEKO
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+    short-id: a20cbc598110b179
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇫🇷 法国 (France) 05 9252K ⚠P - NEKO
+  server: 198.244.202.215
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 06 932K 🇨🇳 - NEKO
   server: 62.210.91.10
   port: 23576
   udp: true
@@ -80,20 +69,33 @@ proxies:
     short-id: '01'
   servername: fuck.rkn
   client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 07 8215K 🇨🇳 - NEKO
-  server: 167.17.64.42
-  port: 52014
+- name: 🇫🇷 法国 (France) 07 8311K ⚠P - NEKO
+  server: 167.17.64.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 08 9099K ⚠P - NEKO
+  server: 198.244.201.129
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 09 29533K 🇨🇳 - NEKO
+  server: 62.210.91.2
+  port: 23576
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: safari
-- name: 🇫🇷 法国 (France) 08 8318K 🇨🇳 - NEKO
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 10 8681K 🇨🇳 - NEKO
   server: 172.99.189.133
   port: 52014
   udp: true
@@ -106,45 +108,27 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇫🇷 法国 (France) 09 24250K 🇨🇳 - NEKO
-  server: 51.77.217.70
-  port: 2053
+- name: 🇫🇷 法国 (France) 11 8813K 🇨🇳 - NEKO
+  server: 167.17.64.42
+  port: 52014
   udp: true
   type: vless
-  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
-    short-id: a20cbc598110b179
-  servername: www.cloudflare.com
-  client-fingerprint: edge
-- name: 🇫🇷 法国 (France) 10 10065K 🇨🇳 - NEKO
-  server: upload.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  tls: true
-  servername: upload.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇫🇷 法国 (France) 11 34497K ⚠P - NEKO
-  server: 167.17.64.22
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: safari
+- name: 🇫🇷 法国 (France) 12 8169K ⚠P - NEKO
+  server: 172.99.189.142
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 12 16624K ⚠P - NEKO
-  server: 198.244.202.215
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 13 8323K ⚠P - NEKO
+- name: 🇫🇷 法国 (France) 13 35180K ⚠P - NEKO
   server: 23.162.152.127
   port: 1270
   udp: true
@@ -155,14 +139,21 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 14 41193K ⚠P - NEKO
-  server: 167.17.64.175
+- name: 🇫🇷 法国 (France) 14 37507K ⚠P - NEKO
+  server: 38.109.228.110
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 15 34652K ⚠P - NEKO
+- name: 🇫🇷 法国 (France) 15 8151K ⚠P - NEKO
+  server: 23.162.152.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 16 8479K ⚠P - NEKO
   server: 162.19.82.57
   port: 1270
   udp: true
@@ -173,8 +164,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 16 8499K ⚠P - NEKO
-  server: 172.99.189.239
+- name: 🇫🇷 法国 (France) 17 8298K ⚠P - NEKO
+  server: 91.134.35.72
   port: 1270
   udp: true
   type: vmess
@@ -184,7 +175,78 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 17 ⚠S5462K 🇨🇳 - NEKO
+- name: 🇫🇷 法国 (France) 18 8786K ⚠P - NEKO
+  server: 46.105.222.156
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 19 8304K ⚠P - NEKO
+  server: 167.17.64.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 20 75107K ⚠P - NEKO
+  server: 46.105.222.157
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 21 19106K 🇨🇳 - NEKO
+  server: 195.216.168.239
+  port: 9543
+  udp: true
+  type: vless
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 22 8809K ⚠P - NEKO
+  server: 46.105.222.155
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 23 8799K ⚠P - NEKO
+  server: 46.105.222.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 24 14858K ⚠P - NEKO
+  server: 167.17.64.175
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 25 8184K 🇨🇳 - NEKO
   server: 167.17.64.176
   port: 52014
   udp: true
@@ -196,9 +258,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 18 34006K ⚠P - NEKO
-  server: 79.137.99.183
+  client-fingerprint: safari
+- name: 🇫🇷 法国 (France) 26 8152K ⚠P - NEKO
+  server: 172.99.189.239
   port: 1270
   udp: true
   type: vmess
@@ -208,90 +270,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 19 30986K ⚠P - NEKO
-  server: 46.105.222.156
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 20 19897K ⚠P - NEKO
-  server: 46.105.222.153
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 21 50812K ⚠P - NEKO
-  server: 23.162.152.22
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 22 32475K ⚠P - NEKO
-  server: 46.105.222.155
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 23 31607K ⚠P - NEKO
-  server: 46.105.222.157
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 24 36540K ⚠P - NEKO
-  server: 91.134.35.72
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 25 21177K ⚠P - NEKO
-  server: 79.137.99.183
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 26 35161K ⚠P - NEKO
-  server: 167.17.64.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 27 8270K ⚠P - NEKO
-  server: leviko-gb2035.shopingggg.ir
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 28 14295K 🇨🇳 - NEKO
+- name: 🇫🇷 法国 (France) 27 25411K 🇨🇳 - NEKO
   server: 54.37.136.194
   port: 2053
   udp: true
@@ -303,14 +282,7 @@ proxies:
     short-id: c11f8da39d01266b
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 29 15722K ⚠P - NEKO
-  server: 172.99.189.142
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 30 1135K ⚠L20% 🇨🇳 - NEKO
+- name: 🇫🇷 法国 (France) 28 1449K 🇨🇳 - NEKO
   server: 195.216.168.101
   port: 9543
   udp: true
@@ -322,8 +294,41 @@ proxies:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: 123abcdf
   servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 29 5674K ⚠P - NEKO
+  server: 51.68.34.78
+  port: 20275
+  udp: true
+  type: vless
+  uuid: 1f6c7131-2910-4e5e-9703-e489c4da0031
+  network: ws
+  ws-opts:
+    path: /vless-5
+    headers:
+      Host: 51.68.34.78
+- name: 🇫🇷 法国 (France) 30 24511K 🇨🇳 - NEKO
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: a9b542bb-38ef-4cb4-9bba-0741f84222af
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 31 5229K 🇨🇳 - NEKO
+- name: 🇫🇷 法国 (France) 31 14684K ⚠P - NEKO
+  server: fr30.enzonic.com
+  port: 25707
+  udp: true
+  type: vless
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇫🇷 法国 (France) 32 ⚠S1937K 🇨🇳 - NEKO
   server: 161.97.160.224
   port: 443
   udp: true
@@ -340,72 +345,74 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇫🇷 法国 (France) 01 38993K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 02 8868K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 03 22696K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 04 8906K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 05 41446K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 06 8065K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 07 8215K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 08 8318K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 09 24250K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 10 10065K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 11 34497K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 12 16624K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 13 8323K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 14 41193K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 15 34652K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 16 8499K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 17 ⚠S5462K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 18 34006K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 19 30986K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 20 19897K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 21 50812K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 22 32475K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 23 31607K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 24 36540K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 25 21177K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 26 35161K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 27 8270K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 28 14295K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 29 15722K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 30 1135K ⚠L20% 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 31 5229K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 01 8410K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 02 ⚠S11573K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 03 3031K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 04 8207K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 05 9252K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 06 932K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 07 8311K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 08 9099K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 09 29533K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 10 8681K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 11 8813K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 12 8169K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 13 35180K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 14 37507K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 15 8151K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 16 8479K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 17 8298K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 18 8786K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 19 8304K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 20 75107K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 21 19106K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 22 8809K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 23 8799K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 24 14858K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 25 8184K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 26 8152K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 27 25411K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 28 1449K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 29 5674K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 30 24511K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 31 14684K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 32 ⚠S1937K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇷 法国 (France) 01 38993K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 02 8868K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 03 22696K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 04 8906K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 05 41446K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 06 8065K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 07 8215K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 08 8318K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 09 24250K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 10 10065K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 11 34497K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 12 16624K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 13 8323K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 14 41193K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 15 34652K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 16 8499K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 17 ⚠S5462K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 18 34006K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 19 30986K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 20 19897K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 21 50812K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 22 32475K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 23 31607K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 24 36540K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 25 21177K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 26 35161K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 27 8270K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 28 14295K 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 29 15722K ⚠P - NEKO
-  - 🇫🇷 法国 (France) 30 1135K ⚠L20% 🇨🇳 - NEKO
-  - 🇫🇷 法国 (France) 31 5229K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 01 8410K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 02 ⚠S11573K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 03 3031K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 04 8207K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 05 9252K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 06 932K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 07 8311K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 08 9099K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 09 29533K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 10 8681K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 11 8813K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 12 8169K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 13 35180K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 14 37507K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 15 8151K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 16 8479K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 17 8298K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 18 8786K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 19 8304K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 20 75107K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 21 19106K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 22 8809K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 23 8799K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 24 14858K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 25 8184K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 26 8152K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 27 25411K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 28 1449K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 29 5674K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 30 24511K 🇨🇳 - NEKO
+  - 🇫🇷 法国 (France) 31 14684K ⚠P - NEKO
+  - 🇫🇷 法国 (France) 32 ⚠S1937K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

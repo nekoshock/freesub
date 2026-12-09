@@ -5,10 +5,10 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 8175K 🇨🇳 - NEKO",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 9367K 🇨🇳 - NEKO",
       "server": "222.167.237.236",
       "server_port": 443,
-      "uuid": "6a5c4777-1341-47ac-acc2-edd4473df18d",
+      "uuid": "c8e7e1f9-64b3-41bf-a3f8-43bf297137b5",
       "tls": {
         "enabled": true,
         "server_name": "tansy-crest.cdn.cachefleet.com",
@@ -28,23 +28,125 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 9224K 🇨🇳 - NEKO",
-      "server": "5.23.53.44",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 23831K 🇨🇳 - NEKO",
+      "server": "187.55.172.172",
       "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "uuid": "36c7a91d-d589-4c26-ac59-a4999d700eb2",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
+        "server_name": "news.cityguide.site",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 12548K ⚠P⚠U - NEKO",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 ⚠S14049K 🇨🇳 - NEKO",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
+        "path": "/wsnl"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 820K ⚠P - NEKO",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 15678K ⚠C - NEKO",
+      "server": "81.177.219.9",
+      "server_port": 443,
+      "uuid": "c7cfb9df-6669-0001-b067-a6cebd156aa9",
+      "tls": {
+        "enabled": true,
+        "server_name": "qospnctxoflmacqsro.fcloudservices.site",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 15996K ⚠L20% 🇨🇳 - NEKO",
+      "server": "9a7c6ct.msk5.hopnode.icu",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "9a7c6ct.msk5.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
+          "short_id": "2c88f347d4db6b6c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 19112K ⚠P - NEKO",
+      "server": "37.27.90.102",
+      "server_port": 2053,
+      "uuid": "b789f9f2-4c24-49f5-8c8d-d023b8777f3f",
+      "tls": {
+        "enabled": true,
+        "server_name": "senflarelink-node-s5t61x.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
         "headers": {
-          "Host": "baza221.wba-pn.ru"
+          "Host": "senflarelink-node-s5t61x.pages.dev"
         }
       }
     },
@@ -53,16 +155,28 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 8175K 🇨🇳 - NEKO",
-        "🇷🇺 俄罗斯 (Russia) 02 9224K 🇨🇳 - NEKO"
+        "🇷🇺 俄罗斯 (Russia) 01 9367K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 02 23831K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 03 12548K ⚠P⚠U - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 04 ⚠S14049K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 05 820K ⚠P - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 06 15678K ⚠C - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 07 15996K ⚠L20% 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 08 19112K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 8175K 🇨🇳 - NEKO",
-        "🇷🇺 俄罗斯 (Russia) 02 9224K 🇨🇳 - NEKO"
+        "🇷🇺 俄罗斯 (Russia) 01 9367K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 02 23831K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 03 12548K ⚠P⚠U - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 04 ⚠S14049K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 05 820K ⚠P - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 06 15678K ⚠C - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 07 15996K ⚠L20% 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 08 19112K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

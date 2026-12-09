@@ -4,12 +4,12 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 8175K 🇨🇳 - NEKO
+- name: 🇷🇺 俄罗斯 (Russia) 01 9367K 🇨🇳 - NEKO
   server: 222.167.237.236
   port: 443
   udp: true
   type: vless
-  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
+  uuid: c8e7e1f9-64b3-41bf-a3f8-43bf297137b5
   tls: true
   servername: tansy-crest.cdn.cachefleet.com
   skip-cert-verify: false
@@ -17,34 +17,108 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 3fa1cdac1830d911
-- name: 🇷🇺 俄罗斯 (Russia) 02 9224K 🇨🇳 - NEKO
-  server: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 02 23831K 🇨🇳 - NEKO
+  server: 187.55.172.172
   port: 443
   udp: true
   type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
+  flow: xtls-rprx-vision
   tls: true
-  servername: baza221.wba-pn.ru
+  servername: news.cityguide.site
   skip-cert-verify: false
   client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 03 12548K ⚠P⚠U - NEKO
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 04 ⚠S14049K 🇨🇳 - NEKO
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  udp: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /wsnl
+- name: 🇷🇺 俄罗斯 (Russia) 05 820K ⚠P - NEKO
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+- name: 🇷🇺 俄罗斯 (Russia) 06 15678K ⚠C - NEKO
+  server: 81.177.219.9
+  port: 443
+  udp: true
+  type: vless
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
+  tls: true
+  servername: qospnctxoflmacqsro.fcloudservices.site
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 07 15996K ⚠L20% 🇨🇳 - NEKO
+  server: 9a7c6ct.msk5.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  servername: 9a7c6ct.msk5.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 08 19112K ⚠P - NEKO
+  server: 37.27.90.102
+  port: 2053
+  udp: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-s5t61x.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: baza221.wba-pn.ru
+      Host: senflarelink-node-s5t61x.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 8175K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 9224K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 9367K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 23831K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 03 12548K ⚠P⚠U - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 04 ⚠S14049K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 05 820K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 06 15678K ⚠C - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 07 15996K ⚠L20% 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 08 19112K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 8175K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 9224K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 9367K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 23831K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 03 12548K ⚠P⚠U - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 04 ⚠S14049K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 05 820K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 06 15678K ⚠C - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 07 15996K ⚠L20% 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 08 19112K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

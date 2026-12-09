@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇷 克罗地亚 (Croatia) 01 12289K 🇨🇳 - NEKO
-  server: 45.95.169.44
+- name: 🇭🇷 克罗地亚 (Croatia) 01 8732K 🇨🇳 - NEKO
+  server: shop-2pbd.sagereef.org
   port: 443
   udp: true
   type: vless
@@ -17,7 +17,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
-- name: 🇭🇷 克罗地亚 (Croatia) 02 11962K 🇨🇳 - NEKO
+- name: 🇭🇷 克罗地亚 (Croatia) 02 4858K 🇨🇳 - NEKO
   server: 45.95.169.35
   port: 443
   udp: true
@@ -30,7 +30,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
-- name: 🇭🇷 克罗地亚 (Croatia) 03 18935K 🇨🇳 - NEKO
+- name: 🇭🇷 克罗地亚 (Croatia) 03 4252K 🇨🇳 - NEKO
   server: 45.95.169.31
   port: 443
   udp: true
@@ -39,7 +39,7 @@ proxies:
   tls: true
   servername: cloud-3ijg.sagereef.org
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
@@ -48,16 +48,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇭🇷 克罗地亚 (Croatia) 01 12289K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 02 11962K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 03 18935K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 01 8732K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 02 4858K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 03 4252K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇷 克罗地亚 (Croatia) 01 12289K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 02 11962K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 03 18935K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 01 8732K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 02 4858K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 03 4252K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

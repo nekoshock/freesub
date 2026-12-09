@@ -5,8 +5,29 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 208K ⚠P - NEKO",
-      "server": "104.16.7.70",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 6928K 🇨🇳 - NEKO",
+      "server": "84.75.64.201",
+      "server_port": 443,
+      "uuid": "0c68b325-5c39-4b0d-b528-cdab82fc767e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "6afe6ft.ee1.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU",
+          "short_id": "83ccdf1a74af46f1"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 395K ⚠P - NEKO",
+      "server": "104.16.6.70",
       "server_port": 2095,
       "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f",
       "transport": {
@@ -16,33 +37,20 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 771K ⚠P - NEKO",
-      "server": "196.198.111.205",
-      "server_port": 8443,
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6b128932-v4.cervantes.org.uk",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇪 爱沙尼亚 (Estonia) 01 208K ⚠P - NEKO",
-        "🇪🇪 爱沙尼亚 (Estonia) 02 771K ⚠P - NEKO"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 6928K 🇨🇳 - NEKO",
+        "🇪🇪 爱沙尼亚 (Estonia) 02 395K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇪 爱沙尼亚 (Estonia) 01 208K ⚠P - NEKO",
-        "🇪🇪 爱沙尼亚 (Estonia) 02 771K ⚠P - NEKO"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 6928K 🇨🇳 - NEKO",
+        "🇪🇪 爱沙尼亚 (Estonia) 02 395K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,7 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇸 西班牙 (Spain) 01 8937K 🇨🇳 - NEKO
+- name: 🇪🇸 西班牙 (Spain) 01 8118K ⚠P - NEKO
+  server: 5.188.181.201
+  port: 9027
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+- name: 🇪🇸 西班牙 (Spain) 02 2128K ⚠P - NEKO
+  server: 5.188.181.201
+  port: 9000
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: a3GFYt36Sm82Vys9
+- name: 🇪🇸 西班牙 (Spain) 03 14765K 🇨🇳 - NEKO
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -15,60 +29,51 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: ios
-- name: 🇪🇸 西班牙 (Spain) 02 ⚠S8811K 🇨🇳 - NEKO
+  client-fingerprint: edge
+- name: 🇪🇸 西班牙 (Spain) 04 18289K ⚠P - NEKO
+  server: 213.182.201.91
+  port: 3090
+  udp: true
+  type: vless
+  uuid: a0f9fb3c-4210-4f0f-93e1-e18d1af5c9c7
+  network: grpc
+  grpc-opts:
+    grpc-service-name: vless
+- name: 🇪🇸 西班牙 (Spain) 05 6052K - NEKO
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 03 ⚠S9075K 🇨🇳 - NEKO
+- name: 🇪🇸 西班牙 (Spain) 06 6309K - NEKO
   server: 108.181.121.178
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 04 8181K 🇨🇳 - NEKO
-  server: 179.255.176.26
-  port: 20113
-  udp: true
-  type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY
-    short-id: fcfff30694e4a94b
-  servername: betmenvpn.store
-  client-fingerprint: random
-- name: 🇪🇸 西班牙 (Spain) 05 ⚠S5512K ⚠P - NEKO
-  server: 5.188.181.201
-  port: 9000
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: a3GFYt36Sm82Vys9
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇸 西班牙 (Spain) 01 8937K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 02 ⚠S8811K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 03 ⚠S9075K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 04 8181K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 05 ⚠S5512K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 01 8118K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 02 2128K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 03 14765K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 04 18289K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 05 6052K - NEKO
+  - 🇪🇸 西班牙 (Spain) 06 6309K - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇸 西班牙 (Spain) 01 8937K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 02 ⚠S8811K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 03 ⚠S9075K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 04 8181K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 05 ⚠S5512K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 01 8118K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 02 2128K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 03 14765K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 04 18289K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 05 6052K - NEKO
+  - 🇪🇸 西班牙 (Spain) 06 6309K - NEKO
 rules:
 - MATCH,PROXIES

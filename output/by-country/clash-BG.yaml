@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇬 保加利亚 (Bulgaria) 01 9632K 🇨🇳 - NEKO
+- name: 🇧🇬 保加利亚 (Bulgaria) 01 5228K 🇨🇳 - NEKO
   server: 131.123.42.245
   port: 443
   udp: true
@@ -12,20 +12,7 @@ proxies:
   password: 93cd9d9c-5cb8-4377-8604-0c366d424282
   sni: bg.santexsaratov.com
   skip-cert-verify: false
-- name: 🇧🇬 保加利亚 (Bulgaria) 02 20171K 🇨🇳 - NEKO
-  server: leviko-bg7273.shopingggg.ir
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6589c320-db68-43cd-a273-b46299bab355
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
-    short-id: 77bb0d07bddbc832
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-- name: 🇧🇬 保加利亚 (Bulgaria) 03 16782K 🇨🇳 - NEKO
+- name: 🇧🇬 保加利亚 (Bulgaria) 02 426K 🇨🇳 - NEKO
   server: 195.123.226.21
   port: 443
   udp: true
@@ -38,7 +25,14 @@ proxies:
     short-id: 77bb0d07bddbc832
   servername: gateway.icloud.com
   client-fingerprint: firefox
-- name: 🇧🇬 保加利亚 (Bulgaria) 04 19923K 🇨🇳 - NEKO
+- name: 🇧🇬 保加利亚 (Bulgaria) 03 5480K ⚠P - NEKO
+  server: 213.183.63.60
+  port: 9064
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: cp8pRSUAyLhTfVWH
+- name: 🇧🇬 保加利亚 (Bulgaria) 04 ⚠S3997K 🇨🇳 - NEKO
   server: 170.168.43.28
   port: 443
   udp: true
@@ -51,32 +45,23 @@ proxies:
     short-id: c8ac2d3510a3907b
   servername: betmenvpn.store
   client-fingerprint: ''
-- name: 🇧🇬 保加利亚 (Bulgaria) 05 8301K ⚠P - NEKO
-  server: 213.183.63.60
-  port: 9064
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: cp8pRSUAyLhTfVWH
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇬 保加利亚 (Bulgaria) 01 9632K 🇨🇳 - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 02 20171K 🇨🇳 - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 03 16782K 🇨🇳 - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 04 19923K 🇨🇳 - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 05 8301K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 01 5228K 🇨🇳 - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 02 426K 🇨🇳 - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 03 5480K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 04 ⚠S3997K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇬 保加利亚 (Bulgaria) 01 9632K 🇨🇳 - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 02 20171K 🇨🇳 - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 03 16782K 🇨🇳 - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 04 19923K 🇨🇳 - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 05 8301K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 01 5228K 🇨🇳 - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 02 426K 🇨🇳 - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 03 5480K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 04 ⚠S3997K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

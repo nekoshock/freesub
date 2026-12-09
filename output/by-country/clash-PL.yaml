@@ -4,7 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 21652K 🇨🇳 - NEKO
+- name: 🇵🇱 波兰 (Poland) 01 13859K 🇨🇳 - NEKO
+  server: 144.31.171.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 02 8485K 🇨🇳 - NEKO
   server: 144.31.4.91
   port: 443
   udp: true
@@ -17,106 +30,38 @@ proxies:
     short-id: c47eebaddf019503
   servername: pl2.nfnpx.online
   client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 02 427K ⚠P - NEKO
-  server: 51.83.225.123
-  port: 8443
-  udp: true
-  type: vmess
-  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
-  alterId: 0
-  cipher: auto
-- name: 🇵🇱 波兰 (Poland) 03 640K ⚠P - NEKO
-  server: 217.30.10.44
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 04 545K ⚠P - NEKO
+- name: 🇵🇱 波兰 (Poland) 03 4719K ⚠P - NEKO
   server: 217.30.10.44
   port: 9062
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 05 9292K 🇨🇳 - NEKO
-  server: 77.83.198.35
-  port: 443
+- name: 🇵🇱 波兰 (Poland) 04 4865K ⚠P⚠U - NEKO
+  server: ru1.olympicvpn.online
+  port: 2090
   udp: true
-  type: vless
-  uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
-    short-id: ade1cf236f098397
-  servername: 6a64d6t.pl5.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 06 33427K 🇨🇳 - NEKO
-  server: 217.60.25.67
-  port: 443
-  udp: true
-  type: vless
-  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
-  flow: xtls-rprx-vision
-  tls: true
-  servername: docs.mediadocs.online
+  type: hysteria2
+  password: 8bbd1025-182e-4aa5-a745-6b8911ed4394
+  sni: ru1.olympicvpn.online
   skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 07 23232K 🇨🇳 - NEKO
-  server: 151.115.101.137
-  port: 443
-  udp: true
-  type: trojan
-  password: B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg
-  sni: static.24ip.me
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 08 200K 🇨🇳 - NEKO
-  server: 95e489t.pl17.hopnode.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: 1463e3da6fb051f8
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 09 495K ⚠P - NEKO
-  server: credit.last-man-app.tokenized.name
-  port: 21652
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: adgmxvCMpQrseAKMNL4jpL46M9go7CjHvvrdVuRy5Fg=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 21652K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 427K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 03 640K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 04 545K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 05 9292K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 06 33427K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 07 23232K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 08 200K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 09 495K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 01 13859K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 8485K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 4719K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 04 4865K ⚠P⚠U - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 21652K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 427K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 03 640K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 04 545K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 05 9292K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 06 33427K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 07 23232K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 08 200K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 09 495K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 01 13859K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 8485K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 4719K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 04 4865K ⚠P⚠U - NEKO
 rules:
 - MATCH,PROXIES

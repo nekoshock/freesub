@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇷 巴西 (Brazil) 01 18563K 🇨🇳 - NEKO
+- name: 🇧🇷 巴西 (Brazil) 01 9395K 🇨🇳 - NEKO
   server: 172.233.21.78
   port: 65008
   udp: true
@@ -17,29 +17,8 @@ proxies:
     short-id: 1f2519bb96e5589c
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇧🇷 巴西 (Brazil) 02 6694K ⚠P⚠U - NEKO
-  server: 137.131.177.121
-  port: 20000
-  udp: true
-  type: hysteria2
-  password: z/yIxn3sBV03PkAxbnX8rg==
-  sni: hy2-br.whuiy.xyz
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: z/yIxn3sBV03PkAxbnX8rg==
-- name: 🇧🇷 巴西 (Brazil) 03 13285K ⚠P - NEKO
+- name: 🇧🇷 巴西 (Brazil) 02 3937K ⚠P - NEKO
   server: 103.88.232.55
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 04 882K ⚠P - NEKO
-  server: 103.14.27.207
   port: 1270
   udp: true
   type: vmess
@@ -54,18 +33,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇧🇷 巴西 (Brazil) 01 18563K 🇨🇳 - NEKO
-  - 🇧🇷 巴西 (Brazil) 02 6694K ⚠P⚠U - NEKO
-  - 🇧🇷 巴西 (Brazil) 03 13285K ⚠P - NEKO
-  - 🇧🇷 巴西 (Brazil) 04 882K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 01 9395K 🇨🇳 - NEKO
+  - 🇧🇷 巴西 (Brazil) 02 3937K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇷 巴西 (Brazil) 01 18563K 🇨🇳 - NEKO
-  - 🇧🇷 巴西 (Brazil) 02 6694K ⚠P⚠U - NEKO
-  - 🇧🇷 巴西 (Brazil) 03 13285K ⚠P - NEKO
-  - 🇧🇷 巴西 (Brazil) 04 882K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 01 9395K 🇨🇳 - NEKO
+  - 🇧🇷 巴西 (Brazil) 02 3937K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

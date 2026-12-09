@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 14606K 🇨🇳 - NEKO
-  server: 188.132.174.106
+- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 7691K 🇨🇳 - NEKO
+  server: 38.17.64.196
   port: 443
   udp: true
   type: vless
@@ -17,32 +17,17 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 02 (家宽) 496K 🇨🇳 - NEKO
-  server: 186.244.245.117
-  port: 443
-  udp: true
-  type: vless
-  uuid: 996e64f3-33f4-4cf1-8c0b-34221c2660a2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
-    short-id: c5265be9bcd5c30c
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 14606K 🇨🇳 - NEKO
-  - 🇺🇸 美国 (United States) 02 (家宽) 496K 🇨🇳 - NEKO
+  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 7691K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 14606K 🇨🇳 - NEKO
-  - 🇺🇸 美国 (United States) 02 (家宽) 496K 🇨🇳 - NEKO
+  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 7691K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

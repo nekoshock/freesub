@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 芬兰 (Finland) 01 9389K 🇨🇳 - NEKO
+- name: 🇫🇮 芬兰 (Finland) 01 ⚠S12190K 🇨🇳 - NEKO
   server: 85.192.48.101
   port: 443
   udp: true
@@ -17,7 +17,15 @@ proxies:
     short-id: c47eebaddf019503
   servername: fin1.nfnpx.online
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 02 9035K 🇨🇳 - NEKO
+- name: 🇫🇮 芬兰 (Finland) 02 15536K 🇨🇳 - NEKO
+  server: 31.76.21.209
+  port: 443
+  udp: true
+  type: hysteria2
+  password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
+  sni: pine60.gazette.help
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 03 17480K 🇨🇳 - NEKO
   server: 95.216.27.15
   port: 2054
   udp: true
@@ -29,34 +37,38 @@ proxies:
     short-id: abc0f18b2c98bc7e
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 03 8677K 🇨🇳 - NEKO
-  server: 196.196.204.165
-  port: 25353
+- name: 🇫🇮 芬兰 (Finland) 04 3663K 🇨🇳 - NEKO
+  server: ad6bb4g.fi21.hopnode.icu
+  port: 443
   udp: true
   type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
+  uuid: e42b7d8e-7754-462a-8385-577de9fd117b
   tls: true
   reality-opts:
-    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
-    short-id: 664b92f5168dd1b4
-  servername: storage-finland.peregrine-sub.net
+    public-key: rkax-LU-XEcZT3AWVKkSZPb17QpoSHJcU3yAGcQlmSo
+    short-id: 5b16341515b4d808
+  servername: ad6bb4g.fi21.hopnode.icu
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7fd13c9b9cee
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇮 芬兰 (Finland) 01 9389K 🇨🇳 - NEKO
-  - 🇫🇮 芬兰 (Finland) 02 9035K 🇨🇳 - NEKO
-  - 🇫🇮 芬兰 (Finland) 03 8677K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 01 ⚠S12190K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 02 15536K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 03 17480K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 04 3663K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 芬兰 (Finland) 01 9389K 🇨🇳 - NEKO
-  - 🇫🇮 芬兰 (Finland) 02 9035K 🇨🇳 - NEKO
-  - 🇫🇮 芬兰 (Finland) 03 8677K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 01 ⚠S12190K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 02 15536K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 03 17480K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 04 3663K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

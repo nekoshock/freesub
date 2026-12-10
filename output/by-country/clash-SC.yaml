@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇨 塞舌尔 (Seychelles) 01 14492K 🇨🇳 - NEKO
+- name: 🇸🇨 塞舌尔 (Seychelles) 01 ⚠S12749K 🇨🇳 - NEKO
   server: 201.4.100.9
   port: 443
   udp: true
@@ -17,8 +17,8 @@ proxies:
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
   client-fingerprint: random
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 11972K 🇨🇳 - NEKO
-  server: 45.145.56.45
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 5519K 🇨🇳 - NEKO
+  server: leviko-de0840.shopingggg.ir
   port: 443
   udp: true
   type: vless
@@ -26,11 +26,22 @@ proxies:
   tls: true
   servername: 45.145.56.78
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 1286K 🇨🇳 - NEKO
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 11697K 🇨🇳 - NEKO
+  server: 132.243.223.7
+  port: 443
+  udp: true
+  type: trojan
+  password: RYu8qCUwDP80Ts6d36977u6o0ea1qb0U
+  sni: fl.global-cdn.org
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ajv
+- name: 🇸🇨 塞舌尔 (Seychelles) 04 699K 🇨🇳 - NEKO
   server: 196.242.3.52
   port: 443
   udp: true
@@ -48,16 +59,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇸🇨 塞舌尔 (Seychelles) 01 14492K 🇨🇳 - NEKO
-  - 🇸🇨 塞舌尔 (Seychelles) 02 11972K 🇨🇳 - NEKO
-  - 🇸🇨 塞舌尔 (Seychelles) 03 1286K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 01 ⚠S12749K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 02 5519K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 03 11697K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 04 699K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇨 塞舌尔 (Seychelles) 01 14492K 🇨🇳 - NEKO
-  - 🇸🇨 塞舌尔 (Seychelles) 02 11972K 🇨🇳 - NEKO
-  - 🇸🇨 塞舌尔 (Seychelles) 03 1286K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 01 ⚠S12749K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 02 5519K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 03 11697K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 04 699K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

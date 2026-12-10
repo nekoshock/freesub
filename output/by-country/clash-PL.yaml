@@ -4,7 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 13859K 🇨🇳 - NEKO
+- name: 🇵🇱 波兰 (Poland) 01 22924K 🇨🇳 - NEKO
+  server: 82.22.41.62
+  port: 443
+  udp: true
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+  servername: usher.ttvnw.net
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 02 17503K 🇨🇳 - NEKO
+  server: 84.75.64.244
+  port: 443
+  udp: true
+  type: vless
+  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
+  tls: true
+  reality-opts:
+    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
+    short-id: 3931b14844ada3ca
+  servername: 619d4dt.pl12.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 03 27774K 🇨🇳 - NEKO
   server: 144.31.171.12
   port: 443
   udp: true
@@ -17,51 +42,79 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 02 8485K 🇨🇳 - NEKO
-  server: 144.31.4.91
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: pl2.nfnpx.online
-  client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 03 4719K ⚠P - NEKO
+- name: 🇵🇱 波兰 (Poland) 04 706K ⚠P - NEKO
   server: 217.30.10.44
   port: 9062
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 04 4865K ⚠P⚠U - NEKO
-  server: ru1.olympicvpn.online
-  port: 2090
+- name: 🇵🇱 波兰 (Poland) 05 708K ⚠P - NEKO
+  server: 217.30.10.44
+  port: 9041
   udp: true
-  type: hysteria2
-  password: 8bbd1025-182e-4aa5-a745-6b8911ed4394
-  sni: ru1.olympicvpn.online
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 (Poland) 06 9331K 🇨🇳 - NEKO
+  server: 77.83.198.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
+    short-id: ade1cf236f098397
+  servername: 6a64d6t.pl5.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 07 19845K 🇨🇳 - NEKO
+  server: mirror-poland.peregrine-sub.net
+  port: 25320
+  udp: true
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: B83DAn301ykYkwRRmvkZwB_3YAIuZxlC7LsROat4sk4
+    short-id: f87d50c26ab9ee8e
+  servername: mirror-poland.peregrine-sub.net
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 08 20821K 🇨🇳 - NEKO
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  type: trojan
+  password: BYJqNZa-zcV4DwuboogRHBc2RknDEKHV
+  sni: static.24ip.me
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 13859K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 8485K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 4719K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 04 4865K ⚠P⚠U - NEKO
+  - 🇵🇱 波兰 (Poland) 01 22924K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 17503K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 27774K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 04 706K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 05 708K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 06 9331K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 07 19845K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 08 20821K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 13859K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 8485K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 4719K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 04 4865K ⚠P⚠U - NEKO
+  - 🇵🇱 波兰 (Poland) 01 22924K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 17503K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 27774K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 04 706K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 05 708K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 06 9331K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 07 19845K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 08 20821K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

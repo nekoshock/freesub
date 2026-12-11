@@ -4,13 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 14684K ⚠P - NEKO
-  server: 188.132.174.237
-  port: 44309
-  udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: 🇹🇷 土耳其 (Turkey) 02 11126K 🇨🇳 - NEKO
+- name: 🇹🇷 土耳其 (Turkey) 01 ⚠S4465K 🇨🇳 - NEKO
   server: b2f3fet.tr2.safetunn.shop
   port: 443
   udp: true
@@ -22,28 +16,32 @@ proxies:
     short-id: 246659a22149b0bf
   servername: b2f3fet.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇹🇷 土耳其 (Turkey) 03 606K ⚠P - NEKO
-  server: 107.161.174.215
-  port: 2089
+- name: 🇹🇷 土耳其 (Turkey) 02 ⚠S4004K ⚠L20% 🇨🇳 - NEKO
+  server: 144.31.130.96
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  servername: tr1.nfnpx.online
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 14684K ⚠P - NEKO
-  - 🇹🇷 土耳其 (Turkey) 02 11126K 🇨🇳 - NEKO
-  - 🇹🇷 土耳其 (Turkey) 03 606K ⚠P - NEKO
+  - 🇹🇷 土耳其 (Turkey) 01 ⚠S4465K 🇨🇳 - NEKO
+  - 🇹🇷 土耳其 (Turkey) 02 ⚠S4004K ⚠L20% 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 14684K ⚠P - NEKO
-  - 🇹🇷 土耳其 (Turkey) 02 11126K 🇨🇳 - NEKO
-  - 🇹🇷 土耳其 (Turkey) 03 606K ⚠P - NEKO
+  - 🇹🇷 土耳其 (Turkey) 01 ⚠S4465K 🇨🇳 - NEKO
+  - 🇹🇷 土耳其 (Turkey) 02 ⚠S4004K ⚠L20% 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

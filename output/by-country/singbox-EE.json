@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 11485K 🇨🇳 - NEKO",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 ⚠S4819K 🇨🇳 - NEKO",
       "server": "84.75.64.201",
       "server_port": 443,
       "uuid": "0c68b325-5c39-4b0d-b528-cdab82fc767e",
@@ -15,7 +15,7 @@
         "server_name": "6afe6ft.ee1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -25,18 +25,41 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 16230K 🇨🇳 - NEKO",
+      "server": "ee-nts.meltun.org",
+      "server_port": 2053,
+      "uuid": "d15522ca-4673-47a8-8b05-fdbb00cc2ab1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ee-nts.meltun.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "nLt7RwTvG21aZ04YygKD1cmE-wRTmS30EtDLmmqYvQk",
+          "short_id": ""
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇪 爱沙尼亚 (Estonia) 01 11485K 🇨🇳 - NEKO"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 ⚠S4819K 🇨🇳 - NEKO",
+        "🇪🇪 爱沙尼亚 (Estonia) 02 16230K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇪 爱沙尼亚 (Estonia) 01 11485K 🇨🇳 - NEKO"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 ⚠S4819K 🇨🇳 - NEKO",
+        "🇪🇪 爱沙尼亚 (Estonia) 02 16230K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

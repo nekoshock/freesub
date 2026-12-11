@@ -4,20 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇸 塞尔维亚 (Serbia) 01 18377K 🇨🇳 - NEKO
-  server: 150.40.126.39
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  tls: true
-  servername: store-s73x.sagereef.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇷🇸 塞尔维亚 (Serbia) 02 19025K 🇨🇳 - NEKO
+- name: 🇷🇸 塞尔维亚 (Serbia) 01 19480K 🇨🇳 - NEKO
   server: 150.40.126.36
   port: 443
   udp: true
@@ -26,7 +13,18 @@ proxies:
   tls: true
   servername: static-7wpa.sagereef.org
   skip-cert-verify: false
-  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 🇷🇸 塞尔维亚 (Serbia) 02 18649K 🇨🇳 - NEKO
+  server: store-s73x.sagereef.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  tls: true
+  servername: store-s73x.sagereef.org
+  skip-cert-verify: false
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
@@ -35,14 +33,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇷🇸 塞尔维亚 (Serbia) 01 18377K 🇨🇳 - NEKO
-  - 🇷🇸 塞尔维亚 (Serbia) 02 19025K 🇨🇳 - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 01 19480K 🇨🇳 - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 02 18649K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇸 塞尔维亚 (Serbia) 01 18377K 🇨🇳 - NEKO
-  - 🇷🇸 塞尔维亚 (Serbia) 02 19025K 🇨🇳 - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 01 19480K 🇨🇳 - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 02 18649K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

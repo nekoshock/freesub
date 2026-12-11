@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 6744K 🇨🇳 - NEKO
-  server: 79.182.169.64
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 6672K 🇨🇳 - NEKO
+  server: 194.87.138.206
   port: 443
   udp: true
   type: vless
-  uuid: 1e391410-221f-4c5e-be91-fb680ef7c1c8
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: L3IX1Bhg9YnR6bm9UOiDpZTNXnv4oMsUkXy7gipau2w
-    short-id: 79ce1f37f5bed128
-  servername: drop12.rumost.top
-  client-fingerprint: firefox
+    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
+    short-id: c47eebaddf019503
+  servername: kz4.nfnpx.online
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 6744K 🇨🇳 - NEKO
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 6672K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 6744K 🇨🇳 - NEKO
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 6672K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

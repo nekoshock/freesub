@@ -4,25 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 7537K 🇨🇳 - NEKO
-  server: 84.75.64.106
+- name: 🇵🇱 波兰 (Poland) 01 23502K 🇨🇳 - NEKO
+  server: pl4.starmy.store
   port: 443
   udp: true
   type: vless
-  uuid: 743aa979-b073-4884-a4fb-a67ad7683d25
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
-    short-id: ade1cf236f098397
-  servername: 6a64d6t.pl5.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 02 33603K 🇨🇳 - NEKO
-  server: 144.31.171.12
+    public-key: R1v_XvIRetYKeMeUwzQssYZMpCUfuJEZn5-XpZohGkI
+    short-id: bf47abd5b860d382
+  servername: pl4.starmy.store
+  client-fingerprint: edge
+- name: 🇵🇱 波兰 (Poland) 02 25972K 🇨🇳 - NEKO
+  server: 144.31.171.1
   port: 443
   udp: true
   type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
@@ -30,7 +30,28 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 03 16301K 🇨🇳 - NEKO
+- name: 🇵🇱 波兰 (Poland) 03 22015K 🇨🇳 - NEKO
+  server: 130.49.10.5
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 00754787-07b0-f4b2-912e-a73ac0adcfb0
+  tls: true
+  reality-opts:
+    public-key: skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU
+  servername: download.nvidia.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: TunService
+- name: 🇵🇱 波兰 (Poland) 04 4307K ⚠P - NEKO
+  server: 217.30.10.44
+  port: 9062
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 (Poland) 05 27474K 🇨🇳 - NEKO
   server: 45.198.0.190
   port: 2224
   udp: true
@@ -43,34 +64,27 @@ proxies:
     short-id: cd
   servername: www.nvidia.com
   client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 04 24207K 🇨🇳 - NEKO
-  server: 45.198.0.190
-  port: 8443
-  udp: true
-  type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs
-    short-id: cd
-  servername: www.nvidia.com
-  client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 05 754K ⚠P - NEKO
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 06 763K ⚠P - NEKO
+- name: 🇵🇱 波兰 (Poland) 06 3834K ⚠P - NEKO
   server: 217.30.10.44
   port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 07 465K 🇨🇳 - NEKO
+- name: 🇵🇱 波兰 (Poland) 07 13533K 🇨🇳 - NEKO
+  server: 176.108.255.7
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: pl1.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 08 1705K 🇨🇳 - NEKO
   server: 103.112.70.144
   port: 32812
   udp: true
@@ -81,43 +95,35 @@ proxies:
     public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
     short-id: d43a51d6b0196f97
   servername: pl2.jetstoreapp.ru
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: 9d0812dacc59
-- name: 🇵🇱 波兰 (Poland) 08 22948K 🇨🇳 - NEKO
-  server: 151.115.101.137
-  port: 443
-  udp: true
-  type: trojan
-  password: bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w
-  sni: static.24ip.me
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 7537K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 33603K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 16301K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 04 24207K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 05 754K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 06 763K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 07 465K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 08 22948K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 01 23502K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 25972K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 22015K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 04 4307K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 05 27474K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 06 3834K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 07 13533K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 08 1705K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 7537K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 33603K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 16301K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 04 24207K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 05 754K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 06 763K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 07 465K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 08 22948K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 01 23502K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 02 25972K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 03 22015K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 04 4307K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 05 27474K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 06 3834K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 07 13533K 🇨🇳 - NEKO
+  - 🇵🇱 波兰 (Poland) 08 1705K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,47 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇭 瑞士 (Switzerland) 01 ⚠S9741K 🇨🇳 - NEKO
-  server: 208.69.78.133
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-- name: 🇨🇭 瑞士 (Switzerland) 02 29875K 🇨🇳 - NEKO
-  server: 208.69.78.217
-  port: 2053
-  udp: true
-  type: vless
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  tls: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-    short-id: e5bf7369f94cab43
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇨🇭 瑞士 (Switzerland) 03 22017K ⚠P - NEKO
-  server: 23.166.88.189
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 04 24584K ⚠P - NEKO
-  server: 23.166.88.127
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 05 23941K ⚠P - NEKO
-  server: 79.127.184.75
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 06 2873K 🇨🇳 - NEKO
+- name: 🇨🇭 瑞士 (Switzerland) 01 ⚠S3230K 🇨🇳 - NEKO
   server: 153.56.229.45
   port: 443
   udp: true
@@ -55,28 +15,68 @@ proxies:
     public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
     short-id: 8e80a263986b5eac
   servername: db66aft.ch1.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇨🇭 瑞士 (Switzerland) 02 ⚠S9887K 🇨🇳 - NEKO
+  server: 208.69.78.133
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+- name: 🇨🇭 瑞士 (Switzerland) 03 11776K ⚠P - NEKO
+  server: 79.127.184.75
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 04 4075K ⚠P - NEKO
+  server: 23.166.88.127
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 05 30413K 🇨🇳 - NEKO
+  server: 208.69.78.217
+  port: 2053
+  udp: true
+  type: vless
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  tls: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: e5bf7369f94cab43
+  servername: www.apple.com
   client-fingerprint: firefox
+- name: 🇨🇭 瑞士 (Switzerland) 06 26871K ⚠P - NEKO
+  server: 23.166.88.189
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇭 瑞士 (Switzerland) 01 ⚠S9741K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 02 29875K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 03 22017K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 04 24584K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 05 23941K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 06 2873K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 01 ⚠S3230K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 02 ⚠S9887K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 03 11776K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 04 4075K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 05 30413K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 06 26871K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇭 瑞士 (Switzerland) 01 ⚠S9741K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 02 29875K 🇨🇳 - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 03 22017K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 04 24584K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 05 23941K ⚠P - NEKO
-  - 🇨🇭 瑞士 (Switzerland) 06 2873K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 01 ⚠S3230K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 02 ⚠S9887K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 03 11776K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 04 4075K ⚠P - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 05 30413K 🇨🇳 - NEKO
+  - 🇨🇭 瑞士 (Switzerland) 06 26871K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

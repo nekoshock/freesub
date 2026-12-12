@@ -5,28 +5,28 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 01 17827K 🇨🇳 - NEKO",
-      "server": "77.83.247.149",
+      "tag": "🇫🇮 芬兰 (Finland) 01 22991K 🇨🇳 - NEKO",
+      "server": "143.246.200.115",
       "server_port": 443,
-      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "uuid": "cb04595a-ca2d-4414-a137-70c8d001c87a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "fi3.yndx-game.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-          "short_id": "1b430b2d"
+          "fingerprint": "firefox"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 02 ⚠S6264K 🇨🇳 - NEKO",
+      "tag": "🇫🇮 芬兰 (Finland) 02 11550K 🇨🇳 - NEKO",
       "server": "45.15.165.61",
       "server_port": 443,
       "uuid": "fab71197-5598-4a76-bbae-2fa987aee399",
@@ -46,51 +46,30 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 27481K ⚠P - NEKO",
-      "server": "65.109.182.74",
-      "server_port": 8585,
-      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84"
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 6585K 🇨🇳 - NEKO",
-      "server": "95.216.27.15",
-      "server_port": 2054,
-      "uuid": "68015e8f-7a89-458d-88e0-fb31d607c3e0",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM",
-          "short_id": "abc0f18b2c98bc7e"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇫🇮 芬兰 (Finland) 03 11904K ⚠P - NEKO",
+      "server": "leviko-fi8835.shopingggg.ir",
+      "server_port": 40647,
+      "method": "aes-256-gcm",
+      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 芬兰 (Finland) 01 17827K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 02 ⚠S6264K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 03 27481K ⚠P - NEKO",
-        "🇫🇮 芬兰 (Finland) 04 6585K 🇨🇳 - NEKO"
+        "🇫🇮 芬兰 (Finland) 01 22991K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 02 11550K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 03 11904K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 芬兰 (Finland) 01 17827K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 02 ⚠S6264K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 03 27481K ⚠P - NEKO",
-        "🇫🇮 芬兰 (Finland) 04 6585K 🇨🇳 - NEKO"
+        "🇫🇮 芬兰 (Finland) 01 22991K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 02 11550K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 03 11904K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

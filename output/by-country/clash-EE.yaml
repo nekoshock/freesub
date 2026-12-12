@@ -4,8 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01 624K ⚠P - NEKO
-  server: 170.114.45.239
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 19010K ⚠P - NEKO
+  server: 196.198.111.206
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 287K ⚠P - NEKO
+  server: 104.16.117.43
   port: 2095
   udp: true
   type: vless
@@ -20,12 +30,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 624K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 19010K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 287K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 624K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 19010K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 287K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

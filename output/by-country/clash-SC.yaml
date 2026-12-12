@@ -4,20 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇨 塞舌尔 (Seychelles) 01 ⚠S22344K 🇨🇳 - NEKO
-  server: 201.4.100.9
-  port: 443
-  udp: true
-  type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  servername: betmenvpn.store
-  client-fingerprint: random
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 30468K 🇨🇳 - NEKO
+- name: 🇸🇨 塞舌尔 (Seychelles) 01 8344K 🇨🇳 - NEKO
   server: 45.145.56.45
   port: 443
   udp: true
@@ -30,18 +17,20 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 17605K 🇨🇳 - NEKO
-  server: 31.77.138.59
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 82680K 🇨🇳 - NEKO
+  server: 201.4.100.9
   port: 443
   udp: true
-  type: trojan
-  password: wmE07TDrSE4z1-c6weJurQP827HLp6wQ
-  sni: fl.global-cdn.org
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ajv
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 15818K 🇨🇳 - NEKO
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
+    short-id: 29ec2393169cc890
+  servername: betmenvpn.store
+  client-fingerprint: random
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 2999K 🇨🇳 - NEKO
   server: 35752dr.es1.hopnode.icu
   port: 25330
   udp: true
@@ -59,18 +48,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇸🇨 塞舌尔 (Seychelles) 01 ⚠S22344K 🇨🇳 - NEKO
-  - 🇸🇨 塞舌尔 (Seychelles) 02 30468K 🇨🇳 - NEKO
-  - 🇸🇨 塞舌尔 (Seychelles) 03 17605K 🇨🇳 - NEKO
-  - 🇸🇨 塞舌尔 (Seychelles) 04 15818K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 01 8344K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 02 82680K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 03 2999K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇨 塞舌尔 (Seychelles) 01 ⚠S22344K 🇨🇳 - NEKO
-  - 🇸🇨 塞舌尔 (Seychelles) 02 30468K 🇨🇳 - NEKO
-  - 🇸🇨 塞舌尔 (Seychelles) 03 17605K 🇨🇳 - NEKO
-  - 🇸🇨 塞舌尔 (Seychelles) 04 15818K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 01 8344K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 02 82680K 🇨🇳 - NEKO
+  - 🇸🇨 塞舌尔 (Seychelles) 03 2999K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

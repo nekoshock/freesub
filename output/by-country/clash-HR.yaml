@@ -4,7 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇷 克罗地亚 (Croatia) 01 10180K 🇨🇳 - NEKO
+- name: 🇭🇷 克罗地亚 (Croatia) 01 18940K 🇨🇳 - NEKO
+  server: shop-2pbd.sagereef.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  tls: true
+  servername: shop-2pbd.sagereef.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 🇭🇷 克罗地亚 (Croatia) 02 8487K 🇨🇳 - NEKO
   server: 45.95.169.35
   port: 443
   udp: true
@@ -13,24 +26,10 @@ proxies:
   tls: true
   servername: pages-q2dd.sagereef.org
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
-- name: 🇭🇷 克罗地亚 (Croatia) 02 9937K 🇨🇳 - NEKO
-  server: 45.95.169.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  tls: true
-  servername: shop-2pbd.sagereef.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇭🇷 克罗地亚 (Croatia) 03 11835K 🇨🇳 - NEKO
+- name: 🇭🇷 克罗地亚 (Croatia) 03 10741K 🇨🇳 - NEKO
   server: 45.95.169.31
   port: 443
   udp: true
@@ -39,6 +38,7 @@ proxies:
   tls: true
   servername: cloud-3ijg.sagereef.org
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
@@ -47,16 +47,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇭🇷 克罗地亚 (Croatia) 01 10180K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 02 9937K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 03 11835K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 01 18940K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 02 8487K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 03 10741K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇷 克罗地亚 (Croatia) 01 10180K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 02 9937K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 03 11835K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 01 18940K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 02 8487K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 03 10741K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

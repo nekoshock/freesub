@@ -4,20 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 7380K 🇨🇳 - NEKO
-  server: kr-01.xinghang.org
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9954bea0-c285-466a-a202-56be02073c0a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 4kShguIFjYaPg1bP4YFDYohLNrvHVSeikcSNi6v1P3U
-    short-id: b6f9e7430416ca39
-  servername: kr-01.xinghang.org
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 02 3991K 🇨🇳 - NEKO
+- name: 🇰🇷 韩国 (South Korea) 01 7138K 🇨🇳 - NEKO
   server: 203.227.191.97
   port: 443
   udp: true
@@ -29,20 +16,18 @@ proxies:
     public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
     short-id: 48a23b8e56c6a285
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 7380K 🇨🇳 - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 3991K 🇨🇳 - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 7138K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 7380K 🇨🇳 - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 3991K 🇨🇳 - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 7138K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

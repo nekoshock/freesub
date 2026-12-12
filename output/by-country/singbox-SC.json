@@ -5,7 +5,29 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 ⚠S22344K 🇨🇳 - NEKO",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 8344K 🇨🇳 - NEKO",
+      "server": "45.145.56.45",
+      "server_port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 82680K 🇨🇳 - NEKO",
       "server": "201.4.100.9",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -26,49 +48,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 30468K 🇨🇳 - NEKO",
-      "server": "45.145.56.45",
-      "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 17605K 🇨🇳 - NEKO",
-      "server": "31.77.138.59",
-      "server_port": 443,
-      "password": "wmE07TDrSE4z1-c6weJurQP827HLp6wQ",
-      "tls": {
-        "enabled": true,
-        "server_name": "fl.global-cdn.org",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "ajv"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 15818K 🇨🇳 - NEKO",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 2999K 🇨🇳 - NEKO",
       "server": "35752dr.es1.hopnode.icu",
       "server_port": 25330,
       "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
@@ -92,20 +72,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 塞舌尔 (Seychelles) 01 ⚠S22344K 🇨🇳 - NEKO",
-        "🇸🇨 塞舌尔 (Seychelles) 02 30468K 🇨🇳 - NEKO",
-        "🇸🇨 塞舌尔 (Seychelles) 03 17605K 🇨🇳 - NEKO",
-        "🇸🇨 塞舌尔 (Seychelles) 04 15818K 🇨🇳 - NEKO"
+        "🇸🇨 塞舌尔 (Seychelles) 01 8344K 🇨🇳 - NEKO",
+        "🇸🇨 塞舌尔 (Seychelles) 02 82680K 🇨🇳 - NEKO",
+        "🇸🇨 塞舌尔 (Seychelles) 03 2999K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 塞舌尔 (Seychelles) 01 ⚠S22344K 🇨🇳 - NEKO",
-        "🇸🇨 塞舌尔 (Seychelles) 02 30468K 🇨🇳 - NEKO",
-        "🇸🇨 塞舌尔 (Seychelles) 03 17605K 🇨🇳 - NEKO",
-        "🇸🇨 塞舌尔 (Seychelles) 04 15818K 🇨🇳 - NEKO"
+        "🇸🇨 塞舌尔 (Seychelles) 01 8344K 🇨🇳 - NEKO",
+        "🇸🇨 塞舌尔 (Seychelles) 02 82680K 🇨🇳 - NEKO",
+        "🇸🇨 塞舌尔 (Seychelles) 03 2999K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,22 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇪 瑞典 (Sweden) 01 23148K 🇨🇳 - NEKO
-  server: 88.216.130.35
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
-  tls: true
-  reality-opts:
-    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
-    short-id: 1ffa7edc68cbee82
-  servername: store.shiftsforge.com
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: sync.v1.RelayService
-- name: 🇸🇪 瑞典 (Sweden) 02 20976K 🇨🇳 - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 01 36806K 🇨🇳 - NEKO
   server: 88.216.130.52
   port: 443
   udp: true
@@ -34,7 +19,54 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: api.v1.StreamService
-- name: 🇸🇪 瑞典 (Sweden) 03 20639K 🇨🇳 - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 02 25054K 🇨🇳 - NEKO
+  server: 88.216.130.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
+  tls: true
+  reality-opts:
+    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
+    short-id: 1ffa7edc68cbee82
+  servername: store.shiftsforge.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: sync.v1.RelayService
+- name: 🇸🇪 瑞典 (Sweden) 03 54900K ⚠P - NEKO
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇸🇪 瑞典 (Sweden) 04 22644K 🇨🇳 - NEKO
+  server: 138.199.55.246
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇪 瑞典 (Sweden) 05 21098K ⚠P - NEKO
+  server: 138.199.55.243
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 06 23314K 🇨🇳 - NEKO
   server: 62.93.166.155
   port: 52014
   udp: true
@@ -47,20 +79,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: ios
-- name: 🇸🇪 瑞典 (Sweden) 04 2061K ⚠P - NEKO
-  server: 138.124.86.230
-  port: 48115
-  udp: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  tls: true
-  servername: 138-124-86-230.sslip.io
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 05 20019K 🇨🇳 - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 07 22871K ⚠P - NEKO
   server: 62.93.166.168
   port: 52014
   udp: true
@@ -73,27 +92,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: ios
-- name: 🇸🇪 瑞典 (Sweden) 06 19802K 🇨🇳 - NEKO
-  server: 138.199.55.246
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: safari
-- name: 🇸🇪 瑞典 (Sweden) 07 18333K ⚠P - NEKO
-  server: 138.199.55.243
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 08 21371K ⚠P - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 08 22367K ⚠P - NEKO
   server: 62.93.166.184
   port: 1270
   udp: true
@@ -104,7 +103,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 09 20522K ⚠P - NEKO
+- name: 🇸🇪 瑞典 (Sweden) 09 23590K ⚠P - NEKO
   server: 138.199.55.230
   port: 1270
   udp: true
@@ -115,48 +114,50 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 10 395K 🇨🇳 - NEKO
-  server: 212.2.36.103
+- name: 🇸🇪 瑞典 (Sweden) 10 26554K 🇨🇳 - NEKO
+  server: 177.3.209.36
   port: 443
   udp: true
   type: vless
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-  flow: xtls-rprx-vision
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
   tls: true
-  reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: random
+  servername: se3.mmgse.dynv6.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws-direct-se3
+    headers:
+      Host: se3.mmgse.dynv6.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇪 瑞典 (Sweden) 01 23148K 🇨🇳 - NEKO
-  - 🇸🇪 瑞典 (Sweden) 02 20976K 🇨🇳 - NEKO
-  - 🇸🇪 瑞典 (Sweden) 03 20639K 🇨🇳 - NEKO
-  - 🇸🇪 瑞典 (Sweden) 04 2061K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 05 20019K 🇨🇳 - NEKO
-  - 🇸🇪 瑞典 (Sweden) 06 19802K 🇨🇳 - NEKO
-  - 🇸🇪 瑞典 (Sweden) 07 18333K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 08 21371K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 09 20522K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 10 395K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 01 36806K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 02 25054K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 03 54900K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 04 22644K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 05 21098K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 06 23314K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 07 22871K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 08 22367K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 09 23590K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 10 26554K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪 瑞典 (Sweden) 01 23148K 🇨🇳 - NEKO
-  - 🇸🇪 瑞典 (Sweden) 02 20976K 🇨🇳 - NEKO
-  - 🇸🇪 瑞典 (Sweden) 03 20639K 🇨🇳 - NEKO
-  - 🇸🇪 瑞典 (Sweden) 04 2061K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 05 20019K 🇨🇳 - NEKO
-  - 🇸🇪 瑞典 (Sweden) 06 19802K 🇨🇳 - NEKO
-  - 🇸🇪 瑞典 (Sweden) 07 18333K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 08 21371K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 09 20522K ⚠P - NEKO
-  - 🇸🇪 瑞典 (Sweden) 10 395K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 01 36806K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 02 25054K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 03 54900K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 04 22644K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 05 21098K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 06 23314K 🇨🇳 - NEKO
+  - 🇸🇪 瑞典 (Sweden) 07 22871K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 08 22367K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 09 23590K ⚠P - NEKO
+  - 🇸🇪 瑞典 (Sweden) 10 26554K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

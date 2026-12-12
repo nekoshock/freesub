@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇷🇸 塞尔维亚 (Serbia) 01 19480K 🇨🇳 - NEKO",
+      "tag": "🇷🇸 塞尔维亚 (Serbia) 01 22983K 🇨🇳 - NEKO",
       "server": "150.40.126.36",
       "server_port": 443,
       "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
@@ -13,9 +13,10 @@
         "enabled": true,
         "server_name": "static-7wpa.sagereef.org",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ]
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "grpc",
@@ -24,17 +25,18 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇸 塞尔维亚 (Serbia) 02 18649K 🇨🇳 - NEKO",
-      "server": "store-s73x.sagereef.org",
+      "tag": "🇷🇸 塞尔维亚 (Serbia) 02 22829K 🇨🇳 - NEKO",
+      "server": "150.40.126.39",
       "server_port": 443,
       "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
         "server_name": "store-s73x.sagereef.org",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ]
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "grpc",
@@ -46,16 +48,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇸 塞尔维亚 (Serbia) 01 19480K 🇨🇳 - NEKO",
-        "🇷🇸 塞尔维亚 (Serbia) 02 18649K 🇨🇳 - NEKO"
+        "🇷🇸 塞尔维亚 (Serbia) 01 22983K 🇨🇳 - NEKO",
+        "🇷🇸 塞尔维亚 (Serbia) 02 22829K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇸 塞尔维亚 (Serbia) 01 19480K 🇨🇳 - NEKO",
-        "🇷🇸 塞尔维亚 (Serbia) 02 18649K 🇨🇳 - NEKO"
+        "🇷🇸 塞尔维亚 (Serbia) 01 22983K 🇨🇳 - NEKO",
+        "🇷🇸 塞尔维亚 (Serbia) 02 22829K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -1,0 +1,33 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇲🇽 墨西哥 (Mexico) 01 12374K 🇨🇳 - NEKO
+  server: 84.32.108.52
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7b7c49b9-36b0-0018-a014-29ed22407404
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4
+    short-id: 1c5869a95671bcb0
+  servername: nl-ams1.connect.accessboy.com
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇲🇽 墨西哥 (Mexico) 01 12374K 🇨🇳 - NEKO
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇲🇽 墨西哥 (Mexico) 01 12374K 🇨🇳 - NEKO
+rules:
+- MATCH,PROXIES

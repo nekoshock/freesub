@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇪 阿联酋 (UAE) 01 8434K 🇨🇳 - NEKO
+- name: 🇦🇪 阿联酋 (UAE) 01 14804K 🇨🇳 - NEKO
   server: 31.59.169.173
   port: 443
   udp: true
@@ -19,52 +19,50 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇦🇪 阿联酋 (UAE) 02 18812K ⚠P - NEKO
-  server: 151.241.19.29
-  port: 19999
+- name: 🇦🇪 阿联酋 (UAE) 02 12059K 🇨🇳 - NEKO
+  server: 144.31.130.140
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 03 34446K ⚠P - NEKO
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
+    short-id: eda3fdbedf69a6a3
+  servername: ae1.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 03 16874K ⚠P - NEKO
   server: 151.241.19.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 04 917K 🇨🇳 - NEKO
-  server: 103.112.70.144
-  port: 38812
+- name: 🇦🇪 阿联酋 (UAE) 04 16497K ⚠P - NEKO
+  server: 151.241.19.29
+  port: 19999
   udp: true
-  type: vless
-  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
-  tls: true
-  reality-opts:
-    public-key: OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk
-    short-id: caf16a472b63e11b
-  servername: ae.jetstoreapp.ru
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 8b42df25bd3a
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇪 阿联酋 (UAE) 01 8434K 🇨🇳 - NEKO
-  - 🇦🇪 阿联酋 (UAE) 02 18812K ⚠P - NEKO
-  - 🇦🇪 阿联酋 (UAE) 03 34446K ⚠P - NEKO
-  - 🇦🇪 阿联酋 (UAE) 04 917K 🇨🇳 - NEKO
+  - 🇦🇪 阿联酋 (UAE) 01 14804K 🇨🇳 - NEKO
+  - 🇦🇪 阿联酋 (UAE) 02 12059K 🇨🇳 - NEKO
+  - 🇦🇪 阿联酋 (UAE) 03 16874K ⚠P - NEKO
+  - 🇦🇪 阿联酋 (UAE) 04 16497K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇪 阿联酋 (UAE) 01 8434K 🇨🇳 - NEKO
-  - 🇦🇪 阿联酋 (UAE) 02 18812K ⚠P - NEKO
-  - 🇦🇪 阿联酋 (UAE) 03 34446K ⚠P - NEKO
-  - 🇦🇪 阿联酋 (UAE) 04 917K 🇨🇳 - NEKO
+  - 🇦🇪 阿联酋 (UAE) 01 14804K 🇨🇳 - NEKO
+  - 🇦🇪 阿联酋 (UAE) 02 12059K 🇨🇳 - NEKO
+  - 🇦🇪 阿联酋 (UAE) 03 16874K ⚠P - NEKO
+  - 🇦🇪 阿联酋 (UAE) 04 16497K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

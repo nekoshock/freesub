@@ -4,47 +4,56 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 14760K 🇨🇳 - NEKO
-  server: 9a7c6ct.msk5.hopnode.icu
+- name: 🇷🇺 俄罗斯 (Russia) 01 21605K 🇨🇳 - NEKO
+  server: 147.45.221.88
   port: 443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
+  uuid: 221227ab-e070-4302-aecb-09ab0346ccb5
+  tls: true
+  servername: nd2.efv.me
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
+- name: 🇷🇺 俄罗斯 (Russia) 02 601K ⚠P⚠C - NEKO
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+- name: 🇷🇺 俄罗斯 (Russia) 03 ⚠S833K 🇨🇳 - NEKO
+  server: 130.49.189.27
+  port: 443
+  udp: true
+  type: vless
+  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
   tls: true
   reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
+    public-key: Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0
+    short-id: 09487e55
+  servername: dji.com
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 02 40023K ⚠L20% ⚠C - NEKO
-  server: api.14887277.xyz
-  port: 443
-  udp: true
-  type: vless
-  uuid: 885111bf-fe71-0001-9aad-21f958c39699
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 14760K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 40023K ⚠L20% ⚠C - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 21605K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 601K ⚠P⚠C - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 03 ⚠S833K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 14760K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 40023K ⚠L20% ⚠C - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 21605K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 601K ⚠P⚠C - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 03 ⚠S833K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

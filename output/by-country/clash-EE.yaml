@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01 19010K ⚠P - NEKO
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 11121K ⚠P - NEKO
   server: 196.198.111.206
   port: 8443
   udp: true
@@ -14,30 +14,18 @@ proxies:
   tls: true
   servername: 6b128932-v4.cervantes.org.uk
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 287K ⚠P - NEKO
-  server: 104.16.117.43
-  port: 2095
-  udp: true
-  type: vless
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 19010K ⚠P - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 287K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 11121K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 19010K ⚠P - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 287K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 11121K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

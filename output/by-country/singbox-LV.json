@@ -1,0 +1,98 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 01 8835K 🇨🇳 - NEKO",
+      "server": "193.42.127.33",
+      "server_port": 443,
+      "uuid": "7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "uploads.leadsyn.space",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SZUmb0PTCN-kbPe-OWXlhqWj5u3JHTRsnGIOCevF5Bo",
+          "short_id": "b6e3a73df4979b0c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 8311K 🇨🇳 - NEKO",
+      "server": "193.42.127.33",
+      "server_port": 443,
+      "uuid": "7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "media.leadsyn.space",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc",
+          "short_id": "4523f6666f8f0588"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 6409K ⚠P - NEKO",
+      "server": "109.73.201.148",
+      "server_port": 8443,
+      "uuid": "7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cocoon-ai.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc",
+          "short_id": "7a7d1701b0c6b8f5"
+        }
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇱🇻 拉脱维亚 (Latvia) 01 8835K 🇨🇳 - NEKO",
+        "🇱🇻 拉脱维亚 (Latvia) 02 8311K 🇨🇳 - NEKO",
+        "🇱🇻 拉脱维亚 (Latvia) 03 6409K ⚠P - NEKO"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇱🇻 拉脱维亚 (Latvia) 01 8835K 🇨🇳 - NEKO",
+        "🇱🇻 拉脱维亚 (Latvia) 02 8311K 🇨🇳 - NEKO",
+        "🇱🇻 拉脱维亚 (Latvia) 03 6409K ⚠P - NEKO"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

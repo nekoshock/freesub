@@ -4,20 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇺 澳大利亚 (Australia) 01 9484K 🇨🇳 - NEKO
-  server: portal.leadsales.org
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: fpXAZiVUK7k4WglkCfbGgJsHkR358nIDFfRb6IZc_GA
-    short-id: c6bd799cb74fc3f4
-  servername: portal.leadsales.org
-  client-fingerprint: firefox
-- name: 🇦🇺 澳大利亚 (Australia) 02 5491K ⚠P⚠U - NEKO
+- name: 🇦🇺 澳大利亚 (Australia) 01 2712K ⚠P⚠U - NEKO
   server: 159.13.55.48
   port: 20000
   udp: true
@@ -27,15 +14,23 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: b42d90fa667942aebc734d60
-- name: 🇦🇺 澳大利亚 (Australia) 03 8930K 🇨🇳 - NEKO
-  server: liked-doe.otter826.click
+- name: 🇦🇺 澳大利亚 (Australia) 02 380K 🇨🇳 - NEKO
+  server: 87.121.33.206
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: inviting-serval.otter826.click
+  skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 (Australia) 03 6620K 🇨🇳 - NEKO
+  server: 87.121.33.34
   port: 443
   udp: true
   type: trojan
   password: UX82473651
   sni: liked-doe.otter826.click
   skip-cert-verify: false
-- name: 🇦🇺 澳大利亚 (Australia) 04 9126K 🇨🇳 - NEKO
+- name: 🇦🇺 澳大利亚 (Australia) 04 6939K 🇨🇳 - NEKO
   server: 87.121.33.113
   port: 443
   udp: true
@@ -48,18 +43,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇦🇺 澳大利亚 (Australia) 01 9484K 🇨🇳 - NEKO
-  - 🇦🇺 澳大利亚 (Australia) 02 5491K ⚠P⚠U - NEKO
-  - 🇦🇺 澳大利亚 (Australia) 03 8930K 🇨🇳 - NEKO
-  - 🇦🇺 澳大利亚 (Australia) 04 9126K 🇨🇳 - NEKO
+  - 🇦🇺 澳大利亚 (Australia) 01 2712K ⚠P⚠U - NEKO
+  - 🇦🇺 澳大利亚 (Australia) 02 380K 🇨🇳 - NEKO
+  - 🇦🇺 澳大利亚 (Australia) 03 6620K 🇨🇳 - NEKO
+  - 🇦🇺 澳大利亚 (Australia) 04 6939K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇺 澳大利亚 (Australia) 01 9484K 🇨🇳 - NEKO
-  - 🇦🇺 澳大利亚 (Australia) 02 5491K ⚠P⚠U - NEKO
-  - 🇦🇺 澳大利亚 (Australia) 03 8930K 🇨🇳 - NEKO
-  - 🇦🇺 澳大利亚 (Australia) 04 9126K 🇨🇳 - NEKO
+  - 🇦🇺 澳大利亚 (Australia) 01 2712K ⚠P⚠U - NEKO
+  - 🇦🇺 澳大利亚 (Australia) 02 380K 🇨🇳 - NEKO
+  - 🇦🇺 澳大利亚 (Australia) 03 6620K 🇨🇳 - NEKO
+  - 🇦🇺 澳大利亚 (Australia) 04 6939K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 8738K 🇨🇳 - NEKO
-  server: 188.132.174.106
-  port: 443
+- name: 🇺🇸 美国 (United States) 01 (家宽) 1405K 🇨🇳 - NEKO
+  server: 66.132.239.9
+  port: 1443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
+    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
+    short-id: c0056ef5
+  servername: v1-dy.ixigua.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 8738K 🇨🇳 - NEKO
+  - 🇺🇸 美国 (United States) 01 (家宽) 1405K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) 8738K 🇨🇳 - NEKO
+  - 🇺🇸 美国 (United States) 01 (家宽) 1405K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

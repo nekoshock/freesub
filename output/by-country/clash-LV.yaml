@@ -4,60 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇻 拉脱维亚 (Latvia) 01 8835K 🇨🇳 - NEKO
-  server: 193.42.127.33
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SZUmb0PTCN-kbPe-OWXlhqWj5u3JHTRsnGIOCevF5Bo
-    short-id: b6e3a73df4979b0c
-  servername: uploads.leadsyn.space
-  client-fingerprint: firefox
-- name: 🇱🇻 拉脱维亚 (Latvia) 02 8311K 🇨🇳 - NEKO
-  server: 193.42.127.33
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
-    short-id: 4523f6666f8f0588
-  servername: media.leadsyn.space
-  client-fingerprint: firefox
-- name: 🇱🇻 拉脱维亚 (Latvia) 03 6409K ⚠P - NEKO
-  server: 109.73.201.148
+- name: 🇱🇻 拉脱维亚 (Latvia) 01 1659K ⚠P⚠U - NEKO
+  server: 104.165.205.42
   port: 8443
   udp: true
-  type: vless
-  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
-    short-id: 7a7d1701b0c6b8f5
-  servername: cocoon-ai.ru
-  client-fingerprint: firefox
+  type: hysteria2
+  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+  sni: speedtestmark.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇻 拉脱维亚 (Latvia) 01 8835K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 02 8311K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 03 6409K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 01 1659K ⚠P⚠U - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇻 拉脱维亚 (Latvia) 01 8835K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 02 8311K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 03 6409K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 01 1659K ⚠P⚠U - NEKO
 rules:
 - MATCH,PROXIES

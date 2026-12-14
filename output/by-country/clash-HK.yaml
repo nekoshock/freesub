@@ -4,54 +4,23 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 8694K 🇨🇳 - NEKO
-  server: vl.004.node-for-bigairport.com
-  port: 443
+- name: 🇭🇰 中国香港 (Hong Kong) 01 48356K ⚠P - NEKO
+  server: 104.252.89.227
+  port: 29498
   udp: true
   type: vless
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: rAxzB1FhfxBO9ijh5FLVmo21nVVrkGxnH9ZUaORZgQA
-    short-id: e34bd35bf4
-  servername: ap-east-1.console.aws.amazon.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 02 7665K 🇨🇳 - NEKO
-  server: 64.118.134.42
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
-  tls: true
-  reality-opts:
-    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
-    short-id: 644b6810b537edec
-  servername: hk01.nube.mirrorspeed.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 03 6436K 🇨🇳 - NEKO
-  server: peaceful-lamprey.otter826.click
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: false
+  uuid: 2bc12f3e-bfa4-44f5-819c-dffb0c678400
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 8694K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 02 7665K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 03 6436K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 48356K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 8694K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 02 7665K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 03 6436K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 48356K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

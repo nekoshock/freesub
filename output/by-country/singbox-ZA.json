@@ -1,0 +1,47 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇿🇦 南非 (South Africa) 01 8320K 🇨🇳 - NEKO",
+      "server": "187.55.160.179",
+      "server_port": 443,
+      "uuid": "69177c5d-f933-483e-adae-9f5b42af7e99",
+      "tls": {
+        "enabled": true,
+        "server_name": "alder-fen.cdn.cachefleet.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "lqf494l6wg00q71y"
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇿🇦 南非 (South Africa) 01 8320K 🇨🇳 - NEKO"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇿🇦 南非 (South Africa) 01 8320K 🇨🇳 - NEKO"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 新加坡 (Singapore) 01 4552K 🇨🇳 - NEKO
+- name: 🇸🇬 新加坡 (Singapore) 01 4947K 🇨🇳 - NEKO
   server: 66.90.116.144
   port: 443
   udp: true
@@ -12,59 +12,29 @@ proxies:
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   sni: app.streamru30.net
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 02 4759K ⚠P - NEKO
-  server: 149.88.23.202
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 03 5093K ⚠P - NEKO
-  server: 149.88.106.73
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 04 4995K ⚠P - NEKO
+- name: 🇸🇬 新加坡 (Singapore) 02 3062K ⚠P - NEKO
   server: 149.88.107.74
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 05 5121K ⚠P - NEKO
-  server: 172.237.73.233
-  port: 1081
+- name: 🇸🇬 新加坡 (Singapore) 03 6915K ⚠P - NEKO
+  server: 154.31.112.237
+  port: 26418
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: vuguVfag2Zt5GjVeOGAp4A
-- name: 🇸🇬 新加坡 (Singapore) 06 5094K ⚠P - NEKO
-  server: 149.88.23.207
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 07 565K ⚠P⚠U - NEKO
-  server: zaobasg.890718.xyz
-  port: 16435
-  udp: true
-  type: hysteria2
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: zaobasg.890718.xyz
+  type: vless
+  uuid: eaa44973-2bea-4d5c-af84-aba00add40c8
+  tls: true
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 08 4413K ⚠P - NEKO
-  server: 68.183.227.45
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 09 2747K ⚠P⚠U - NEKO
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristifp=chrome
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 04 3073K ⚠P⚠U - NEKO
   server: 31.56.184.37
   port: 37447
   udp: true
@@ -72,33 +42,43 @@ proxies:
   password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
   sni: sin.wolfrzb.com
   skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 05 4325K ⚠L20% ⚠P - NEKO
+  server: 149.88.23.202
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 06 275K ⚠P⚠U - NEKO
+  server: 168.138.161.153
+  port: 16435
+  udp: true
+  type: hysteria2
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  sni: zaobasg.890718.xyz
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇬 新加坡 (Singapore) 01 4552K 🇨🇳 - NEKO
-  - 🇸🇬 新加坡 (Singapore) 02 4759K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 03 5093K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 04 4995K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 05 5121K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 06 5094K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 07 565K ⚠P⚠U - NEKO
-  - 🇸🇬 新加坡 (Singapore) 08 4413K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 09 2747K ⚠P⚠U - NEKO
+  - 🇸🇬 新加坡 (Singapore) 01 4947K 🇨🇳 - NEKO
+  - 🇸🇬 新加坡 (Singapore) 02 3062K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 03 6915K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 04 3073K ⚠P⚠U - NEKO
+  - 🇸🇬 新加坡 (Singapore) 05 4325K ⚠L20% ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 06 275K ⚠P⚠U - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬 新加坡 (Singapore) 01 4552K 🇨🇳 - NEKO
-  - 🇸🇬 新加坡 (Singapore) 02 4759K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 03 5093K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 04 4995K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 05 5121K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 06 5094K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 07 565K ⚠P⚠U - NEKO
-  - 🇸🇬 新加坡 (Singapore) 08 4413K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 09 2747K ⚠P⚠U - NEKO
+  - 🇸🇬 新加坡 (Singapore) 01 4947K 🇨🇳 - NEKO
+  - 🇸🇬 新加坡 (Singapore) 02 3062K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 03 6915K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 04 3073K ⚠P⚠U - NEKO
+  - 🇸🇬 新加坡 (Singapore) 05 4325K ⚠L20% ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 06 275K ⚠P⚠U - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,23 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 48356K ⚠P - NEKO
-  server: 104.252.89.227
-  port: 29498
+- name: 🇭🇰 中国香港 (Hong Kong) 01 4723K 🇨🇳 - NEKO
+  server: 185.14.47.138
+  port: 443
   udp: true
-  type: vless
-  uuid: 2bc12f3e-bfa4-44f5-819c-dffb0c678400
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 48356K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 4723K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 48356K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 4723K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

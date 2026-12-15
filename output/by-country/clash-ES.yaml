@@ -4,7 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇸 西班牙 (Spain) 01 8817K 🇨🇳 - NEKO
+- name: 🇪🇸 西班牙 (Spain) 01 ⚠S9783K 🇨🇳 - NEKO
+  server: 108.181.121.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 02 ⚠S9627K 🇨🇳 - NEKO
+  server: 108.181.121.170
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇪🇸 西班牙 (Spain) 03 1737K ⚠P - NEKO
+  server: 5.188.181.201
+  port: 9000
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: a3GFYt36Sm82Vys9
+- name: 🇪🇸 西班牙 (Spain) 04 9219K 🇨🇳 - NEKO
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -16,53 +37,23 @@ proxies:
     short-id: 385366c80310403d
   servername: www.apple.com
   client-fingerprint: random
-- name: 🇪🇸 西班牙 (Spain) 02 1259K ⚠P - NEKO
-  server: 5.188.181.201
-  port: 9000
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: a3GFYt36Sm82Vys9
-- name: 🇪🇸 西班牙 (Spain) 03 ⚠S9706K 🇨🇳 - NEKO
-  server: 108.181.121.170
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 04 ⚠S8762K 🇨🇳 - NEKO
-  server: 108.181.121.178
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 05 1178K ⚠P - NEKO
-  server: 5.188.181.201
-  port: 9027
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇸 西班牙 (Spain) 01 8817K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 02 1259K ⚠P - NEKO
-  - 🇪🇸 西班牙 (Spain) 03 ⚠S9706K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 04 ⚠S8762K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 05 1178K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 01 ⚠S9783K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 02 ⚠S9627K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 03 1737K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 04 9219K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇸 西班牙 (Spain) 01 8817K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 02 1259K ⚠P - NEKO
-  - 🇪🇸 西班牙 (Spain) 03 ⚠S9706K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 04 ⚠S8762K 🇨🇳 - NEKO
-  - 🇪🇸 西班牙 (Spain) 05 1178K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 01 ⚠S9783K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 02 ⚠S9627K 🇨🇳 - NEKO
+  - 🇪🇸 西班牙 (Spain) 03 1737K ⚠P - NEKO
+  - 🇪🇸 西班牙 (Spain) 04 9219K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

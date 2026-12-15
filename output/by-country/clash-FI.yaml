@@ -4,13 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 芬兰 (Finland) 01 916K ⚠P - NEKO
+- name: 🇫🇮 芬兰 (Finland) 01 17673K 🇨🇳 - NEKO
+  server: 77.83.247.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+- name: 🇫🇮 芬兰 (Finland) 02 30391K ⚠P - NEKO
   server: 65.109.182.74
   port: 8585
   udp: true
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-- name: 🇫🇮 芬兰 (Finland) 02 17491K 🇨🇳 - NEKO
+- name: 🇫🇮 芬兰 (Finland) 03 23150K 🇨🇳 - NEKO
   server: 95.216.27.15
   port: 2054
   udp: true
@@ -22,19 +35,30 @@ proxies:
     short-id: abc0f18b2c98bc7e
   servername: www.google.com
   client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 11143K ⚠P - NEKO
+  server: 45.152.167.40
+  port: 43
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: fn4qmSkSUL64wA26yeKRaA
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇮 芬兰 (Finland) 01 916K ⚠P - NEKO
-  - 🇫🇮 芬兰 (Finland) 02 17491K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 01 17673K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 02 30391K ⚠P - NEKO
+  - 🇫🇮 芬兰 (Finland) 03 23150K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 04 11143K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 芬兰 (Finland) 01 916K ⚠P - NEKO
-  - 🇫🇮 芬兰 (Finland) 02 17491K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 01 17673K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 02 30391K ⚠P - NEKO
+  - 🇫🇮 芬兰 (Finland) 03 23150K 🇨🇳 - NEKO
+  - 🇫🇮 芬兰 (Finland) 04 11143K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 新加坡 (Singapore) 01 4772K 🇨🇳 - NEKO
+- name: 🇸🇬 新加坡 (Singapore) 01 6120K 🇨🇳 - NEKO
   server: 66.90.116.144
   port: 443
   udp: true
@@ -12,36 +12,95 @@ proxies:
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   sni: app.streamru30.net
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 02 5051K ⚠P - NEKO
+- name: 🇸🇬 新加坡 (Singapore) 02 1162K 🇨🇳 - NEKO
+  server: 13.212.173.97
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+  servername: api-placer-v2.mach2mach.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 03 910K ⚠P - NEKO
+  server: 13.212.173.97
+  port: 8443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- name: 🇸🇬 新加坡 (Singapore) 04 6110K ⚠P - NEKO
+  server: 158.178.239.36
+  port: 63360
+  udp: true
+  type: vmess
+  uuid: 2dbf7b63-01d3-4e4c-b4e8-0aaf44d0afc4
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 05 3689K ⚠P - NEKO
+  server: 158.178.239.36
+  port: 46236
+  udp: true
+  type: vmess
+  uuid: 056cbc6a-8a51-4d1d-b825-555f4a269f64
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 06 5855K ⚠P - NEKO
+  server: 149.88.23.207
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 07 3525K ⚠P⚠U - NEKO
+  server: zaobasg.890718.xyz
+  port: 16435
+  udp: true
+  type: hysteria2
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  sni: zaobasg.890718.xyz
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 08 4109K ⚠P - NEKO
+  server: 149.88.23.202
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 09 4388K ⚠P - NEKO
+  server: 149.88.107.74
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 10 4730K ⚠P - NEKO
+  server: 68.183.235.122
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 11 5203K ⚠P - NEKO
   server: 149.88.106.73
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 03 5089K ⚠P - NEKO
-  server: 178.83.114.114
-  port: 11371
+- name: 🇸🇬 新加坡 (Singapore) 12 5362K ⚠P - NEKO
+  server: 68.183.227.45
+  port: 8080
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 04 5473K ⚠P - NEKO
-  server: 178.83.114.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 05 5275K ⚠P - NEKO
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 13 5146K ⚠P - NEKO
   server: 178.83.114.89
   port: 1270
   udp: true
@@ -52,18 +111,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 06 5238K ⚠P - NEKO
-  server: 178.83.114.15
-  port: 11371
+- name: 🇸🇬 新加坡 (Singapore) 14 595K ⚠P⚠B - NEKO
+  server: 43.160.157.206
+  port: 18888
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 07 5649K ⚠P - NEKO
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 4b6bc6ca5a8dc860
+- name: 🇸🇬 新加坡 (Singapore) 15 6295K ⚠P - NEKO
   server: 178.83.114.98
   port: 1270
   udp: true
@@ -74,30 +129,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 08 5449K ⚠P - NEKO
-  server: 178.83.114.62
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 09 5281K ⚠P - NEKO
-  server: 178.83.114.71
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 10 5239K ⚠P - NEKO
-  server: 178.83.114.51
+- name: 🇸🇬 新加坡 (Singapore) 16 6340K ⚠P - NEKO
+  server: 178.83.114.78
   port: 11371
   udp: true
   type: vmess
@@ -107,7 +140,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 11 5420K ⚠P - NEKO
+- name: 🇸🇬 新加坡 (Singapore) 17 5167K ⚠P - NEKO
+  server: 178.83.114.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 18 6330K ⚠P - NEKO
   server: 178.83.114.17
   port: 1270
   udp: true
@@ -118,8 +162,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 12 5356K ⚠P - NEKO
-  server: 178.83.114.60
+- name: 🇸🇬 新加坡 (Singapore) 19 6460K ⚠P - NEKO
+  server: 178.83.114.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 20 5211K ⚠P - NEKO
+  server: 178.83.114.6
   port: 11371
   udp: true
   type: vmess
@@ -129,9 +184,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 13 5483K ⚠P - NEKO
-  server: 178.83.114.42
-  port: 11371
+- name: 🇸🇬 新加坡 (Singapore) 21 5807K ⚠P - NEKO
+  server: 178.83.114.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -140,7 +195,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 14 5238K ⚠P - NEKO
+- name: 🇸🇬 新加坡 (Singapore) 22 8452K ⚠P - NEKO
   server: 178.83.114.87
   port: 11371
   udp: true
@@ -151,7 +206,40 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 15 4139K ⚠P - NEKO
+- name: 🇸🇬 新加坡 (Singapore) 23 5576K ⚠P - NEKO
+  server: 178.83.114.35
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 24 5941K ⚠P - NEKO
+  server: 178.83.114.71
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 25 5265K ⚠P - NEKO
+  server: 178.83.114.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 26 8158K ⚠P - NEKO
   server: 178.83.114.116
   port: 1270
   udp: true
@@ -162,25 +250,119 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 16 5113K ⚠P - NEKO
-  server: 149.88.23.202
-  port: 18000
+- name: 🇸🇬 新加坡 (Singapore) 27 5915K ⚠P - NEKO
+  server: 178.83.114.69
+  port: 11371
   udp: true
   type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 17 5058K ⚠P - NEKO
-  server: 149.88.23.207
-  port: 18000
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 28 5746K ⚠P - NEKO
+  server: 178.83.114.107
+  port: 1270
   udp: true
   type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 18 5439K ⚠P - NEKO
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 29 5778K ⚠P - NEKO
+  server: 178.83.114.51
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 30 6327K ⚠P - NEKO
+  server: 178.83.114.105
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 31 5819K ⚠P - NEKO
+  server: 178.83.114.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 32 5309K ⚠P - NEKO
   server: 178.83.114.44
   port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 33 5850K ⚠P - NEKO
+  server: 178.83.114.42
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 34 5721K ⚠P - NEKO
+  server: 178.83.114.80
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 35 6169K ⚠P - NEKO
+  server: 178.83.114.96
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 36 5686K ⚠P - NEKO
+  server: 178.83.114.62
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 37 5116K ⚠P - NEKO
+  server: 178.83.114.114
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -194,46 +376,84 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇸🇬 新加坡 (Singapore) 01 4772K 🇨🇳 - NEKO
-  - 🇸🇬 新加坡 (Singapore) 02 5051K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 03 5089K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 04 5473K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 05 5275K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 06 5238K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 07 5649K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 08 5449K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 09 5281K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 10 5239K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 11 5420K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 12 5356K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 13 5483K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 14 5238K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 15 4139K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 16 5113K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 17 5058K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 18 5439K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 01 6120K 🇨🇳 - NEKO
+  - 🇸🇬 新加坡 (Singapore) 02 1162K 🇨🇳 - NEKO
+  - 🇸🇬 新加坡 (Singapore) 03 910K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 04 6110K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 05 3689K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 06 5855K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 07 3525K ⚠P⚠U - NEKO
+  - 🇸🇬 新加坡 (Singapore) 08 4109K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 09 4388K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 10 4730K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 11 5203K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 12 5362K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 13 5146K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 14 595K ⚠P⚠B - NEKO
+  - 🇸🇬 新加坡 (Singapore) 15 6295K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 16 6340K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 17 5167K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 18 6330K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 19 6460K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 20 5211K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 21 5807K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 22 8452K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 23 5576K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 24 5941K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 25 5265K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 26 8158K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 27 5915K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 28 5746K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 29 5778K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 30 6327K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 31 5819K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 32 5309K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 33 5850K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 34 5721K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 35 6169K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 36 5686K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 37 5116K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬 新加坡 (Singapore) 01 4772K 🇨🇳 - NEKO
-  - 🇸🇬 新加坡 (Singapore) 02 5051K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 03 5089K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 04 5473K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 05 5275K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 06 5238K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 07 5649K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 08 5449K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 09 5281K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 10 5239K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 11 5420K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 12 5356K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 13 5483K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 14 5238K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 15 4139K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 16 5113K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 17 5058K ⚠P - NEKO
-  - 🇸🇬 新加坡 (Singapore) 18 5439K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 01 6120K 🇨🇳 - NEKO
+  - 🇸🇬 新加坡 (Singapore) 02 1162K 🇨🇳 - NEKO
+  - 🇸🇬 新加坡 (Singapore) 03 910K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 04 6110K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 05 3689K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 06 5855K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 07 3525K ⚠P⚠U - NEKO
+  - 🇸🇬 新加坡 (Singapore) 08 4109K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 09 4388K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 10 4730K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 11 5203K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 12 5362K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 13 5146K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 14 595K ⚠P⚠B - NEKO
+  - 🇸🇬 新加坡 (Singapore) 15 6295K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 16 6340K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 17 5167K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 18 6330K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 19 6460K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 20 5211K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 21 5807K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 22 8452K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 23 5576K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 24 5941K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 25 5265K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 26 8158K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 27 5915K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 28 5746K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 29 5778K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 30 6327K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 31 5819K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 32 5309K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 33 5850K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 34 5721K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 35 6169K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 36 5686K ⚠P - NEKO
+  - 🇸🇬 新加坡 (Singapore) 37 5116K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

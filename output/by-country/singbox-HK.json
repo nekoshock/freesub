@@ -4,8 +4,32 @@
   },
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 9564K ⚠P - NEKO",
+      "server": "151.247.44.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 7838K 🇨🇳 - NEKO",
+      "server": "185.14.47.138",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "peaceful-lamprey.otter826.click",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 3015K 🇨🇳 - NEKO",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 1392K 🇨🇳 - NEKO",
       "server": "210.0.244.253",
       "server_port": 443,
       "uuid": "29bd7fe5-59dd-4f34-becf-36b2f8527c52",
@@ -14,7 +38,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -24,16 +48,29 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 5761K ⚠P - NEKO",
-      "server": "151.247.44.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 9278K 🇨🇳 - NEKO",
+      "server": "151.247.44.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 6247K ⚠P - NEKO",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 10389K ⚠P - NEKO",
       "server": "151.247.44.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -46,9 +83,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 6030K ⚠P - NEKO",
-      "server": "151.247.44.6",
-      "server_port": 11371,
+      "tag": "🇭🇰 中国香港 (Hong Kong) 06 9125K ⚠P - NEKO",
+      "server": "151.247.44.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -59,9 +96,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 5715K ⚠P - NEKO",
-      "server": "151.247.44.17",
-      "server_port": 1270,
+      "tag": "🇭🇰 中国香港 (Hong Kong) 07 9464K ⚠P - NEKO",
+      "server": "151.247.44.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -75,22 +112,26 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 3015K 🇨🇳 - NEKO",
-        "🇭🇰 中国香港 (Hong Kong) 02 5761K ⚠P - NEKO",
-        "🇭🇰 中国香港 (Hong Kong) 03 6247K ⚠P - NEKO",
-        "🇭🇰 中国香港 (Hong Kong) 04 6030K ⚠P - NEKO",
-        "🇭🇰 中国香港 (Hong Kong) 05 5715K ⚠P - NEKO"
+        "🇭🇰 中国香港 (Hong Kong) 01 9564K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 02 7838K 🇨🇳 - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 03 1392K 🇨🇳 - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 04 9278K 🇨🇳 - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 05 10389K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 06 9125K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 07 9464K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 3015K 🇨🇳 - NEKO",
-        "🇭🇰 中国香港 (Hong Kong) 02 5761K ⚠P - NEKO",
-        "🇭🇰 中国香港 (Hong Kong) 03 6247K ⚠P - NEKO",
-        "🇭🇰 中国香港 (Hong Kong) 04 6030K ⚠P - NEKO",
-        "🇭🇰 中国香港 (Hong Kong) 05 5715K ⚠P - NEKO"
+        "🇭🇰 中国香港 (Hong Kong) 01 9564K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 02 7838K 🇨🇳 - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 03 1392K 🇨🇳 - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 04 9278K 🇨🇳 - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 05 10389K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 06 9125K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 07 9464K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

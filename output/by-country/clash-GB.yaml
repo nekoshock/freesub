@@ -4,29 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 26824K 🇨🇳 - NEKO
-  server: 188.114.97.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  tls: true
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /9BozNyvQ8VdRvsYX?ed=2560
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: 🇬🇧 英国 (United Kingdom) 02 869K 🇨🇳 - NEKO
+- name: 🇬🇧 英国 (United Kingdom) 01 9551K 🇨🇳 - NEKO
   server: 66.163.117.245
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: n87cM0Lv7Y3T
-- name: 🇬🇧 英国 (United Kingdom) 03 32962K 🇨🇳 - NEKO
+- name: 🇬🇧 英国 (United Kingdom) 02 9175K 🇨🇳 - NEKO
   server: 51.89.194.151
   port: 2053
   udp: true
@@ -37,42 +22,78 @@ proxies:
     public-key: OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA
     short-id: c36042c276917a43
   servername: www.apple.com
-  client-fingerprint: edge
-- name: 🇬🇧 英国 (United Kingdom) 04 2100K ⚠P - NEKO
-  server: 67.159.56.5
-  port: 8388
+  client-fingerprint: random
+- name: 🇬🇧 英国 (United Kingdom) 03 8991K ⚠P - NEKO
+  server: 57.129.131.200
+  port: 4443
+  udp: true
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: 🇬🇧 英国 (United Kingdom) 04 9356K ⚠P - NEKO
+  server: 38.114.120.221
+  port: 19999
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ~4HT,}bC@heiRai
-- name: 🇬🇧 英国 (United Kingdom) 05 50006K ⚠P - NEKO
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 05 9439K ⚠P - NEKO
   server: 142.202.51.22
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 06 20132K ⚠P - NEKO
-  server: 64.188.98.2
-  port: 8444
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc=
-- name: 🇬🇧 英国 (United Kingdom) 07 67303K ⚠P - NEKO
-  server: 57.129.131.200
-  port: 4443
+- name: 🇬🇧 英国 (United Kingdom) 06 33817K 🇨🇳 - NEKO
+  server: lnd.onlysima.com
+  port: 443
   udp: true
   type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: 🇬🇧 英国 (United Kingdom) 08 ⚠S12397K ⚠P - NEKO
-  server: 146.70.61.18
-  port: 8080
+  uuid: 7fea49de-12e9-4a44-adf9-a3ada7ad0cfb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4
+  servername: lnd.onlysima.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 07 642K ⚠P - NEKO
+  server: 67.159.56.5
+  port: 8388
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 09 8740K ⚠P - NEKO
+  cipher: chacha20-ietf-poly1305
+  password: ~4HT,}bC@heiRai
+- name: 🇬🇧 英国 (United Kingdom) 08 9652K ⚠P - NEKO
+  server: 198.244.167.206
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: zRZNBszYyWo5
+- name: 🇬🇧 英国 (United Kingdom) 09 36575K ⚠P - NEKO
+  server: 83.245.45.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 10 842K - NEKO
+  server: 57.129.132.223
+  port: 80
+  udp: true
+  type: vmess
+  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: google.com
+- name: 🇬🇧 英国 (United Kingdom) 11 9614K ⚠P - NEKO
   server: 149.7.16.228
   port: 1270
   udp: true
@@ -83,52 +104,68 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 10 38851K ⚠P - NEKO
-  server: 38.114.120.221
-  port: 19999
+- name: 🇬🇧 英国 (United Kingdom) 12 1524K ⚠P - NEKO
+  server: 146.70.61.37
+  port: 8080
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 11 1818K ⚠P⚠U - NEKO
-  server: 143.246.139.172
-  port: 1701
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇬🇧 英国 (United Kingdom) 13 8416K ⚠P - NEKO
+  server: 146.70.46.199
+  port: 8080
   udp: true
-  type: hysteria2
-  password: NS7FURzCx_K7nfa50vG69q3qEUjgj5jy
-  sni: ukprocom.lahey.one
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇬🇧 英国 (United Kingdom) 14 9564K ⚠P - NEKO
+  server: 142.202.51.42
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 26824K 🇨🇳 - NEKO
-  - 🇬🇧 英国 (United Kingdom) 02 869K 🇨🇳 - NEKO
-  - 🇬🇧 英国 (United Kingdom) 03 32962K 🇨🇳 - NEKO
-  - 🇬🇧 英国 (United Kingdom) 04 2100K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 05 50006K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 06 20132K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 07 67303K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 08 ⚠S12397K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 09 8740K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 10 38851K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 11 1818K ⚠P⚠U - NEKO
+  - 🇬🇧 英国 (United Kingdom) 01 9551K 🇨🇳 - NEKO
+  - 🇬🇧 英国 (United Kingdom) 02 9175K 🇨🇳 - NEKO
+  - 🇬🇧 英国 (United Kingdom) 03 8991K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 04 9356K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 05 9439K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 06 33817K 🇨🇳 - NEKO
+  - 🇬🇧 英国 (United Kingdom) 07 642K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 08 9652K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 09 36575K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 10 842K - NEKO
+  - 🇬🇧 英国 (United Kingdom) 11 9614K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 12 1524K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 13 8416K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 14 9564K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 26824K 🇨🇳 - NEKO
-  - 🇬🇧 英国 (United Kingdom) 02 869K 🇨🇳 - NEKO
-  - 🇬🇧 英国 (United Kingdom) 03 32962K 🇨🇳 - NEKO
-  - 🇬🇧 英国 (United Kingdom) 04 2100K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 05 50006K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 06 20132K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 07 67303K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 08 ⚠S12397K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 09 8740K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 10 38851K ⚠P - NEKO
-  - 🇬🇧 英国 (United Kingdom) 11 1818K ⚠P⚠U - NEKO
+  - 🇬🇧 英国 (United Kingdom) 01 9551K 🇨🇳 - NEKO
+  - 🇬🇧 英国 (United Kingdom) 02 9175K 🇨🇳 - NEKO
+  - 🇬🇧 英国 (United Kingdom) 03 8991K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 04 9356K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 05 9439K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 06 33817K 🇨🇳 - NEKO
+  - 🇬🇧 英国 (United Kingdom) 07 642K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 08 9652K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 09 36575K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 10 842K - NEKO
+  - 🇬🇧 英国 (United Kingdom) 11 9614K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 12 1524K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 13 8416K ⚠P - NEKO
+  - 🇬🇧 英国 (United Kingdom) 14 9564K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

@@ -5,8 +5,27 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 14091K 🇨🇳 - NEKO",
-      "server": "35752dr.es1.hopnode.icu",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 8647K 🇨🇳 - NEKO",
+      "server": "45.145.56.45",
+      "server_port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 14167K 🇨🇳 - NEKO",
+      "server": "169.40.37.218",
       "server_port": 25330,
       "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
       "flow": "xtls-rprx-vision",
@@ -25,44 +44,20 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 ⚠S831K 🇨🇳 - NEKO",
-      "server": "196.196.149.4",
-      "server_port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "tls": {
-        "enabled": true,
-        "server_name": "ec5a2bg.es2.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
-          "short_id": "5bdc33e6167b1475"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "fbff9296e4c2"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 塞舌尔 (Seychelles) 01 14091K 🇨🇳 - NEKO",
-        "🇸🇨 塞舌尔 (Seychelles) 02 ⚠S831K 🇨🇳 - NEKO"
+        "🇸🇨 塞舌尔 (Seychelles) 01 8647K 🇨🇳 - NEKO",
+        "🇸🇨 塞舌尔 (Seychelles) 02 14167K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 塞舌尔 (Seychelles) 01 14091K 🇨🇳 - NEKO",
-        "🇸🇨 塞舌尔 (Seychelles) 02 ⚠S831K 🇨🇳 - NEKO"
+        "🇸🇨 塞舌尔 (Seychelles) 01 8647K 🇨🇳 - NEKO",
+        "🇸🇨 塞舌尔 (Seychelles) 02 14167K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

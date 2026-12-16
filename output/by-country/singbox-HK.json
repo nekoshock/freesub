@@ -4,19 +4,70 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 4723K 🇨🇳 - NEKO",
-      "server": "185.14.47.138",
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 3015K 🇨🇳 - NEKO",
+      "server": "210.0.244.253",
       "server_port": 443,
-      "password": "UX82473651",
+      "uuid": "29bd7fe5-59dd-4f34-becf-36b2f8527c52",
       "tls": {
         "enabled": true,
-        "server_name": "peaceful-lamprey.otter826.click",
-        "insecure": false,
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE",
+          "short_id": "ca82ffe0b09674f2"
         }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 5761K ⚠P - NEKO",
+      "server": "151.247.44.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 6247K ⚠P - NEKO",
+      "server": "151.247.44.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 6030K ⚠P - NEKO",
+      "server": "151.247.44.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 5715K ⚠P - NEKO",
+      "server": "151.247.44.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -24,14 +75,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 4723K 🇨🇳 - NEKO"
+        "🇭🇰 中国香港 (Hong Kong) 01 3015K 🇨🇳 - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 02 5761K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 03 6247K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 04 6030K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 05 5715K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 4723K 🇨🇳 - NEKO"
+        "🇭🇰 中国香港 (Hong Kong) 01 3015K 🇨🇳 - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 02 5761K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 03 6247K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 04 6030K ⚠P - NEKO",
+        "🇭🇰 中国香港 (Hong Kong) 05 5715K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

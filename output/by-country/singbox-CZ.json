@@ -5,16 +5,44 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 01 224K 🇨🇳 - NEKO",
+      "tag": "🇨🇿 捷克 (Czech) 01 35481K 🇨🇳 - NEKO",
+      "server": "cz-next.mediastvor.cc",
+      "server_port": 443,
+      "uuid": "dc45b818-f610-40d2-8705-b719e37e0913",
+      "tls": {
+        "enabled": true,
+        "server_name": "api.vltavapath.top",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "r7Kp4mN9tQ2v"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇿 捷克 (Czech) 02 25093K ⚠P - NEKO",
+      "server": "152.233.16.130",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 03 372K 🇨🇳 - NEKO",
       "server": "187.52.45.179",
       "server_port": 34812,
-      "uuid": "abf51bb0-d189-457f-b081-efc15a10a45d",
+      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
       "tls": {
         "enabled": true,
         "server_name": "cz2.jetstoreapp.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -32,14 +60,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 224K 🇨🇳 - NEKO"
+        "🇨🇿 捷克 (Czech) 01 35481K 🇨🇳 - NEKO",
+        "🇨🇿 捷克 (Czech) 02 25093K ⚠P - NEKO",
+        "🇨🇿 捷克 (Czech) 03 372K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 224K 🇨🇳 - NEKO"
+        "🇨🇿 捷克 (Czech) 01 35481K 🇨🇳 - NEKO",
+        "🇨🇿 捷克 (Czech) 02 25093K ⚠P - NEKO",
+        "🇨🇿 捷克 (Czech) 03 372K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

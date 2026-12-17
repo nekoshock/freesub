@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 6944K ⚠P - NEKO
+- name: 🇹🇷 土耳其 (Turkey) 01 12901K 🇨🇳 - NEKO
   server: 168.222.66.16
   port: 52014
   udp: true
@@ -16,8 +16,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 02 6207K ⚠P - NEKO
+  client-fingerprint: random
+- name: 🇹🇷 土耳其 (Turkey) 02 12208K ⚠P - NEKO
   server: 168.222.66.15
   port: 11371
   udp: true
@@ -28,7 +28,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 03 7058K ⚠P - NEKO
+- name: 🇹🇷 土耳其 (Turkey) 03 12860K ⚠P - NEKO
   server: 168.222.66.17
   port: 1270
   udp: true
@@ -44,16 +44,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 6944K ⚠P - NEKO
-  - 🇹🇷 土耳其 (Turkey) 02 6207K ⚠P - NEKO
-  - 🇹🇷 土耳其 (Turkey) 03 7058K ⚠P - NEKO
+  - 🇹🇷 土耳其 (Turkey) 01 12901K 🇨🇳 - NEKO
+  - 🇹🇷 土耳其 (Turkey) 02 12208K ⚠P - NEKO
+  - 🇹🇷 土耳其 (Turkey) 03 12860K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 6944K ⚠P - NEKO
-  - 🇹🇷 土耳其 (Turkey) 02 6207K ⚠P - NEKO
-  - 🇹🇷 土耳其 (Turkey) 03 7058K ⚠P - NEKO
+  - 🇹🇷 土耳其 (Turkey) 01 12901K 🇨🇳 - NEKO
+  - 🇹🇷 土耳其 (Turkey) 02 12208K ⚠P - NEKO
+  - 🇹🇷 土耳其 (Turkey) 03 12860K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

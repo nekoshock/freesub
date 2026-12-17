@@ -4,20 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01 9602K 🇨🇳 - NEKO
-  server: 158.173.197.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 9389K 🇨🇳 - NEKO
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 69595K 🇨🇳 - NEKO
   server: 158.173.197.7
   port: 52014
   udp: true
@@ -30,27 +17,20 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 6310K ⚠P - NEKO
-  server: 5.253.176.70
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 12208K 🇨🇳 - NEKO
-  server: 144.31.172.12
-  port: 24443
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 16273K 🇨🇳 - NEKO
+  server: 158.173.197.16
+  port: 52014
   udp: true
   type: vless
-  uuid: 88bd71c3-78ec-41a4-b250-f8b8e6fe7071
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: 630ef6ed156efe69
-  servername: cdn.onecloudstream.com
-  client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 05 9633K ⚠P - NEKO
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 65982K ⚠P - NEKO
   server: 158.173.197.6
   port: 11371
   udp: true
@@ -61,7 +41,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 06 9825K ⚠P - NEKO
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 4757K ⚠P - NEKO
+  server: 5.253.176.70
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇪 爱沙尼亚 (Estonia) 05 22402K ⚠P - NEKO
   server: 158.173.197.15
   port: 11371
   udp: true
@@ -77,22 +64,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 9602K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 9389K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 6310K ⚠P - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 12208K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 05 9633K ⚠P - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 06 9825K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 69595K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 16273K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 65982K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 4757K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 05 22402K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 9602K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 9389K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 6310K ⚠P - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 12208K 🇨🇳 - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 05 9633K ⚠P - NEKO
-  - 🇪🇪 爱沙尼亚 (Estonia) 06 9825K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 69595K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 16273K 🇨🇳 - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 03 65982K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 4757K ⚠P - NEKO
+  - 🇪🇪 爱沙尼亚 (Estonia) 05 22402K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,20 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇺 卢森堡 (Luxembourg) 01 10973K 🇨🇳 - NEKO
-  server: 158.173.198.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇱🇺 卢森堡 (Luxembourg) 02 10218K 🇨🇳 - NEKO
+- name: 🇱🇺 卢森堡 (Luxembourg) 01 21329K 🇨🇳 - NEKO
   server: 158.173.198.7
   port: 52014
   udp: true
@@ -30,7 +17,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇱🇺 卢森堡 (Luxembourg) 03 10396K ⚠P - NEKO
+- name: 🇱🇺 卢森堡 (Luxembourg) 02 21444K ⚠P - NEKO
   server: 158.173.198.6
   port: 11371
   udp: true
@@ -41,7 +28,34 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 04 10286K ⚠P - NEKO
+- name: 🇱🇺 卢森堡 (Luxembourg) 03 22348K 🇨🇳 - NEKO
+  server: 158.173.198.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+- name: 🇱🇺 卢森堡 (Luxembourg) 04 16123K 🇨🇳 - NEKO
+  server: 172.67.159.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  tls: true
+  servername: abibas.nl.eu.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- name: 🇱🇺 卢森堡 (Luxembourg) 05 27261K ⚠P - NEKO
   server: 158.173.198.8
   port: 1270
   udp: true
@@ -57,18 +71,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇱🇺 卢森堡 (Luxembourg) 01 10973K 🇨🇳 - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 02 10218K 🇨🇳 - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 03 10396K ⚠P - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 04 10286K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 01 21329K 🇨🇳 - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 02 21444K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 03 22348K 🇨🇳 - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 04 16123K 🇨🇳 - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 05 27261K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇺 卢森堡 (Luxembourg) 01 10973K 🇨🇳 - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 02 10218K 🇨🇳 - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 03 10396K ⚠P - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 04 10286K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 01 21329K 🇨🇳 - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 02 21444K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 03 22348K 🇨🇳 - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 04 16123K 🇨🇳 - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 05 27261K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

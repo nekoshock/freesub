@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇯 TJ 01 10954K 🇨🇳 - NEKO
+- name: 🇹🇯 TJ 01 20968K 🇨🇳 - NEKO
   server: 186.241.190.7
   port: 52014
   udp: true
@@ -16,8 +16,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇯 TJ 02 10354K 🇨🇳 - NEKO
+  client-fingerprint: random
+- name: 🇹🇯 TJ 02 20408K 🇨🇳 - NEKO
   server: 186.241.190.16
   port: 52014
   udp: true
@@ -30,7 +30,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: ''
-- name: 🇹🇯 TJ 03 15222K ⚠P - NEKO
+- name: 🇹🇯 TJ 03 21896K ⚠P - NEKO
   server: 186.241.190.15
   port: 11371
   udp: true
@@ -41,9 +41,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 04 9722K ⚠L20% ⚠P - NEKO
-  server: 186.241.190.6
-  port: 11371
+- name: 🇹🇯 TJ 04 22932K ⚠P - NEKO
+  server: 186.241.190.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -52,9 +52,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 05 10945K ⚠L20% ⚠P - NEKO
-  server: 186.241.190.8
-  port: 1270
+- name: 🇹🇯 TJ 05 20051K ⚠P - NEKO
+  server: 186.241.190.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -68,20 +68,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇯 TJ 01 10954K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 02 10354K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 03 15222K ⚠P - NEKO
-  - 🇹🇯 TJ 04 9722K ⚠L20% ⚠P - NEKO
-  - 🇹🇯 TJ 05 10945K ⚠L20% ⚠P - NEKO
+  - 🇹🇯 TJ 01 20968K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 02 20408K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 03 21896K ⚠P - NEKO
+  - 🇹🇯 TJ 04 22932K ⚠P - NEKO
+  - 🇹🇯 TJ 05 20051K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇯 TJ 01 10954K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 02 10354K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 03 15222K ⚠P - NEKO
-  - 🇹🇯 TJ 04 9722K ⚠L20% ⚠P - NEKO
-  - 🇹🇯 TJ 05 10945K ⚠L20% ⚠P - NEKO
+  - 🇹🇯 TJ 01 20968K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 02 20408K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 03 21896K ⚠P - NEKO
+  - 🇹🇯 TJ 04 22932K ⚠P - NEKO
+  - 🇹🇯 TJ 05 20051K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,32 +4,37 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 01 6766K ⚠P - NEKO",
-      "server": "65.109.182.74",
-      "server_port": 8585,
-      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84"
+      "type": "shadowsocks",
+      "tag": "🇫🇮 芬兰 (Finland) 01 14266K ⚠P - NEKO",
+      "server": "107.149.35.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 02 7110K 🇨🇳 - NEKO",
-      "server": "65.109.187.2",
+      "tag": "🇫🇮 芬兰 (Finland) 02 11152K 🇨🇳 - NEKO",
+      "server": "77.83.247.149",
       "server_port": 443,
-      "uuid": "894bfb03-ccd6-46b8-bc62-42a081b3e539",
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cd6-46b8-b-fi-d.pclients.de",
-        "insecure": false,
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 3759K ⚠P - NEKO",
+      "tag": "🇫🇮 芬兰 (Finland) 03 10228K 🇨🇳 - NEKO",
       "server": "107.149.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -39,7 +44,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -50,7 +55,35 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 6175K ⚠P - NEKO",
+      "tag": "🇫🇮 芬兰 (Finland) 04 13677K ⚠P - NEKO",
+      "server": "65.109.182.74",
+      "server_port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇮 芬兰 (Finland) 05 13640K ⚠P - NEKO",
+      "server": "65.109.163.3",
+      "server_port": 4680,
+      "method": "2022-blake3-aes-128-gcm",
+      "password": "1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ=="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇮 芬兰 (Finland) 06 14786K ⚠P - NEKO",
+      "server": "107.149.35.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 07 11756K 🇨🇳 - NEKO",
       "server": "95.216.27.15",
       "server_port": 2054,
       "uuid": "68015e8f-7a89-458d-88e0-fb31d607c3e0",
@@ -73,20 +106,26 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 芬兰 (Finland) 01 6766K ⚠P - NEKO",
-        "🇫🇮 芬兰 (Finland) 02 7110K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 03 3759K ⚠P - NEKO",
-        "🇫🇮 芬兰 (Finland) 04 6175K ⚠P - NEKO"
+        "🇫🇮 芬兰 (Finland) 01 14266K ⚠P - NEKO",
+        "🇫🇮 芬兰 (Finland) 02 11152K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 03 10228K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 04 13677K ⚠P - NEKO",
+        "🇫🇮 芬兰 (Finland) 05 13640K ⚠P - NEKO",
+        "🇫🇮 芬兰 (Finland) 06 14786K ⚠P - NEKO",
+        "🇫🇮 芬兰 (Finland) 07 11756K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 芬兰 (Finland) 01 6766K ⚠P - NEKO",
-        "🇫🇮 芬兰 (Finland) 02 7110K 🇨🇳 - NEKO",
-        "🇫🇮 芬兰 (Finland) 03 3759K ⚠P - NEKO",
-        "🇫🇮 芬兰 (Finland) 04 6175K ⚠P - NEKO"
+        "🇫🇮 芬兰 (Finland) 01 14266K ⚠P - NEKO",
+        "🇫🇮 芬兰 (Finland) 02 11152K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 03 10228K 🇨🇳 - NEKO",
+        "🇫🇮 芬兰 (Finland) 04 13677K ⚠P - NEKO",
+        "🇫🇮 芬兰 (Finland) 05 13640K ⚠P - NEKO",
+        "🇫🇮 芬兰 (Finland) 06 14786K ⚠P - NEKO",
+        "🇫🇮 芬兰 (Finland) 07 11756K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

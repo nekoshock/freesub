@@ -4,22 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 9564K ⚠P - NEKO
-  server: 151.247.44.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 (Hong Kong) 02 7838K 🇨🇳 - NEKO
-  server: 185.14.47.138
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 03 1392K 🇨🇳 - NEKO
+- name: 🇭🇰 中国香港 (Hong Kong) 01 4520K 🇨🇳 - NEKO
   server: 210.0.244.253
   port: 443
   udp: true
@@ -31,7 +16,14 @@ proxies:
     short-id: ca82ffe0b09674f2
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 04 9278K 🇨🇳 - NEKO
+- name: 🇭🇰 中国香港 (Hong Kong) 02 7040K ⚠P - NEKO
+  server: 151.247.44.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇰 中国香港 (Hong Kong) 03 7005K ⚠P - NEKO
   server: 151.247.44.7
   port: 52014
   udp: true
@@ -43,8 +35,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 05 10389K ⚠P - NEKO
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 04 7689K ⚠P - NEKO
   server: 151.247.44.8
   port: 1270
   udp: true
@@ -55,7 +47,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 06 9125K ⚠P - NEKO
+- name: 🇭🇰 中国香港 (Hong Kong) 05 7814K ⚠P - NEKO
   server: 151.247.44.17
   port: 1270
   udp: true
@@ -66,7 +58,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 07 9464K ⚠P - NEKO
+- name: 🇭🇰 中国香港 (Hong Kong) 06 7423K ⚠P - NEKO
   server: 151.247.44.6
   port: 11371
   udp: true
@@ -77,29 +69,50 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 07 7556K ⚠P - NEKO
+  server: 87.83.171.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 08 5632K 🇨🇳 - NEKO
+  server: 185.14.47.138
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 9564K ⚠P - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 02 7838K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 03 1392K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 04 9278K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 05 10389K ⚠P - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 06 9125K ⚠P - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 07 9464K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 4520K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 02 7040K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 03 7005K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 04 7689K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 05 7814K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 06 7423K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 07 7556K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 08 5632K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 9564K ⚠P - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 02 7838K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 03 1392K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 04 9278K 🇨🇳 - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 05 10389K ⚠P - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 06 9125K ⚠P - NEKO
-  - 🇭🇰 中国香港 (Hong Kong) 07 9464K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 01 4520K 🇨🇳 - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 02 7040K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 03 7005K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 04 7689K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 05 7814K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 06 7423K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 07 7556K ⚠P - NEKO
+  - 🇭🇰 中国香港 (Hong Kong) 08 5632K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

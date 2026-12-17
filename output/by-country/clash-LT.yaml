@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 立陶宛 (Lithuania) 01 11537K 🇨🇳 - NEKO
+- name: 🇱🇹 立陶宛 (Lithuania) 01 16127K 🇨🇳 - NEKO
   server: 87.86.208.16
   port: 52014
   udp: true
@@ -17,7 +17,31 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇱🇹 立陶宛 (Lithuania) 02 6081K ⚠P - NEKO
+- name: 🇱🇹 立陶宛 (Lithuania) 02 13693K 🇨🇳 - NEKO
+  server: 84.32.215.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  flow: xtls-rprx-vision
+  tls: true
+  servername: app.streamru19.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛 (Lithuania) 03 9168K 🇨🇳 - NEKO
+  server: 157.22.192.234
+  port: 443
+  udp: true
+  type: vless
+  uuid: d96d4e3a-a2ff-4f63-979e-632b79d16fcb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
+    short-id: 14b06766e0c1d3b2
+  servername: www.lamoda.ru
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛 (Lithuania) 04 15477K ⚠P - NEKO
   server: 87.86.208.15
   port: 11371
   udp: true
@@ -33,14 +57,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 立陶宛 (Lithuania) 01 11537K 🇨🇳 - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 02 6081K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 01 16127K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 02 13693K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 03 9168K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 04 15477K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 立陶宛 (Lithuania) 01 11537K 🇨🇳 - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 02 6081K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 01 16127K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 02 13693K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 03 9168K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 04 15477K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

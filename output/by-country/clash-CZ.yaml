@@ -4,19 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克 (Czech) 01 6707K 🇨🇳 - NEKO
-  server: cz-next.mediastvor.cc
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5874ceeb-5b7c-417a-a233-9873b98866b4
-  tls: true
-  servername: api.vltavapath.top
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
-- name: 🇨🇿 捷克 (Czech) 02 7773K ⚠P - NEKO
+- name: 🇨🇿 捷克 (Czech) 01 12665K ⚠P - NEKO
   server: 152.233.16.130
   port: 19999
   udp: true
@@ -28,14 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 捷克 (Czech) 01 6707K 🇨🇳 - NEKO
-  - 🇨🇿 捷克 (Czech) 02 7773K ⚠P - NEKO
+  - 🇨🇿 捷克 (Czech) 01 12665K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 捷克 (Czech) 01 6707K 🇨🇳 - NEKO
-  - 🇨🇿 捷克 (Czech) 02 7773K ⚠P - NEKO
+  - 🇨🇿 捷克 (Czech) 01 12665K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

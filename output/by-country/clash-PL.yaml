@@ -4,71 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 18731K 🇨🇳 - NEKO
-  server: 144.31.171.1
-  port: 443
+- name: 🇵🇱 波兰 (Poland) 01 8925K ⚠P - NEKO
+  server: 178.95.224.9
+  port: 19999
   udp: true
-  type: vless
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 02 14054K 🇨🇳 - NEKO
-  server: 31.59.159.25
-  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 波兰 (Poland) 02 6749K ⚠P - NEKO
+  server: 217.30.10.44
+  port: 9041
   udp: true
-  type: vless
-  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 03 12050K 🇨🇳 - NEKO
-  server: 31.59.159.25
-  port: 443
-  udp: true
-  type: vless
-  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 04 12888K 🇨🇳 - NEKO
-  server: 31.59.159.28
-  port: 443
-  udp: true
-  type: vless
-  uuid: a341fa62-790d-47d5-919d-33d7c183b9a1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 05 10020K 🇨🇳 - NEKO
-  server: 84.75.64.147
-  port: 443
-  udp: true
-  type: vless
-  uuid: 90b92c89-a06d-4e83-8ea9-75f95bdb3824
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
-    short-id: ade1cf236f098397
-  servername: 6a64d6t.pl1.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 06 13624K 🇨🇳 - NEKO
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 (Poland) 03 9427K ⚠P - NEKO
   server: 178.95.224.7
   port: 52014
   udp: true
@@ -80,41 +30,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇵🇱 波兰 (Poland) 07 906K 🇨🇳 - NEKO
-  server: 0dbe20t.pl9.pellwick.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
-  tls: true
-  reality-opts:
-    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
-    short-id: a0b179dd8354b7b2
-  servername: 0dbe20t.pl9.pellwick.top
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 08 5051K ⚠P - NEKO
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 09 5563K ⚠P - NEKO
-  server: 217.30.10.44
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 10 3111K ⚠P - NEKO
-  server: 31.77.75.78.sslip.io
-  port: 8388
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
-- name: 🇵🇱 波兰 (Poland) 11 13886K ⚠P - NEKO
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 04 8890K ⚠P - NEKO
   server: 178.95.224.6
   port: 11371
   udp: true
@@ -125,7 +42,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 12 13718K ⚠P - NEKO
+- name: 🇵🇱 波兰 (Poland) 05 9160K ⚠P - NEKO
   server: 178.95.224.8
   port: 1270
   udp: true
@@ -136,7 +53,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 13 ⚠S19056K - NEKO
+- name: 🇵🇱 波兰 (Poland) 06 8382K - NEKO
   server: 54.37.131.126
   port: 80
   udp: true
@@ -149,54 +66,41 @@ proxies:
     path: /
     headers:
       Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
-- name: 🇵🇱 波兰 (Poland) 14 6623K ⚠L20% ⚠P - NEKO
-  server: 188.130.233.23
-  port: 8506
+- name: 🇵🇱 波兰 (Poland) 07 9937K 🇨🇳 - NEKO
+  server: 144.31.171.1
+  port: 443
   udp: true
   type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   tls: true
-  servername: loravu.karzino-connected.com
+  servername: pl2.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 18731K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 14054K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 12050K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 04 12888K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 05 10020K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 06 13624K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 07 906K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 08 5051K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 09 5563K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 10 3111K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 11 13886K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 12 13718K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 13 ⚠S19056K - NEKO
-  - 🇵🇱 波兰 (Poland) 14 6623K ⚠L20% ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 01 8925K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 02 6749K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 03 9427K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 04 8890K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 05 9160K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 06 8382K - NEKO
+  - 🇵🇱 波兰 (Poland) 07 9937K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 18731K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 02 14054K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 03 12050K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 04 12888K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 05 10020K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 06 13624K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 07 906K 🇨🇳 - NEKO
-  - 🇵🇱 波兰 (Poland) 08 5051K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 09 5563K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 10 3111K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 11 13886K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 12 13718K ⚠P - NEKO
-  - 🇵🇱 波兰 (Poland) 13 ⚠S19056K - NEKO
-  - 🇵🇱 波兰 (Poland) 14 6623K ⚠L20% ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 01 8925K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 02 6749K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 03 9427K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 04 8890K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 05 9160K ⚠P - NEKO
+  - 🇵🇱 波兰 (Poland) 06 8382K - NEKO
+  - 🇵🇱 波兰 (Poland) 07 9937K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,26 +4,38 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大 (Canada) 01 23821K 🇨🇳 - NEKO
-  server: 66.70.179.198
-  port: 2053
+- name: 🇨🇦 加拿大 (Canada) 01 12406K 🇨🇳 - NEKO
+  server: 178.93.212.124
+  port: 52014
   udp: true
   type: vless
-  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-    short-id: d9706edfd06bbdd1
-  servername: www.google.com
-  client-fingerprint: ios
-- name: 🇨🇦 加拿大 (Canada) 02 23798K 🇨🇳 - NEKO
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 02 11104K 🇨🇳 - NEKO
   server: 134.195.198.163
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: PmCqK98WqhSC
-- name: 🇨🇦 加拿大 (Canada) 03 34446K ⚠P - NEKO
+- name: 🇨🇦 加拿大 (Canada) 03 12605K ⚠P - NEKO
+  server: 178.93.212.161
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 04 11564K ⚠P - NEKO
   server: 178.93.212.96
   port: 11371
   udp: true
@@ -34,172 +46,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 04 27463K ⚠P - NEKO
-  server: 178.93.212.107
-  port: 1270
+- name: 🇨🇦 加拿大 (Canada) 05 12226K ⚠P - NEKO
+  server: 178.93.212.36
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 05 22026K ⚠P - NEKO
-  server: 178.93.212.170
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 06 28490K ⚠P - NEKO
-  server: 178.93.212.231
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 07 20979K ⚠P - NEKO
-  server: 178.93.212.159
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 08 20315K ⚠P - NEKO
-  server: 178.93.212.24
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 09 35437K ⚠P - NEKO
-  server: 178.93.212.152
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 10 ⚠S4344K ⚠P - NEKO
-  server: 178.93.212.233
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 11 18909K ⚠P - NEKO
-  server: 178.93.212.150
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 12 21964K ⚠P - NEKO
-  server: 178.93.212.71
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 13 20754K ⚠P - NEKO
-  server: 178.93.212.195
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 14 ⚠S7652K ⚠P - NEKO
-  server: 178.93.212.116
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 15 28163K ⚠P - NEKO
-  server: 178.93.212.98
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 16 17001K ⚠P - NEKO
-  server: 178.93.212.132
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 17 20652K ⚠P - NEKO
-  server: 178.93.212.51
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 18 ⚠S4445K ⚠P - NEKO
-  server: 178.93.212.80
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 19 22359K ⚠P - NEKO
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 06 12451K ⚠P - NEKO
   server: 178.93.212.222
   port: 11371
   udp: true
@@ -210,47 +64,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 20 29753K ⚠P - NEKO
-  server: 178.93.212.123
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 21 ⚠S11253K ⚠P - NEKO
-  server: 178.93.212.105
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 22 ⚠S7693K ⚠P - NEKO
-  server: 178.93.212.114
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 23 9042K ⚠P - NEKO
-  server: 51.79.64.198
-  port: 8119
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-- name: 🇨🇦 加拿大 (Canada) 24 33029K ⚠P - NEKO
+- name: 🇨🇦 加拿大 (Canada) 07 12504K ⚠P - NEKO
   server: 178.93.212.125
   port: 1270
   udp: true
@@ -261,89 +75,445 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇦 加拿大 (Canada) 25 23784K 🇨🇳 - NEKO
-  server: 104.21.75.4
-  port: 443
+- name: 🇨🇦 加拿大 (Canada) 08 11961K ⚠P - NEKO
+  server: 178.93.212.105
+  port: 11371
   udp: true
-  type: vless
-  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
-    headers:
-      Host: rezblheru5ds.8cznx9eeukls.workers.dev
-- name: 🇨🇦 加拿大 (Canada) 26 23719K ⚠P - NEKO
+- name: 🇨🇦 加拿大 (Canada) 09 8288K ⚠P - NEKO
+  server: 178.93.212.233
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 10 12291K ⚠P - NEKO
+  server: 178.93.212.168
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 11 12488K ⚠P - NEKO
   server: 178.93.212.189
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 12 12428K ⚠P - NEKO
+  server: 178.93.212.171
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 13 12142K ⚠P - NEKO
+  server: 178.93.212.141
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 14 8144K ⚠P - NEKO
+  server: 178.93.212.170
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 15 12450K ⚠P - NEKO
+  server: 178.93.212.69
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 16 10615K ⚠P - NEKO
+  server: 178.93.212.108
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 17 12536K ⚠P - NEKO
+  server: 178.93.212.195
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 18 10703K ⚠P - NEKO
+  server: 178.93.212.152
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 19 12865K ⚠P - NEKO
+  server: 178.93.212.107
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 20 14627K ⚠P - NEKO
+  server: 178.93.212.116
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 21 12561K ⚠P - NEKO
+  server: 178.93.212.231
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 22 11797K ⚠P - NEKO
+  server: 178.93.212.132
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 23 12365K ⚠P - NEKO
+  server: 178.93.212.98
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 24 12444K ⚠P - NEKO
+  server: 178.93.212.71
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 25 12400K ⚠P - NEKO
+  server: 178.93.212.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 26 10975K ⚠P - NEKO
+  server: 178.93.212.159
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 27 12691K ⚠P - NEKO
+  server: 178.93.212.123
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 28 10199K ⚠P - NEKO
+  server: 178.93.212.78
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 29 14052K ⚠P - NEKO
+  server: 178.93.212.99
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 30 12516K ⚠P - NEKO
+  server: 178.93.212.134
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 31 10856K ⚠P - NEKO
+  server: 178.93.212.162
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 32 12457K ⚠P - NEKO
+  server: 178.93.212.80
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 33 13666K ⚠P - NEKO
+  server: 178.93.212.51
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 34 12407K ⚠P - NEKO
+  server: 178.93.212.188
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 35 13611K ⚠P - NEKO
+  server: 178.93.212.150
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 36 12410K ⚠P - NEKO
+  server: 178.93.212.114
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 37 13691K ⚠P - NEKO
+  server: 178.93.212.224
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 38 ⚠S5199K ⚠P - NEKO
+  server: 51.79.64.198
+  port: 8119
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+- name: 🇨🇦 加拿大 (Canada) 39 11780K ⚠P - NEKO
+  server: 178.93.212.143
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 (Canada) 40 ⚠S5254K ⚠P - NEKO
+  server: 51.79.49.116
+  port: 8882
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇨🇦 加拿大 (Canada) 41 306488K 🇨🇳 - NEKO
+  server: 178.93.212.52
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇦 加拿大 (Canada) 01 23821K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 02 23798K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 03 34446K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 04 27463K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 05 22026K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 06 28490K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 07 20979K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 08 20315K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 09 35437K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 10 ⚠S4344K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 11 18909K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 12 21964K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 13 20754K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 14 ⚠S7652K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 15 28163K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 16 17001K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 17 20652K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 18 ⚠S4445K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 19 22359K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 20 29753K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 21 ⚠S11253K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 22 ⚠S7693K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 23 9042K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 24 33029K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 25 23784K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 26 23719K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 01 12406K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 02 11104K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 03 12605K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 04 11564K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 05 12226K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 06 12451K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 07 12504K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 08 11961K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 09 8288K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 10 12291K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 11 12488K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 12 12428K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 13 12142K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 14 8144K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 15 12450K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 16 10615K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 17 12536K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 18 10703K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 19 12865K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 20 14627K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 21 12561K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 22 11797K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 23 12365K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 24 12444K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 25 12400K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 26 10975K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 27 12691K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 28 10199K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 29 14052K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 30 12516K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 31 10856K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 32 12457K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 33 13666K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 34 12407K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 35 13611K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 36 12410K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 37 13691K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 38 ⚠S5199K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 39 11780K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 40 ⚠S5254K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 41 306488K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦 加拿大 (Canada) 01 23821K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 02 23798K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 03 34446K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 04 27463K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 05 22026K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 06 28490K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 07 20979K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 08 20315K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 09 35437K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 10 ⚠S4344K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 11 18909K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 12 21964K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 13 20754K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 14 ⚠S7652K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 15 28163K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 16 17001K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 17 20652K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 18 ⚠S4445K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 19 22359K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 20 29753K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 21 ⚠S11253K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 22 ⚠S7693K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 23 9042K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 24 33029K ⚠P - NEKO
-  - 🇨🇦 加拿大 (Canada) 25 23784K 🇨🇳 - NEKO
-  - 🇨🇦 加拿大 (Canada) 26 23719K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 01 12406K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 02 11104K 🇨🇳 - NEKO
+  - 🇨🇦 加拿大 (Canada) 03 12605K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 04 11564K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 05 12226K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 06 12451K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 07 12504K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 08 11961K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 09 8288K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 10 12291K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 11 12488K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 12 12428K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 13 12142K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 14 8144K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 15 12450K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 16 10615K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 17 12536K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 18 10703K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 19 12865K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 20 14627K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 21 12561K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 22 11797K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 23 12365K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 24 12444K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 25 12400K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 26 10975K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 27 12691K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 28 10199K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 29 14052K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 30 12516K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 31 10856K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 32 12457K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 33 13666K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 34 12407K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 35 13611K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 36 12410K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 37 13691K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 38 ⚠S5199K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 39 11780K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 40 ⚠S5254K ⚠P - NEKO
+  - 🇨🇦 加拿大 (Canada) 41 306488K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

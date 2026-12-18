@@ -5,7 +5,28 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 12901K 🇨🇳 - NEKO",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 352K 🇨🇳 - NEKO",
+      "server": "38.17.64.196",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "6eceedt.tr2.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+          "short_id": "35743ad235e9b7aa"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 15264K 🇨🇳 - NEKO",
       "server": "168.222.66.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -15,7 +36,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -26,7 +47,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 12208K ⚠P - NEKO",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 17563K ⚠P - NEKO",
       "server": "168.222.66.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -39,7 +60,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 12860K ⚠P - NEKO",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 18595K ⚠P - NEKO",
       "server": "168.222.66.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -51,22 +72,34 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 7718K ⚠P - NEKO",
+      "server": "tunel.new.admni.ir",
+      "server_port": 1122,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdQrwvuiIqPfzoG9nLJvY5LzQH_nIqfi"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 12901K 🇨🇳 - NEKO",
-        "🇹🇷 土耳其 (Turkey) 02 12208K ⚠P - NEKO",
-        "🇹🇷 土耳其 (Turkey) 03 12860K ⚠P - NEKO"
+        "🇹🇷 土耳其 (Turkey) 01 352K 🇨🇳 - NEKO",
+        "🇹🇷 土耳其 (Turkey) 02 15264K 🇨🇳 - NEKO",
+        "🇹🇷 土耳其 (Turkey) 03 17563K ⚠P - NEKO",
+        "🇹🇷 土耳其 (Turkey) 04 18595K ⚠P - NEKO",
+        "🇹🇷 土耳其 (Turkey) 05 7718K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 12901K 🇨🇳 - NEKO",
-        "🇹🇷 土耳其 (Turkey) 02 12208K ⚠P - NEKO",
-        "🇹🇷 土耳其 (Turkey) 03 12860K ⚠P - NEKO"
+        "🇹🇷 土耳其 (Turkey) 01 352K 🇨🇳 - NEKO",
+        "🇹🇷 土耳其 (Turkey) 02 15264K 🇨🇳 - NEKO",
+        "🇹🇷 土耳其 (Turkey) 03 17563K ⚠P - NEKO",
+        "🇹🇷 土耳其 (Turkey) 04 18595K ⚠P - NEKO",
+        "🇹🇷 土耳其 (Turkey) 05 7718K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

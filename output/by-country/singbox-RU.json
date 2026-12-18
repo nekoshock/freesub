@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 26692K 🇨🇳 - NEKO",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 8369K 🇨🇳 - NEKO",
       "server": "178.130.46.77",
       "server_port": 443,
       "uuid": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
@@ -15,7 +15,7 @@
         "server_name": "www.netlify.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -26,23 +26,77 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 10078K ⚠P - NEKO",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 12916K ⚠P - NEKO",
       "server": "smallyak.com",
       "server_port": 2053,
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
         "enabled": true,
         "server_name": "smallyak.com",
-        "insecure": false
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
       },
       "transport": {
         "type": "ws",
-        "path": "/api/v2/events"
+        "path": "/api/v2/events",
+        "headers": {
+          "Host": "smallyak.com"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 ⚠S327K ⚠C - NEKO",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 12430K ⚠P - NEKO",
+      "server": "185.86.145.118",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "smallyak.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events",
+        "headers": {
+          "Host": "smallyak.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 13111K ⚠P - NEKO",
+      "server": "185.86.145.118",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "smallyak.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events",
+        "headers": {
+          "Host": "smallyak.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 4562K ⚠C - NEKO",
       "server": "cdn.dobrotogether.fun",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -67,46 +121,26 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 10625K ⚠P - NEKO",
-      "server": "185.86.145.118",
-      "server_port": 2053,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "smallyak.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/events",
-        "headers": {
-          "Host": "smallyak.com"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 26692K 🇨🇳 - NEKO",
-        "🇷🇺 俄罗斯 (Russia) 02 10078K ⚠P - NEKO",
-        "🇷🇺 俄罗斯 (Russia) 03 ⚠S327K ⚠C - NEKO",
-        "🇷🇺 俄罗斯 (Russia) 04 10625K ⚠P - NEKO"
+        "🇷🇺 俄罗斯 (Russia) 01 8369K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 02 12916K ⚠P - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 03 12430K ⚠P - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 04 13111K ⚠P - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 05 4562K ⚠C - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 26692K 🇨🇳 - NEKO",
-        "🇷🇺 俄罗斯 (Russia) 02 10078K ⚠P - NEKO",
-        "🇷🇺 俄罗斯 (Russia) 03 ⚠S327K ⚠C - NEKO",
-        "🇷🇺 俄罗斯 (Russia) 04 10625K ⚠P - NEKO"
+        "🇷🇺 俄罗斯 (Russia) 01 8369K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 02 12916K ⚠P - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 03 12430K ⚠P - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 04 13111K ⚠P - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 05 4562K ⚠C - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

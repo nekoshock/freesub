@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 立陶宛 (Lithuania) 01 21408K 🇨🇳 - NEKO
+- name: 🇱🇹 立陶宛 (Lithuania) 01 44745K 🇨🇳 - NEKO
   server: 87.86.208.16
   port: 52014
   udp: true
@@ -17,18 +17,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇱🇹 立陶宛 (Lithuania) 02 20624K ⚠P - NEKO
-  server: 87.86.208.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇹 立陶宛 (Lithuania) 03 19773K ⚠P - NEKO
+- name: 🇱🇹 立陶宛 (Lithuania) 02 46716K ⚠P - NEKO
   server: 87.86.208.15
   port: 11371
   udp: true
@@ -39,7 +28,30 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇹 立陶宛 (Lithuania) 04 10843K 🇨🇳 - NEKO
+- name: 🇱🇹 立陶宛 (Lithuania) 03 31278K ⚠P - NEKO
+  server: 87.86.208.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇹 立陶宛 (Lithuania) 04 6495K 🇨🇳 - NEKO
+  server: 109.66.98.77
+  port: 443
+  udp: true
+  type: vless
+  uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb
+  tls: true
+  reality-opts:
+    public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
+    short-id: 392a64e80208ccbf
+  servername: ac41bet.lt1.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛 (Lithuania) 05 12435K 🇨🇳 - NEKO
   server: 157.22.192.234
   port: 443
   udp: true
@@ -57,18 +69,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 立陶宛 (Lithuania) 01 21408K 🇨🇳 - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 02 20624K ⚠P - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 03 19773K ⚠P - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 04 10843K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 01 44745K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 02 46716K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 03 31278K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 04 6495K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 05 12435K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 立陶宛 (Lithuania) 01 21408K 🇨🇳 - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 02 20624K ⚠P - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 03 19773K ⚠P - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 04 10843K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 01 44745K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 02 46716K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 03 31278K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 04 6495K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 05 12435K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

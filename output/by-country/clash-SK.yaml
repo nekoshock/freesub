@@ -4,36 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇰 斯洛伐克 (Slovakia) 01 17692K ⚠P - NEKO
+- name: 🇸🇰 斯洛伐克 (Slovakia) 01 24893K ⚠P - NEKO
   server: 217.79.119.67
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇰 斯洛伐克 (Slovakia) 02 18291K ⚠P - NEKO
-  server: 178.83.150.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇰 斯洛伐克 (Slovakia) 03 18349K ⚠P - NEKO
-  server: 178.83.150.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇰 斯洛伐克 (Slovakia) 04 11710K 🇨🇳 - NEKO
+- name: 🇸🇰 斯洛伐克 (Slovakia) 02 21655K 🇨🇳 - NEKO
   server: 178.83.150.7
   port: 52014
   udp: true
@@ -45,8 +23,30 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇰 斯洛伐克 (Slovakia) 05 17420K ⚠P - NEKO
+  client-fingerprint: chrome
+- name: 🇸🇰 斯洛伐克 (Slovakia) 03 25132K ⚠P - NEKO
+  server: 178.83.150.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇰 斯洛伐克 (Slovakia) 04 22914K ⚠P - NEKO
+  server: 178.83.150.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇰 斯洛伐克 (Slovakia) 05 38194K ⚠P - NEKO
   server: 217.79.119.67
   port: 1270
   udp: true
@@ -57,25 +57,40 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇸🇰 斯洛伐克 (Slovakia) 06 20647K 🇨🇳 - NEKO
+  server: 178.83.150.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇰 斯洛伐克 (Slovakia) 01 17692K ⚠P - NEKO
-  - 🇸🇰 斯洛伐克 (Slovakia) 02 18291K ⚠P - NEKO
-  - 🇸🇰 斯洛伐克 (Slovakia) 03 18349K ⚠P - NEKO
-  - 🇸🇰 斯洛伐克 (Slovakia) 04 11710K 🇨🇳 - NEKO
-  - 🇸🇰 斯洛伐克 (Slovakia) 05 17420K ⚠P - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 01 24893K ⚠P - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 02 21655K 🇨🇳 - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 03 25132K ⚠P - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 04 22914K ⚠P - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 05 38194K ⚠P - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 06 20647K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇰 斯洛伐克 (Slovakia) 01 17692K ⚠P - NEKO
-  - 🇸🇰 斯洛伐克 (Slovakia) 02 18291K ⚠P - NEKO
-  - 🇸🇰 斯洛伐克 (Slovakia) 03 18349K ⚠P - NEKO
-  - 🇸🇰 斯洛伐克 (Slovakia) 04 11710K 🇨🇳 - NEKO
-  - 🇸🇰 斯洛伐克 (Slovakia) 05 17420K ⚠P - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 01 24893K ⚠P - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 02 21655K 🇨🇳 - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 03 25132K ⚠P - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 04 22914K ⚠P - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 05 38194K ⚠P - NEKO
+  - 🇸🇰 斯洛伐克 (Slovakia) 06 20647K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

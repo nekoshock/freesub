@@ -4,7 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇯 TJ 01 33807K 🇨🇳 - NEKO
+- name: 🇹🇯 TJ 01 8326K 🇨🇳 - NEKO
+  server: 186.241.190.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇹🇯 TJ 02 7519K 🇨🇳 - NEKO
   server: 186.241.190.16
   port: 52014
   udp: true
@@ -17,20 +30,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇯 TJ 02 32318K 🇨🇳 - NEKO
-  server: 186.241.190.7
-  port: 52014
+- name: 🇹🇯 TJ 03 8455K ⚠P - NEKO
+  server: 186.241.190.17
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇯 TJ 03 53076K ⚠P - NEKO
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇯 TJ 04 8599K ⚠P - NEKO
   server: 186.241.190.6
   port: 11371
   udp: true
@@ -41,9 +52,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 04 35909K ⚠P - NEKO
-  server: 186.241.190.15
-  port: 11371
+- name: 🇹🇯 TJ 05 8540K ⚠P - NEKO
+  server: 186.241.190.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -52,9 +63,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 05 48198K ⚠P - NEKO
-  server: 186.241.190.8
-  port: 1270
+- name: 🇹🇯 TJ 06 8188K ⚠P - NEKO
+  server: 186.241.190.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -68,20 +79,22 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇯 TJ 01 33807K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 02 32318K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 03 53076K ⚠P - NEKO
-  - 🇹🇯 TJ 04 35909K ⚠P - NEKO
-  - 🇹🇯 TJ 05 48198K ⚠P - NEKO
+  - 🇹🇯 TJ 01 8326K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 02 7519K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 03 8455K ⚠P - NEKO
+  - 🇹🇯 TJ 04 8599K ⚠P - NEKO
+  - 🇹🇯 TJ 05 8540K ⚠P - NEKO
+  - 🇹🇯 TJ 06 8188K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇯 TJ 01 33807K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 02 32318K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 03 53076K ⚠P - NEKO
-  - 🇹🇯 TJ 04 35909K ⚠P - NEKO
-  - 🇹🇯 TJ 05 48198K ⚠P - NEKO
+  - 🇹🇯 TJ 01 8326K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 02 7519K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 03 8455K ⚠P - NEKO
+  - 🇹🇯 TJ 04 8599K ⚠P - NEKO
+  - 🇹🇯 TJ 05 8540K ⚠P - NEKO
+  - 🇹🇯 TJ 06 8188K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

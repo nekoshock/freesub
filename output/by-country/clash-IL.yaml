@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇱 以色列 (Israel) 01 56799K 🇨🇳 - NEKO
+- name: 🇮🇱 以色列 (Israel) 01 6704K 🇨🇳 - NEKO
   server: 185.95.231.156
   port: 443
   udp: true
@@ -17,7 +17,28 @@ proxies:
     short-id: a3a578ab
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇮🇱 以色列 (Israel) 02 15194K 🇨🇳 - NEKO
+- name: 🇮🇱 以色列 (Israel) 02 5249K ⚠P - NEKO
+  server: 79.176.255.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇱 以色列 (Israel) 03 5296K ⚠P - NEKO
+  server: 79.176.255.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇱 以色列 (Israel) 04 5902K ⚠P - NEKO
+  server: 169.150.248.97
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇱 以色列 (Israel) 05 5226K ⚠P - NEKO
   server: 79.176.255.7
   port: 52014
   udp: true
@@ -30,28 +51,38 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇮🇱 以色列 (Israel) 03 12888K ⚠P - NEKO
-  server: 79.176.255.9
-  port: 19999
+- name: 🇮🇱 以色列 (Israel) 06 5382K ⚠P - NEKO
+  server: 79.176.255.15
+  port: 11371
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇱 以色列 (Israel) 01 56799K 🇨🇳 - NEKO
-  - 🇮🇱 以色列 (Israel) 02 15194K 🇨🇳 - NEKO
-  - 🇮🇱 以色列 (Israel) 03 12888K ⚠P - NEKO
+  - 🇮🇱 以色列 (Israel) 01 6704K 🇨🇳 - NEKO
+  - 🇮🇱 以色列 (Israel) 02 5249K ⚠P - NEKO
+  - 🇮🇱 以色列 (Israel) 03 5296K ⚠P - NEKO
+  - 🇮🇱 以色列 (Israel) 04 5902K ⚠P - NEKO
+  - 🇮🇱 以色列 (Israel) 05 5226K ⚠P - NEKO
+  - 🇮🇱 以色列 (Israel) 06 5382K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇱 以色列 (Israel) 01 56799K 🇨🇳 - NEKO
-  - 🇮🇱 以色列 (Israel) 02 15194K 🇨🇳 - NEKO
-  - 🇮🇱 以色列 (Israel) 03 12888K ⚠P - NEKO
+  - 🇮🇱 以色列 (Israel) 01 6704K 🇨🇳 - NEKO
+  - 🇮🇱 以色列 (Israel) 02 5249K ⚠P - NEKO
+  - 🇮🇱 以色列 (Israel) 03 5296K ⚠P - NEKO
+  - 🇮🇱 以色列 (Israel) 04 5902K ⚠P - NEKO
+  - 🇮🇱 以色列 (Israel) 05 5226K ⚠P - NEKO
+  - 🇮🇱 以色列 (Israel) 06 5382K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

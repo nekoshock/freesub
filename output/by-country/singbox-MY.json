@@ -5,25 +5,48 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 01 5025K ⚠P - NEKO",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 01 5943K ⚠P - NEKO",
       "server": "152.233.3.33",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vless",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 02 20125K 🇨🇳 - NEKO",
+      "server": "my001.dw.sh-cloudflare.sbs",
+      "server_port": 18801,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9XRImNf-7SIGZXJjckt4rGguanU9znNokQrlHnsaG10",
+          "short_id": "bfe244f6"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇾 马来西亚 (Malaysia) 01 5025K ⚠P - NEKO"
+        "🇲🇾 马来西亚 (Malaysia) 01 5943K ⚠P - NEKO",
+        "🇲🇾 马来西亚 (Malaysia) 02 20125K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇾 马来西亚 (Malaysia) 01 5025K ⚠P - NEKO"
+        "🇲🇾 马来西亚 (Malaysia) 01 5943K ⚠P - NEKO",
+        "🇲🇾 马来西亚 (Malaysia) 02 20125K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

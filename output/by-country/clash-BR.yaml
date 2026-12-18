@@ -4,14 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇷 巴西 (Brazil) 01 16244K ⚠P - NEKO
+- name: 🇧🇷 巴西 (Brazil) 01 6339K ⚠P - NEKO
   server: 103.14.27.77
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 02 15160K 🇨🇳 - NEKO
+- name: 🇧🇷 巴西 (Brazil) 02 3951K ⚠P - NEKO
+  server: 103.14.27.185
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 巴西 (Brazil) 03 5057K ⚠P - NEKO
   server: 151.245.115.7
   port: 52014
   udp: true
@@ -23,27 +30,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇧🇷 巴西 (Brazil) 03 3677K 🇨🇳 - NEKO
-  server: 201.7.22.35
-  port: 443
-  udp: true
-  type: vless
-  uuid: 46fe6605-7b52-401a-a6a3-5c7de1a128de
-  flow: xtls-rprx-vision
-  tls: true
-  servername: pl-35.cdcult.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇧🇷 巴西 (Brazil) 04 810K ⚠P - NEKO
-  server: 103.14.27.185
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 05 4961K ⚠P - NEKO
-  server: 103.88.232.55
+  client-fingerprint: chrome
+- name: 🇧🇷 巴西 (Brazil) 04 6041K ⚠P - NEKO
+  server: 103.14.27.111
   port: 1270
   udp: true
   type: vmess
@@ -53,7 +42,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 06 1048K ⚠P - NEKO
+- name: 🇧🇷 巴西 (Brazil) 05 4275K ⚠P - NEKO
   server: 103.14.27.207
   port: 1270
   udp: true
@@ -69,22 +58,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇧🇷 巴西 (Brazil) 01 16244K ⚠P - NEKO
-  - 🇧🇷 巴西 (Brazil) 02 15160K 🇨🇳 - NEKO
-  - 🇧🇷 巴西 (Brazil) 03 3677K 🇨🇳 - NEKO
-  - 🇧🇷 巴西 (Brazil) 04 810K ⚠P - NEKO
-  - 🇧🇷 巴西 (Brazil) 05 4961K ⚠P - NEKO
-  - 🇧🇷 巴西 (Brazil) 06 1048K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 01 6339K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 02 3951K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 03 5057K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 04 6041K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 05 4275K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇷 巴西 (Brazil) 01 16244K ⚠P - NEKO
-  - 🇧🇷 巴西 (Brazil) 02 15160K 🇨🇳 - NEKO
-  - 🇧🇷 巴西 (Brazil) 03 3677K 🇨🇳 - NEKO
-  - 🇧🇷 巴西 (Brazil) 04 810K ⚠P - NEKO
-  - 🇧🇷 巴西 (Brazil) 05 4961K ⚠P - NEKO
-  - 🇧🇷 巴西 (Brazil) 06 1048K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 01 6339K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 02 3951K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 03 5057K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 04 6041K ⚠P - NEKO
+  - 🇧🇷 巴西 (Brazil) 05 4275K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

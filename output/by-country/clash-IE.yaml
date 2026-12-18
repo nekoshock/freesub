@@ -4,14 +4,27 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 爱尔兰 (Ireland) 01 31493K ⚠P - NEKO
+- name: 🇮🇪 爱尔兰 (Ireland) 01 7358K ⚠P - NEKO
   server: 151.245.149.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇪 爱尔兰 (Ireland) 02 37748K ⚠P - NEKO
+- name: 🇮🇪 爱尔兰 (Ireland) 02 7933K 🇨🇳 - NEKO
+  server: 151.245.149.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇮🇪 爱尔兰 (Ireland) 03 8509K ⚠P - NEKO
   server: 149.34.243.244
   port: 1270
   udp: true
@@ -22,7 +35,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 03 ⚠S58341K ⚠P - NEKO
+- name: 🇮🇪 爱尔兰 (Ireland) 04 8090K ⚠P - NEKO
   server: 151.245.149.15
   port: 11371
   udp: true
@@ -38,16 +51,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 爱尔兰 (Ireland) 01 31493K ⚠P - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 02 37748K ⚠P - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 03 ⚠S58341K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 01 7358K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 02 7933K 🇨🇳 - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 03 8509K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 04 8090K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 爱尔兰 (Ireland) 01 31493K ⚠P - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 02 37748K ⚠P - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 03 ⚠S58341K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 01 7358K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 02 7933K 🇨🇳 - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 03 8509K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 04 8090K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 6658K 🇨🇳 - NEKO
+- name: 🇷🇺 俄罗斯 (Russia) 01 19481K 🇨🇳 - NEKO
   server: 178.130.46.77
   port: 443
   udp: true
@@ -17,7 +17,7 @@ proxies:
     short-id: a0965d38b04e
   servername: www.netlify.com
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 02 5223K 🇨🇳 - NEKO
+- name: 🇷🇺 俄罗斯 (Russia) 02 11479K 🇨🇳 - NEKO
   server: 82.24.145.129
   port: 443
   udp: true
@@ -30,36 +30,19 @@ proxies:
     short-id: 44c5c40fa91e2b97
   servername: bcd707t.es21.yarrowly.pics
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 03 14939K ⚠P - NEKO
-  server: xinnusvpn.duckdns.org
-  port: 8443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xinnusvpn.duckdns.org
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /wsnl
-    headers:
-      Host: xinnusvpn.duckdns.org
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 6658K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 5223K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 03 14939K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 19481K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 11479K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 6658K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 02 5223K 🇨🇳 - NEKO
-  - 🇷🇺 俄罗斯 (Russia) 03 14939K ⚠P - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 01 19481K 🇨🇳 - NEKO
+  - 🇷🇺 俄罗斯 (Russia) 02 11479K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

@@ -4,14 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 爱尔兰 (Ireland) 01 7358K ⚠P - NEKO
-  server: 151.245.149.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇪 爱尔兰 (Ireland) 02 7933K 🇨🇳 - NEKO
+- name: 🇮🇪 爱尔兰 (Ireland) 01 16749K 🇨🇳 - NEKO
   server: 151.245.149.7
   port: 52014
   udp: true
@@ -23,8 +16,15 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇪 爱尔兰 (Ireland) 03 8509K ⚠P - NEKO
+  client-fingerprint: random
+- name: 🇮🇪 爱尔兰 (Ireland) 02 15445K ⚠P - NEKO
+  server: 151.245.149.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇪 爱尔兰 (Ireland) 03 12933K ⚠P - NEKO
   server: 149.34.243.244
   port: 1270
   udp: true
@@ -35,7 +35,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 04 8090K ⚠P - NEKO
+- name: 🇮🇪 爱尔兰 (Ireland) 04 17495K ⚠P - NEKO
   server: 151.245.149.15
   port: 11371
   udp: true
@@ -51,18 +51,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 爱尔兰 (Ireland) 01 7358K ⚠P - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 02 7933K 🇨🇳 - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 03 8509K ⚠P - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 04 8090K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 01 16749K 🇨🇳 - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 02 15445K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 03 12933K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 04 17495K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 爱尔兰 (Ireland) 01 7358K ⚠P - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 02 7933K 🇨🇳 - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 03 8509K ⚠P - NEKO
-  - 🇮🇪 爱尔兰 (Ireland) 04 8090K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 01 16749K 🇨🇳 - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 02 15445K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 03 12933K ⚠P - NEKO
+  - 🇮🇪 爱尔兰 (Ireland) 04 17495K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

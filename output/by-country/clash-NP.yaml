@@ -4,9 +4,9 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇵 尼泊尔 (Nepal) 01 8185K ⚠P - NEKO
-  server: 147.136.86.8
-  port: 1270
+- name: 🇳🇵 尼泊尔 (Nepal) 01 6377K ⚠P - NEKO
+  server: 147.136.86.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,9 +15,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇵 尼泊尔 (Nepal) 02 7981K ⚠P - NEKO
-  server: 147.136.86.6
-  port: 11371
+- name: 🇳🇵 尼泊尔 (Nepal) 02 6483K ⚠P - NEKO
+  server: 147.136.86.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -31,14 +31,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇳🇵 尼泊尔 (Nepal) 01 8185K ⚠P - NEKO
-  - 🇳🇵 尼泊尔 (Nepal) 02 7981K ⚠P - NEKO
+  - 🇳🇵 尼泊尔 (Nepal) 01 6377K ⚠P - NEKO
+  - 🇳🇵 尼泊尔 (Nepal) 02 6483K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇵 尼泊尔 (Nepal) 01 8185K ⚠P - NEKO
-  - 🇳🇵 尼泊尔 (Nepal) 02 7981K ⚠P - NEKO
+  - 🇳🇵 尼泊尔 (Nepal) 01 6377K ⚠P - NEKO
+  - 🇳🇵 尼泊尔 (Nepal) 02 6483K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

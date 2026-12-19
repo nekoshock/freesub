@@ -4,20 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇷 希腊 (Greece) 01 8278K 🇨🇳 - NEKO
-  server: 82.47.179.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇷 希腊 (Greece) 02 13334K 🇨🇳 - NEKO
+- name: 🇬🇷 希腊 (Greece) 01 5819K ⚠P - NEKO
   server: 82.47.179.25
   port: 52014
   udp: true
@@ -30,7 +17,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇬🇷 希腊 (Greece) 03 15509K ⚠P - NEKO
+- name: 🇬🇷 希腊 (Greece) 02 5447K ⚠P - NEKO
   server: 82.47.179.24
   port: 11371
   udp: true
@@ -46,16 +33,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇷 希腊 (Greece) 01 8278K 🇨🇳 - NEKO
-  - 🇬🇷 希腊 (Greece) 02 13334K 🇨🇳 - NEKO
-  - 🇬🇷 希腊 (Greece) 03 15509K ⚠P - NEKO
+  - 🇬🇷 希腊 (Greece) 01 5819K ⚠P - NEKO
+  - 🇬🇷 希腊 (Greece) 02 5447K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇷 希腊 (Greece) 01 8278K 🇨🇳 - NEKO
-  - 🇬🇷 希腊 (Greece) 02 13334K 🇨🇳 - NEKO
-  - 🇬🇷 希腊 (Greece) 03 15509K ⚠P - NEKO
+  - 🇬🇷 希腊 (Greece) 01 5819K ⚠P - NEKO
+  - 🇬🇷 希腊 (Greece) 02 5447K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

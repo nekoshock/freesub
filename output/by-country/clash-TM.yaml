@@ -4,7 +4,67 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇲 TM 01 ⚠S57545K 🇨🇳 - NEKO
+- name: 🇹🇲 TM 01 10812K ⚠P - NEKO
+  server: 212.60.154.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇲 TM 02 10331K ⚠P - NEKO
+  server: 212.60.154.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇲 TM 03 9982K 🇨🇳 - NEKO
+  server: 212.60.154.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇹🇲 TM 04 10940K ⚠P - NEKO
+  server: 212.60.154.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇲 TM 05 11075K ⚠P - NEKO
+  server: 212.60.154.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇲 TM 06 10746K ⚠P - NEKO
+  server: 212.60.154.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇲 TM 07 10461K 🇨🇳 - NEKO
   server: 212.60.154.7
   port: 52014
   udp: true
@@ -17,74 +77,29 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇲 TM 02 ⚠S54874K ⚠P - NEKO
-  server: 212.60.154.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇲 TM 03 8323K ⚠P - NEKO
-  server: 212.60.154.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇲 TM 04 7582K ⚠P - NEKO
-  server: 212.60.154.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇲 TM 05 61880K ⚠P - NEKO
-  server: 212.60.154.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇲 TM 06 12469K ⚠P - NEKO
-  server: 212.60.154.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇲 TM 01 ⚠S57545K 🇨🇳 - NEKO
-  - 🇹🇲 TM 02 ⚠S54874K ⚠P - NEKO
-  - 🇹🇲 TM 03 8323K ⚠P - NEKO
-  - 🇹🇲 TM 04 7582K ⚠P - NEKO
-  - 🇹🇲 TM 05 61880K ⚠P - NEKO
-  - 🇹🇲 TM 06 12469K ⚠P - NEKO
+  - 🇹🇲 TM 01 10812K ⚠P - NEKO
+  - 🇹🇲 TM 02 10331K ⚠P - NEKO
+  - 🇹🇲 TM 03 9982K 🇨🇳 - NEKO
+  - 🇹🇲 TM 04 10940K ⚠P - NEKO
+  - 🇹🇲 TM 05 11075K ⚠P - NEKO
+  - 🇹🇲 TM 06 10746K ⚠P - NEKO
+  - 🇹🇲 TM 07 10461K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇲 TM 01 ⚠S57545K 🇨🇳 - NEKO
-  - 🇹🇲 TM 02 ⚠S54874K ⚠P - NEKO
-  - 🇹🇲 TM 03 8323K ⚠P - NEKO
-  - 🇹🇲 TM 04 7582K ⚠P - NEKO
-  - 🇹🇲 TM 05 61880K ⚠P - NEKO
-  - 🇹🇲 TM 06 12469K ⚠P - NEKO
+  - 🇹🇲 TM 01 10812K ⚠P - NEKO
+  - 🇹🇲 TM 02 10331K ⚠P - NEKO
+  - 🇹🇲 TM 03 9982K 🇨🇳 - NEKO
+  - 🇹🇲 TM 04 10940K ⚠P - NEKO
+  - 🇹🇲 TM 05 11075K ⚠P - NEKO
+  - 🇹🇲 TM 06 10746K ⚠P - NEKO
+  - 🇹🇲 TM 07 10461K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

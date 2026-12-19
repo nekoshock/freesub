@@ -4,8 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇬 保加利亚 (Bulgaria) 01 21087K ⚠P - NEKO
-  server: 82.22.99.6
+- name: 🇧🇬 保加利亚 (Bulgaria) 01 5998K ⚠P - NEKO
+  server: 82.22.99.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇬 保加利亚 (Bulgaria) 02 ⚠S6245K ⚠P - NEKO
+  server: 213.183.63.60
+  port: 9085
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 9ej82EKe2gq7gLAM
+- name: 🇧🇬 保加利亚 (Bulgaria) 03 7400K ⚠P - NEKO
+  server: 82.22.99.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇬 保加利亚 (Bulgaria) 04 7737K ⚠P - NEKO
+  server: 82.22.99.15
   port: 11371
   udp: true
   type: vmess
@@ -15,36 +36,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇬 保加利亚 (Bulgaria) 02 8000K ⚠P - NEKO
-  server: 213.183.63.60
-  port: 9064
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: cp8pRSUAyLhTfVWH
-- name: 🇧🇬 保加利亚 (Bulgaria) 03 18608K ⚠P - NEKO
-  server: 82.22.99.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇬 保加利亚 (Bulgaria) 04 8094K ⚠P - NEKO
-  server: 213.183.63.60
-  port: 9085
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 9ej82EKe2gq7gLAM
-- name: 🇧🇬 保加利亚 (Bulgaria) 05 18434K ⚠P - NEKO
-  server: 82.22.99.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇬 保加利亚 (Bulgaria) 06 14828K ⚠P - NEKO
-  server: 82.22.99.15
+- name: 🇧🇬 保加利亚 (Bulgaria) 05 7481K ⚠P - NEKO
+  server: 82.22.99.6
   port: 11371
   udp: true
   type: vmess
@@ -59,22 +52,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇧🇬 保加利亚 (Bulgaria) 01 21087K ⚠P - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 02 8000K ⚠P - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 03 18608K ⚠P - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 04 8094K ⚠P - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 05 18434K ⚠P - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 06 14828K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 01 5998K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 02 ⚠S6245K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 03 7400K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 04 7737K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 05 7481K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇬 保加利亚 (Bulgaria) 01 21087K ⚠P - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 02 8000K ⚠P - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 03 18608K ⚠P - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 04 8094K ⚠P - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 05 18434K ⚠P - NEKO
-  - 🇧🇬 保加利亚 (Bulgaria) 06 14828K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 01 5998K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 02 ⚠S6245K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 03 7400K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 04 7737K ⚠P - NEKO
+  - 🇧🇬 保加利亚 (Bulgaria) 05 7481K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

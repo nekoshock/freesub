@@ -4,14 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克 (Czech) 01 ⚠S9341K ⚠P - NEKO
-  server: 91.146.124.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇿 捷克 (Czech) 02 8236K 🇨🇳 - NEKO
+- name: 🇨🇿 捷克 (Czech) 01 10315K 🇨🇳 - NEKO
   server: 91.146.124.16
   port: 52014
   udp: true
@@ -24,7 +17,14 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇿 捷克 (Czech) 03 17468K ⚠P - NEKO
+- name: 🇨🇿 捷克 (Czech) 02 8844K ⚠P - NEKO
+  server: 152.233.16.130
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇿 捷克 (Czech) 03 10227K ⚠P - NEKO
   server: 91.146.124.8
   port: 1270
   udp: true
@@ -35,30 +35,21 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇿 捷克 (Czech) 04 ⚠S6295K ⚠P - NEKO
-  server: 152.233.16.130
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 捷克 (Czech) 01 ⚠S9341K ⚠P - NEKO
-  - 🇨🇿 捷克 (Czech) 02 8236K 🇨🇳 - NEKO
-  - 🇨🇿 捷克 (Czech) 03 17468K ⚠P - NEKO
-  - 🇨🇿 捷克 (Czech) 04 ⚠S6295K ⚠P - NEKO
+  - 🇨🇿 捷克 (Czech) 01 10315K 🇨🇳 - NEKO
+  - 🇨🇿 捷克 (Czech) 02 8844K ⚠P - NEKO
+  - 🇨🇿 捷克 (Czech) 03 10227K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 捷克 (Czech) 01 ⚠S9341K ⚠P - NEKO
-  - 🇨🇿 捷克 (Czech) 02 8236K 🇨🇳 - NEKO
-  - 🇨🇿 捷克 (Czech) 03 17468K ⚠P - NEKO
-  - 🇨🇿 捷克 (Czech) 04 ⚠S6295K ⚠P - NEKO
+  - 🇨🇿 捷克 (Czech) 01 10315K 🇨🇳 - NEKO
+  - 🇨🇿 捷克 (Czech) 02 8844K ⚠P - NEKO
+  - 🇨🇿 捷克 (Czech) 03 10227K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

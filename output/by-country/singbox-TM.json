@@ -4,8 +4,84 @@
   },
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇲 TM 01 10812K ⚠P - NEKO",
+      "server": "212.60.154.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇲 TM 02 10331K ⚠P - NEKO",
+      "server": "212.60.154.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
-      "tag": "🇹🇲 TM 01 ⚠S57545K 🇨🇳 - NEKO",
+      "tag": "🇹🇲 TM 03 9982K 🇨🇳 - NEKO",
+      "server": "212.60.154.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇲 TM 04 10940K ⚠P - NEKO",
+      "server": "212.60.154.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇲 TM 05 11075K ⚠P - NEKO",
+      "server": "212.60.154.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇲 TM 06 10746K ⚠P - NEKO",
+      "server": "212.60.154.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇲 TM 07 10461K 🇨🇳 - NEKO",
       "server": "212.60.154.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -25,83 +101,30 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇲 TM 02 ⚠S54874K ⚠P - NEKO",
-      "server": "212.60.154.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇹🇲 TM 03 8323K ⚠P - NEKO",
-      "server": "212.60.154.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇲 TM 04 7582K ⚠P - NEKO",
-      "server": "212.60.154.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇲 TM 05 61880K ⚠P - NEKO",
-      "server": "212.60.154.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇲 TM 06 12469K ⚠P - NEKO",
-      "server": "212.60.154.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇲 TM 01 ⚠S57545K 🇨🇳 - NEKO",
-        "🇹🇲 TM 02 ⚠S54874K ⚠P - NEKO",
-        "🇹🇲 TM 03 8323K ⚠P - NEKO",
-        "🇹🇲 TM 04 7582K ⚠P - NEKO",
-        "🇹🇲 TM 05 61880K ⚠P - NEKO",
-        "🇹🇲 TM 06 12469K ⚠P - NEKO"
+        "🇹🇲 TM 01 10812K ⚠P - NEKO",
+        "🇹🇲 TM 02 10331K ⚠P - NEKO",
+        "🇹🇲 TM 03 9982K 🇨🇳 - NEKO",
+        "🇹🇲 TM 04 10940K ⚠P - NEKO",
+        "🇹🇲 TM 05 11075K ⚠P - NEKO",
+        "🇹🇲 TM 06 10746K ⚠P - NEKO",
+        "🇹🇲 TM 07 10461K 🇨🇳 - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇲 TM 01 ⚠S57545K 🇨🇳 - NEKO",
-        "🇹🇲 TM 02 ⚠S54874K ⚠P - NEKO",
-        "🇹🇲 TM 03 8323K ⚠P - NEKO",
-        "🇹🇲 TM 04 7582K ⚠P - NEKO",
-        "🇹🇲 TM 05 61880K ⚠P - NEKO",
-        "🇹🇲 TM 06 12469K ⚠P - NEKO"
+        "🇹🇲 TM 01 10812K ⚠P - NEKO",
+        "🇹🇲 TM 02 10331K ⚠P - NEKO",
+        "🇹🇲 TM 03 9982K 🇨🇳 - NEKO",
+        "🇹🇲 TM 04 10940K ⚠P - NEKO",
+        "🇹🇲 TM 05 11075K ⚠P - NEKO",
+        "🇹🇲 TM 06 10746K ⚠P - NEKO",
+        "🇹🇲 TM 07 10461K 🇨🇳 - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

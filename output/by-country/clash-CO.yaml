@@ -4,7 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇴 哥伦比亚 (Colombia) 01 8755K ⚠P - NEKO
+- name: 🇨🇴 哥伦比亚 (Colombia) 01 23955K ⚠P - NEKO
+  server: 78.105.114.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇴 哥伦比亚 (Colombia) 02 21767K ⚠P - NEKO
   server: 78.105.114.15
   port: 11371
   udp: true
@@ -15,26 +22,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇴 哥伦比亚 (Colombia) 02 15673K ⚠P - NEKO
-  server: 78.105.114.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇴 哥伦比亚 (Colombia) 01 8755K ⚠P - NEKO
-  - 🇨🇴 哥伦比亚 (Colombia) 02 15673K ⚠P - NEKO
+  - 🇨🇴 哥伦比亚 (Colombia) 01 23955K ⚠P - NEKO
+  - 🇨🇴 哥伦比亚 (Colombia) 02 21767K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇴 哥伦比亚 (Colombia) 01 8755K ⚠P - NEKO
-  - 🇨🇴 哥伦比亚 (Colombia) 02 15673K ⚠P - NEKO
+  - 🇨🇴 哥伦比亚 (Colombia) 01 23955K ⚠P - NEKO
+  - 🇨🇴 哥伦比亚 (Colombia) 02 21767K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

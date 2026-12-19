@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 19481K 🇨🇳 - NEKO",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 8490K 🇨🇳 - NEKO",
       "server": "178.130.46.77",
       "server_port": 443,
       "uuid": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
@@ -15,7 +15,7 @@
         "server_name": "www.netlify.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -26,23 +26,73 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 11479K 🇨🇳 - NEKO",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 24988K 🇨🇳 - NEKO",
       "server": "82.24.145.129",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bcd707t.es21.yarrowly.pics",
+        "server_name": "ffde8dg.es21.yarrowly.pics",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
-          "short_id": "44c5c40fa91e2b97"
+          "public_key": "Yqs9edYPQf-n9aL3XUk89Bi-1LmOb12n_xEKds6WXUY",
+          "short_id": "88c86fe6c5ac2b31"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "f281e9617e16"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 830K ⚠P - NEKO",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "55ub+lyYuq8AkpaXNn57tMuwQySxlVjn8Bb3nQVXJq4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 8393K 🇨🇳 - NEKO",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 12601K ⚠P - NEKO",
+      "server": "smallyak.com",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "smallyak.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events"
       }
     },
     {
@@ -50,16 +100,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 19481K 🇨🇳 - NEKO",
-        "🇷🇺 俄罗斯 (Russia) 02 11479K 🇨🇳 - NEKO"
+        "🇷🇺 俄罗斯 (Russia) 01 8490K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 02 24988K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 03 830K ⚠P - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 04 8393K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 05 12601K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 19481K 🇨🇳 - NEKO",
-        "🇷🇺 俄罗斯 (Russia) 02 11479K 🇨🇳 - NEKO"
+        "🇷🇺 俄罗斯 (Russia) 01 8490K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 02 24988K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 03 830K ⚠P - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 04 8393K 🇨🇳 - NEKO",
+        "🇷🇺 俄罗斯 (Russia) 05 12601K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

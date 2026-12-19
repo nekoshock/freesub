@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇺 卢森堡 (Luxembourg) 01 16158K 🇨🇳 - NEKO
+- name: 🇱🇺 卢森堡 (Luxembourg) 01 45636K 🇨🇳 - NEKO
   server: 158.173.198.7
   port: 52014
   udp: true
@@ -16,8 +16,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇱🇺 卢森堡 (Luxembourg) 02 15833K 🇨🇳 - NEKO
+  client-fingerprint: chrome
+- name: 🇱🇺 卢森堡 (Luxembourg) 02 32333K 🇨🇳 - NEKO
   server: 158.173.198.16
   port: 52014
   udp: true
@@ -29,19 +29,15 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇱🇺 卢森堡 (Luxembourg) 03 17354K ⚠P - NEKO
-  server: 158.173.198.15
-  port: 11371
+  client-fingerprint: chrome
+- name: 🇱🇺 卢森堡 (Luxembourg) 03 48862K ⚠P - NEKO
+  server: 92.223.88.176
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 04 18517K ⚠P - NEKO
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇱🇺 卢森堡 (Luxembourg) 04 24664K ⚠P - NEKO
   server: 158.173.198.17
   port: 1270
   udp: true
@@ -52,7 +48,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 05 18157K ⚠P - NEKO
+- name: 🇱🇺 卢森堡 (Luxembourg) 05 8316K ⚠P - NEKO
+  server: 158.173.198.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 06 ⚠S3711K ⚠P - NEKO
   server: 158.173.198.6
   port: 11371
   udp: true
@@ -63,9 +70,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 06 18056K ⚠P - NEKO
-  server: 158.173.198.8
-  port: 1270
+- name: 🇱🇺 卢森堡 (Luxembourg) 07 37155K ⚠P - NEKO
+  server: 158.173.198.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -79,22 +86,24 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇱🇺 卢森堡 (Luxembourg) 01 16158K 🇨🇳 - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 02 15833K 🇨🇳 - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 03 17354K ⚠P - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 04 18517K ⚠P - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 05 18157K ⚠P - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 06 18056K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 01 45636K 🇨🇳 - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 02 32333K 🇨🇳 - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 03 48862K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 04 24664K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 05 8316K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 06 ⚠S3711K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 07 37155K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇺 卢森堡 (Luxembourg) 01 16158K 🇨🇳 - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 02 15833K 🇨🇳 - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 03 17354K ⚠P - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 04 18517K ⚠P - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 05 18157K ⚠P - NEKO
-  - 🇱🇺 卢森堡 (Luxembourg) 06 18056K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 01 45636K 🇨🇳 - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 02 32333K 🇨🇳 - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 03 48862K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 04 24664K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 05 8316K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 06 ⚠S3711K ⚠P - NEKO
+  - 🇱🇺 卢森堡 (Luxembourg) 07 37155K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

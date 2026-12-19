@@ -4,34 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇴 挪威 (Norway) 01 12941K ⚠P - NEKO
-  server: 82.40.51.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇴 挪威 (Norway) 02 15057K ⚠P - NEKO
-  server: 217.79.117.20
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇴 挪威 (Norway) 03 13021K 🇨🇳 - NEKO
-  server: 82.40.51.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇳🇴 挪威 (Norway) 04 13982K 🇨🇳 - NEKO
+- name: 🇳🇴 挪威 (Norway) 01 21804K 🇨🇳 - NEKO
   server: 82.40.51.7
   port: 52014
   udp: true
@@ -43,8 +16,59 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇳🇴 挪威 (Norway) 05 12897K ⚠P - NEKO
+  client-fingerprint: chrome
+- name: 🇳🇴 挪威 (Norway) 02 22099K 🇨🇳 - NEKO
+  server: 82.40.51.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇳🇴 挪威 (Norway) 03 20852K 🇨🇳 - NEKO
+  server: 84.75.165.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇳🇴 挪威 (Norway) 04 14691K ⚠P - NEKO
+  server: 217.79.117.20
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇴 挪威 (Norway) 05 25388K ⚠P - NEKO
+  server: 82.40.51.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇴 挪威 (Norway) 06 11530K ⚠P - NEKO
+  server: 82.40.51.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇴 挪威 (Norway) 07 ⚠S4858K ⚠P - NEKO
   server: 82.40.51.17
   port: 1270
   udp: true
@@ -55,20 +79,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇴 挪威 (Norway) 06 14273K ⚠P - NEKO
+- name: 🇳🇴 挪威 (Norway) 08 18131K ⚠P - NEKO
   server: 217.79.117.20
   port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇴 挪威 (Norway) 07 13167K ⚠P - NEKO
-  server: 84.75.165.6
-  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -82,24 +95,26 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇳🇴 挪威 (Norway) 01 12941K ⚠P - NEKO
-  - 🇳🇴 挪威 (Norway) 02 15057K ⚠P - NEKO
-  - 🇳🇴 挪威 (Norway) 03 13021K 🇨🇳 - NEKO
-  - 🇳🇴 挪威 (Norway) 04 13982K 🇨🇳 - NEKO
-  - 🇳🇴 挪威 (Norway) 05 12897K ⚠P - NEKO
-  - 🇳🇴 挪威 (Norway) 06 14273K ⚠P - NEKO
-  - 🇳🇴 挪威 (Norway) 07 13167K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 01 21804K 🇨🇳 - NEKO
+  - 🇳🇴 挪威 (Norway) 02 22099K 🇨🇳 - NEKO
+  - 🇳🇴 挪威 (Norway) 03 20852K 🇨🇳 - NEKO
+  - 🇳🇴 挪威 (Norway) 04 14691K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 05 25388K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 06 11530K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 07 ⚠S4858K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 08 18131K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇴 挪威 (Norway) 01 12941K ⚠P - NEKO
-  - 🇳🇴 挪威 (Norway) 02 15057K ⚠P - NEKO
-  - 🇳🇴 挪威 (Norway) 03 13021K 🇨🇳 - NEKO
-  - 🇳🇴 挪威 (Norway) 04 13982K 🇨🇳 - NEKO
-  - 🇳🇴 挪威 (Norway) 05 12897K ⚠P - NEKO
-  - 🇳🇴 挪威 (Norway) 06 14273K ⚠P - NEKO
-  - 🇳🇴 挪威 (Norway) 07 13167K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 01 21804K 🇨🇳 - NEKO
+  - 🇳🇴 挪威 (Norway) 02 22099K 🇨🇳 - NEKO
+  - 🇳🇴 挪威 (Norway) 03 20852K 🇨🇳 - NEKO
+  - 🇳🇴 挪威 (Norway) 04 14691K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 05 25388K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 06 11530K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 07 ⚠S4858K ⚠P - NEKO
+  - 🇳🇴 挪威 (Norway) 08 18131K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

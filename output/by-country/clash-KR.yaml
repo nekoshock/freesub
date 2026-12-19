@@ -4,8 +4,22 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 820K 🇨🇳 - NEKO
-  server: 3.34.50.49
+- name: 🇰🇷 韩国 (South Korea) 01 6653K ⚠P - NEKO
+  server: 141.164.34.105
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 02 6928K ⚠P - NEKO
+  server: 141.164.37.134
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 03 1138K 🇨🇳 - NEKO
+  server: 3.38.151.94
   port: 443
   udp: true
   type: vless
@@ -15,41 +29,16 @@ proxies:
   reality-opts:
     public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
     short-id: e04a526b0b09c765
-  servername: lis.microsigxtest.com
+  servername: api.goldtechkorea.com
   client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 02 8801K ⚠P - NEKO
-  server: 141.164.37.134
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 03 8612K ⚠P - NEKO
+- name: 🇰🇷 韩国 (South Korea) 04 6979K ⚠P - NEKO
   server: 158.247.233.85
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 04 617K ⚠P - NEKO
-  server: 3.34.50.49
-  port: 8443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- name: 🇰🇷 韩国 (South Korea) 05 9058K ⚠P - NEKO
-  server: 158.247.233.85
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 06 8772K ⚠P - NEKO
+- name: 🇰🇷 韩国 (South Korea) 05 7153K ⚠P - NEKO
   server: 141.164.34.105
   port: 1270
   udp: true
@@ -60,7 +49,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 07 8957K ⚠P - NEKO
+- name: 🇰🇷 韩国 (South Korea) 06 7208K ⚠P - NEKO
   server: 141.164.37.134
   port: 1270
   udp: true
@@ -71,7 +60,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 08 9181K ⚠P - NEKO
+- name: 🇰🇷 韩国 (South Korea) 07 6195K ⚠P - NEKO
   server: 141.164.54.56
   port: 11371
   udp: true
@@ -82,7 +71,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 09 9025K ⚠P - NEKO
+- name: 🇰🇷 韩国 (South Korea) 08 5806K ⚠P - NEKO
   server: 158.247.225.206
   port: 1270
   udp: true
@@ -93,42 +82,57 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 10 7969K ⚠P - NEKO
-  server: 141.164.34.105
-  port: 19999
+- name: 🇰🇷 韩国 (South Korea) 09 7301K ⚠P - NEKO
+  server: 158.247.233.85
+  port: 11371
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 10 7956K ⚠P - NEKO
+  server: 161.118.136.62
+  port: 23620
+  udp: true
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 820K 🇨🇳 - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 8801K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 03 8612K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 04 617K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 05 9058K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 06 8772K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 07 8957K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 08 9181K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 09 9025K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 10 7969K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 6653K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 02 6928K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 03 1138K 🇨🇳 - NEKO
+  - 🇰🇷 韩国 (South Korea) 04 6979K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 05 7153K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 06 7208K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 07 6195K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 08 5806K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 09 7301K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 10 7956K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 820K 🇨🇳 - NEKO
-  - 🇰🇷 韩国 (South Korea) 02 8801K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 03 8612K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 04 617K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 05 9058K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 06 8772K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 07 8957K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 08 9181K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 09 9025K ⚠P - NEKO
-  - 🇰🇷 韩国 (South Korea) 10 7969K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 01 6653K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 02 6928K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 03 1138K 🇨🇳 - NEKO
+  - 🇰🇷 韩国 (South Korea) 04 6979K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 05 7153K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 06 7208K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 07 6195K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 08 5806K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 09 7301K ⚠P - NEKO
+  - 🇰🇷 韩国 (South Korea) 10 7956K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

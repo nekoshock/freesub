@@ -4,7 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇭 柬埔寨 (Cambodia) 01 6104K ⚠P - NEKO
+- name: 🇰🇭 柬埔寨 (Cambodia) 01 5198K ⚠P - NEKO
+  server: 164.37.216.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇰🇭 柬埔寨 (Cambodia) 02 4162K ⚠P - NEKO
   server: 164.37.216.9
   port: 19999
   udp: true
@@ -16,12 +29,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇭 柬埔寨 (Cambodia) 01 6104K ⚠P - NEKO
+  - 🇰🇭 柬埔寨 (Cambodia) 01 5198K ⚠P - NEKO
+  - 🇰🇭 柬埔寨 (Cambodia) 02 4162K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇭 柬埔寨 (Cambodia) 01 6104K ⚠P - NEKO
+  - 🇰🇭 柬埔寨 (Cambodia) 01 5198K ⚠P - NEKO
+  - 🇰🇭 柬埔寨 (Cambodia) 02 4162K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

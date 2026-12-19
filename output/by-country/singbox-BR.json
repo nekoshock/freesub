@@ -5,15 +5,36 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 01 9220K ⚠P - NEKO",
+      "tag": "🇧🇷 巴西 (Brazil) 01 16435K ⚠P - NEKO",
       "server": "103.14.27.77",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vless",
+      "tag": "🇧🇷 巴西 (Brazil) 02 14912K 🇨🇳 - NEKO",
+      "server": "151.245.115.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 02 10864K ⚠P - NEKO",
+      "tag": "🇧🇷 巴西 (Brazil) 03 2726K ⚠P - NEKO",
       "server": "103.88.232.55",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -25,37 +46,16 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 03 14059K 🇨🇳 - NEKO",
-      "server": "151.245.115.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 04 5962K ⚠P - NEKO",
-      "server": "103.14.27.185",
+      "tag": "🇧🇷 巴西 (Brazil) 04 2502K ⚠P - NEKO",
+      "server": "151.245.115.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 05 5578K ⚠P - NEKO",
+      "tag": "🇧🇷 巴西 (Brazil) 05 10495K ⚠P - NEKO",
       "server": "103.14.27.111",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -68,7 +68,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 06 2239K ⚠P - NEKO",
+      "tag": "🇧🇷 巴西 (Brazil) 06 1227K ⚠P - NEKO",
       "server": "103.14.27.207",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -80,28 +80,38 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 07 ⚠S861K ⚠P - NEKO",
+      "server": "103.14.27.185",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇷 巴西 (Brazil) 01 9220K ⚠P - NEKO",
-        "🇧🇷 巴西 (Brazil) 02 10864K ⚠P - NEKO",
-        "🇧🇷 巴西 (Brazil) 03 14059K 🇨🇳 - NEKO",
-        "🇧🇷 巴西 (Brazil) 04 5962K ⚠P - NEKO",
-        "🇧🇷 巴西 (Brazil) 05 5578K ⚠P - NEKO",
-        "🇧🇷 巴西 (Brazil) 06 2239K ⚠P - NEKO"
+        "🇧🇷 巴西 (Brazil) 01 16435K ⚠P - NEKO",
+        "🇧🇷 巴西 (Brazil) 02 14912K 🇨🇳 - NEKO",
+        "🇧🇷 巴西 (Brazil) 03 2726K ⚠P - NEKO",
+        "🇧🇷 巴西 (Brazil) 04 2502K ⚠P - NEKO",
+        "🇧🇷 巴西 (Brazil) 05 10495K ⚠P - NEKO",
+        "🇧🇷 巴西 (Brazil) 06 1227K ⚠P - NEKO",
+        "🇧🇷 巴西 (Brazil) 07 ⚠S861K ⚠P - NEKO"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇷 巴西 (Brazil) 01 9220K ⚠P - NEKO",
-        "🇧🇷 巴西 (Brazil) 02 10864K ⚠P - NEKO",
-        "🇧🇷 巴西 (Brazil) 03 14059K 🇨🇳 - NEKO",
-        "🇧🇷 巴西 (Brazil) 04 5962K ⚠P - NEKO",
-        "🇧🇷 巴西 (Brazil) 05 5578K ⚠P - NEKO",
-        "🇧🇷 巴西 (Brazil) 06 2239K ⚠P - NEKO"
+        "🇧🇷 巴西 (Brazil) 01 16435K ⚠P - NEKO",
+        "🇧🇷 巴西 (Brazil) 02 14912K 🇨🇳 - NEKO",
+        "🇧🇷 巴西 (Brazil) 03 2726K ⚠P - NEKO",
+        "🇧🇷 巴西 (Brazil) 04 2502K ⚠P - NEKO",
+        "🇧🇷 巴西 (Brazil) 05 10495K ⚠P - NEKO",
+        "🇧🇷 巴西 (Brazil) 06 1227K ⚠P - NEKO",
+        "🇧🇷 巴西 (Brazil) 07 ⚠S861K ⚠P - NEKO"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

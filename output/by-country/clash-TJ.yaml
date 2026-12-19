@@ -4,7 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇯 TJ 01 18541K 🇨🇳 - NEKO
+- name: 🇹🇯 TJ 01 33555K 🇨🇳 - NEKO
+  server: 186.241.190.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇹🇯 TJ 02 ⚠S23202K 🇨🇳 - NEKO
   server: 186.241.190.16
   port: 52014
   udp: true
@@ -17,20 +30,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇯 TJ 02 18371K 🇨🇳 - NEKO
-  server: 186.241.190.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇹🇯 TJ 03 19124K ⚠P - NEKO
+- name: 🇹🇯 TJ 03 8262K ⚠P - NEKO
   server: 186.241.190.17
   port: 1270
   udp: true
@@ -41,18 +41,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 04 16572K ⚠P - NEKO
-  server: 186.241.190.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇯 TJ 05 19190K ⚠P - NEKO
+- name: 🇹🇯 TJ 04 43662K ⚠P - NEKO
   server: 186.241.190.8
   port: 1270
   udp: true
@@ -63,7 +52,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 06 16628K ⚠P - NEKO
+- name: 🇹🇯 TJ 05 ⚠S77149K ⚠P - NEKO
+  server: 186.241.190.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇯 TJ 06 8205K ⚠P - NEKO
   server: 186.241.190.15
   port: 11371
   udp: true
@@ -79,22 +79,22 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇯 TJ 01 18541K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 02 18371K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 03 19124K ⚠P - NEKO
-  - 🇹🇯 TJ 04 16572K ⚠P - NEKO
-  - 🇹🇯 TJ 05 19190K ⚠P - NEKO
-  - 🇹🇯 TJ 06 16628K ⚠P - NEKO
+  - 🇹🇯 TJ 01 33555K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 02 ⚠S23202K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 03 8262K ⚠P - NEKO
+  - 🇹🇯 TJ 04 43662K ⚠P - NEKO
+  - 🇹🇯 TJ 05 ⚠S77149K ⚠P - NEKO
+  - 🇹🇯 TJ 06 8205K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇯 TJ 01 18541K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 02 18371K 🇨🇳 - NEKO
-  - 🇹🇯 TJ 03 19124K ⚠P - NEKO
-  - 🇹🇯 TJ 04 16572K ⚠P - NEKO
-  - 🇹🇯 TJ 05 19190K ⚠P - NEKO
-  - 🇹🇯 TJ 06 16628K ⚠P - NEKO
+  - 🇹🇯 TJ 01 33555K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 02 ⚠S23202K 🇨🇳 - NEKO
+  - 🇹🇯 TJ 03 8262K ⚠P - NEKO
+  - 🇹🇯 TJ 04 43662K ⚠P - NEKO
+  - 🇹🇯 TJ 05 ⚠S77149K ⚠P - NEKO
+  - 🇹🇯 TJ 06 8205K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

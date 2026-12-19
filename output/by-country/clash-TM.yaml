@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇲 TM 01 16288K 🇨🇳 - NEKO
+- name: 🇹🇲 TM 01 ⚠S57545K 🇨🇳 - NEKO
   server: 212.60.154.7
   port: 52014
   udp: true
@@ -16,22 +16,22 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇹🇲 TM 02 16924K ⚠P - NEKO
-  server: 212.60.154.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇲 TM 03 14445K ⚠P - NEKO
+  client-fingerprint: chrome
+- name: 🇹🇲 TM 02 ⚠S54874K ⚠P - NEKO
   server: 212.60.154.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇲 TM 04 18065K ⚠P - NEKO
+- name: 🇹🇲 TM 03 8323K ⚠P - NEKO
+  server: 212.60.154.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇲 TM 04 7582K ⚠P - NEKO
   server: 212.60.154.15
   port: 11371
   udp: true
@@ -42,8 +42,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇲 TM 05 16229K ⚠P - NEKO
-  server: 212.60.154.8
+- name: 🇹🇲 TM 05 61880K ⚠P - NEKO
+  server: 212.60.154.17
   port: 1270
   udp: true
   type: vmess
@@ -53,8 +53,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇲 TM 06 17620K ⚠P - NEKO
-  server: 212.60.154.17
+- name: 🇹🇲 TM 06 12469K ⚠P - NEKO
+  server: 212.60.154.8
   port: 1270
   udp: true
   type: vmess
@@ -69,22 +69,22 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇲 TM 01 16288K 🇨🇳 - NEKO
-  - 🇹🇲 TM 02 16924K ⚠P - NEKO
-  - 🇹🇲 TM 03 14445K ⚠P - NEKO
-  - 🇹🇲 TM 04 18065K ⚠P - NEKO
-  - 🇹🇲 TM 05 16229K ⚠P - NEKO
-  - 🇹🇲 TM 06 17620K ⚠P - NEKO
+  - 🇹🇲 TM 01 ⚠S57545K 🇨🇳 - NEKO
+  - 🇹🇲 TM 02 ⚠S54874K ⚠P - NEKO
+  - 🇹🇲 TM 03 8323K ⚠P - NEKO
+  - 🇹🇲 TM 04 7582K ⚠P - NEKO
+  - 🇹🇲 TM 05 61880K ⚠P - NEKO
+  - 🇹🇲 TM 06 12469K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇲 TM 01 16288K 🇨🇳 - NEKO
-  - 🇹🇲 TM 02 16924K ⚠P - NEKO
-  - 🇹🇲 TM 03 14445K ⚠P - NEKO
-  - 🇹🇲 TM 04 18065K ⚠P - NEKO
-  - 🇹🇲 TM 05 16229K ⚠P - NEKO
-  - 🇹🇲 TM 06 17620K ⚠P - NEKO
+  - 🇹🇲 TM 01 ⚠S57545K 🇨🇳 - NEKO
+  - 🇹🇲 TM 02 ⚠S54874K ⚠P - NEKO
+  - 🇹🇲 TM 03 8323K ⚠P - NEKO
+  - 🇹🇲 TM 04 7582K ⚠P - NEKO
+  - 🇹🇲 TM 05 61880K ⚠P - NEKO
+  - 🇹🇲 TM 06 12469K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

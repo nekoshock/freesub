@@ -4,21 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇱 智利 (Chile) 01 9067K ⚠P - NEKO
-  server: 207.210.103.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇱 智利 (Chile) 02 9451K ⚠P - NEKO
+- name: 🇨🇱 智利 (Chile) 01 2071K ⚠P - NEKO
   server: 207.210.103.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇱 智利 (Chile) 03 9707K ⚠P - NEKO
+- name: 🇨🇱 智利 (Chile) 02 2141K ⚠P - NEKO
+  server: 207.210.103.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇱 智利 (Chile) 03 9804K ⚠P - NEKO
   server: 207.210.103.6
   port: 11371
   udp: true
@@ -34,16 +34,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇱 智利 (Chile) 01 9067K ⚠P - NEKO
-  - 🇨🇱 智利 (Chile) 02 9451K ⚠P - NEKO
-  - 🇨🇱 智利 (Chile) 03 9707K ⚠P - NEKO
+  - 🇨🇱 智利 (Chile) 01 2071K ⚠P - NEKO
+  - 🇨🇱 智利 (Chile) 02 2141K ⚠P - NEKO
+  - 🇨🇱 智利 (Chile) 03 9804K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇱 智利 (Chile) 01 9067K ⚠P - NEKO
-  - 🇨🇱 智利 (Chile) 02 9451K ⚠P - NEKO
-  - 🇨🇱 智利 (Chile) 03 9707K ⚠P - NEKO
+  - 🇨🇱 智利 (Chile) 01 2071K ⚠P - NEKO
+  - 🇨🇱 智利 (Chile) 02 2141K ⚠P - NEKO
+  - 🇨🇱 智利 (Chile) 03 9804K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

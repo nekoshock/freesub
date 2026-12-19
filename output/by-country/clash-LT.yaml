@@ -4,20 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 立陶宛 (Lithuania) 01 10122K 🇨🇳 - NEKO
-  server: 87.86.208.7
-  port: 52014
+- name: 🇱🇹 立陶宛 (Lithuania) 01 2187K ⚠P - NEKO
+  server: 87.86.208.9
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 (Lithuania) 02 9631K 🇨🇳 - NEKO
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇱🇹 立陶宛 (Lithuania) 02 10225K 🇨🇳 - NEKO
   server: 87.86.208.16
   port: 52014
   udp: true
@@ -29,22 +23,28 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇱🇹 立陶宛 (Lithuania) 03 1618K ⚠P - NEKO
-  server: 87.86.208.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇱🇹 立陶宛 (Lithuania) 04 1565K ⚠P - NEKO
+  client-fingerprint: chrome
+- name: 🇱🇹 立陶宛 (Lithuania) 03 ⚠S909K ⚠P - NEKO
   server: 87.86.208.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇱🇹 立陶宛 (Lithuania) 05 4556K ⚠P - NEKO
+- name: 🇱🇹 立陶宛 (Lithuania) 04 10931K 🇨🇳 - NEKO
+  server: 87.86.208.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+- name: 🇱🇹 立陶宛 (Lithuania) 05 10341K ⚠P - NEKO
   server: 87.86.208.15
   port: 11371
   udp: true
@@ -55,7 +55,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇹 立陶宛 (Lithuania) 06 10255K ⚠P - NEKO
+- name: 🇱🇹 立陶宛 (Lithuania) 06 10152K ⚠P - NEKO
   server: 87.86.208.8
   port: 1270
   udp: true
@@ -71,22 +71,22 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 立陶宛 (Lithuania) 01 10122K 🇨🇳 - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 02 9631K 🇨🇳 - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 03 1618K ⚠P - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 04 1565K ⚠P - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 05 4556K ⚠P - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 06 10255K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 01 2187K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 02 10225K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 03 ⚠S909K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 04 10931K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 05 10341K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 06 10152K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 立陶宛 (Lithuania) 01 10122K 🇨🇳 - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 02 9631K 🇨🇳 - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 03 1618K ⚠P - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 04 1565K ⚠P - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 05 4556K ⚠P - NEKO
-  - 🇱🇹 立陶宛 (Lithuania) 06 10255K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 01 2187K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 02 10225K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 03 ⚠S909K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 04 10931K 🇨🇳 - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 05 10341K ⚠P - NEKO
+  - 🇱🇹 立陶宛 (Lithuania) 06 10152K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

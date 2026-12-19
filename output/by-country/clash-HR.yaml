@@ -4,14 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇷 克罗地亚 (Croatia) 01 8266K ⚠P - NEKO
+- name: 🇭🇷 克罗地亚 (Croatia) 01 8621K ⚠P - NEKO
   server: 82.47.142.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇷 克罗地亚 (Croatia) 02 8579K 🇨🇳 - NEKO
+- name: 🇭🇷 克罗地亚 (Croatia) 02 9014K 🇨🇳 - NEKO
   server: 82.47.142.16
   port: 52014
   udp: true
@@ -24,7 +24,25 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇷 克罗地亚 (Croatia) 03 8848K 🇨🇳 - NEKO
+- name: 🇭🇷 克罗地亚 (Croatia) 03 8526K ⚠P - NEKO
+  server: 79.127.144.65
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇷 克罗地亚 (Croatia) 04 9491K ⚠P - NEKO
+  server: 82.47.142.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇷 克罗地亚 (Croatia) 05 8611K ⚠P - NEKO
   server: 82.47.142.7
   port: 52014
   udp: true
@@ -36,44 +54,26 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇷 克罗地亚 (Croatia) 04 ⚠S7858K ⚠P - NEKO
-  server: 79.127.144.65
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇷 克罗地亚 (Croatia) 05 8736K ⚠P - NEKO
-  server: 82.47.142.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇷 克罗地亚 (Croatia) 01 8266K ⚠P - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 02 8579K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 03 8848K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 04 ⚠S7858K ⚠P - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 05 8736K ⚠P - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 01 8621K ⚠P - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 02 9014K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 03 8526K ⚠P - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 04 9491K ⚠P - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 05 8611K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇷 克罗地亚 (Croatia) 01 8266K ⚠P - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 02 8579K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 03 8848K 🇨🇳 - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 04 ⚠S7858K ⚠P - NEKO
-  - 🇭🇷 克罗地亚 (Croatia) 05 8736K ⚠P - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 01 8621K ⚠P - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 02 9014K 🇨🇳 - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 03 8526K ⚠P - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 04 9491K ⚠P - NEKO
+  - 🇭🇷 克罗地亚 (Croatia) 05 8611K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

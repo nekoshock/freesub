@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇸 塞尔维亚 (Serbia) 01 10572K 🇨🇳 - NEKO
+- name: 🇷🇸 塞尔维亚 (Serbia) 01 10153K 🇨🇳 - NEKO
   server: 87.86.210.7
   port: 52014
   udp: true
@@ -16,19 +16,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇷🇸 塞尔维亚 (Serbia) 02 10927K ⚠P - NEKO
-  server: 87.86.210.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇷🇸 塞尔维亚 (Serbia) 03 10130K 🇨🇳 - NEKO
+  client-fingerprint: ''
+- name: 🇷🇸 塞尔维亚 (Serbia) 02 9964K 🇨🇳 - NEKO
   server: 87.86.210.16
   port: 52014
   udp: true
@@ -40,22 +29,46 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
+- name: 🇷🇸 塞尔维亚 (Serbia) 03 10231K ⚠P - NEKO
+  server: 87.86.210.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇸 塞尔维亚 (Serbia) 04 10860K ⚠P - NEKO
+  server: 87.86.210.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇸 塞尔维亚 (Serbia) 01 10572K 🇨🇳 - NEKO
-  - 🇷🇸 塞尔维亚 (Serbia) 02 10927K ⚠P - NEKO
-  - 🇷🇸 塞尔维亚 (Serbia) 03 10130K 🇨🇳 - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 01 10153K 🇨🇳 - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 02 9964K 🇨🇳 - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 03 10231K ⚠P - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 04 10860K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇸 塞尔维亚 (Serbia) 01 10572K 🇨🇳 - NEKO
-  - 🇷🇸 塞尔维亚 (Serbia) 02 10927K ⚠P - NEKO
-  - 🇷🇸 塞尔维亚 (Serbia) 03 10130K 🇨🇳 - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 01 10153K 🇨🇳 - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 02 9964K 🇨🇳 - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 03 10231K ⚠P - NEKO
+  - 🇷🇸 塞尔维亚 (Serbia) 04 10860K ⚠P - NEKO
 rules:
 - MATCH,PROXIES

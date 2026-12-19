@@ -4,7 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇩 摩尔多瓦 (Moldova) 01 10692K 🇨🇳 - NEKO
+- name: 🇲🇩 摩尔多瓦 (Moldova) 01 10502K ⚠P - NEKO
+  server: 158.173.196.82
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇩 摩尔多瓦 (Moldova) 02 9836K ⚠P - NEKO
+  server: 158.173.196.73
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇩 摩尔多瓦 (Moldova) 03 10570K ⚠P - NEKO
+  server: 158.173.196.72
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇩 摩尔多瓦 (Moldova) 04 15383K 🇨🇳 - NEKO
   server: 158.173.196.71
   port: 52014
   udp: true
@@ -16,8 +41,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇲🇩 摩尔多瓦 (Moldova) 02 10345K 🇨🇳 - NEKO
+  client-fingerprint: ''
+- name: 🇲🇩 摩尔多瓦 (Moldova) 05 10402K 🇨🇳 - NEKO
   server: 158.173.196.80
   port: 52014
   udp: true
@@ -30,50 +55,25 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇲🇩 摩尔多瓦 (Moldova) 03 10510K ⚠P - NEKO
-  server: 158.173.196.82
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇩 摩尔多瓦 (Moldova) 04 10644K ⚠P - NEKO
-  server: 158.173.196.72
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇩 摩尔多瓦 (Moldova) 05 10270K ⚠P - NEKO
-  server: 158.173.196.73
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇩 摩尔多瓦 (Moldova) 01 10692K 🇨🇳 - NEKO
-  - 🇲🇩 摩尔多瓦 (Moldova) 02 10345K 🇨🇳 - NEKO
-  - 🇲🇩 摩尔多瓦 (Moldova) 03 10510K ⚠P - NEKO
-  - 🇲🇩 摩尔多瓦 (Moldova) 04 10644K ⚠P - NEKO
-  - 🇲🇩 摩尔多瓦 (Moldova) 05 10270K ⚠P - NEKO
+  - 🇲🇩 摩尔多瓦 (Moldova) 01 10502K ⚠P - NEKO
+  - 🇲🇩 摩尔多瓦 (Moldova) 02 9836K ⚠P - NEKO
+  - 🇲🇩 摩尔多瓦 (Moldova) 03 10570K ⚠P - NEKO
+  - 🇲🇩 摩尔多瓦 (Moldova) 04 15383K 🇨🇳 - NEKO
+  - 🇲🇩 摩尔多瓦 (Moldova) 05 10402K 🇨🇳 - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇩 摩尔多瓦 (Moldova) 01 10692K 🇨🇳 - NEKO
-  - 🇲🇩 摩尔多瓦 (Moldova) 02 10345K 🇨🇳 - NEKO
-  - 🇲🇩 摩尔多瓦 (Moldova) 03 10510K ⚠P - NEKO
-  - 🇲🇩 摩尔多瓦 (Moldova) 04 10644K ⚠P - NEKO
-  - 🇲🇩 摩尔多瓦 (Moldova) 05 10270K ⚠P - NEKO
+  - 🇲🇩 摩尔多瓦 (Moldova) 01 10502K ⚠P - NEKO
+  - 🇲🇩 摩尔多瓦 (Moldova) 02 9836K ⚠P - NEKO
+  - 🇲🇩 摩尔多瓦 (Moldova) 03 10570K ⚠P - NEKO
+  - 🇲🇩 摩尔多瓦 (Moldova) 04 15383K 🇨🇳 - NEKO
+  - 🇲🇩 摩尔多瓦 (Moldova) 05 10402K 🇨🇳 - NEKO
 rules:
 - MATCH,PROXIES

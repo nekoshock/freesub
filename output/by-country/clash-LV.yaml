@@ -4,7 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇻 拉脱维亚 (Latvia) 01 6517K 🇨🇳 - NEKO
+- name: 🇱🇻 拉脱维亚 (Latvia) 01 9926K 🇨🇳 - NEKO
+  server: 87.82.206.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇱🇻 拉脱维亚 (Latvia) 02 9391K 🇨🇳 - NEKO
   server: 87.82.206.7
   port: 52014
   udp: true
@@ -17,27 +30,14 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: ''
-- name: 🇱🇻 拉脱维亚 (Latvia) 02 4688K 🇨🇳 - NEKO
-  server: 87.82.206.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇱🇻 拉脱维亚 (Latvia) 03 10652K ⚠P - NEKO
+- name: 🇱🇻 拉脱维亚 (Latvia) 03 9822K ⚠P - NEKO
   server: 87.82.206.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇱🇻 拉脱维亚 (Latvia) 04 10745K ⚠P - NEKO
+- name: 🇱🇻 拉脱维亚 (Latvia) 04 10943K ⚠P - NEKO
   server: 87.82.206.17
   port: 1270
   udp: true
@@ -48,7 +48,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 05 10684K ⚠P - NEKO
+- name: 🇱🇻 拉脱维亚 (Latvia) 05 11232K ⚠P - NEKO
   server: 87.82.206.6
   port: 11371
   udp: true
@@ -59,7 +59,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 06 10424K ⚠P - NEKO
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 10567K ⚠P - NEKO
   server: 87.82.206.15
   port: 11371
   udp: true
@@ -70,7 +70,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 07 11150K ⚠P - NEKO
+- name: 🇱🇻 拉脱维亚 (Latvia) 07 10862K ⚠P - NEKO
   server: 87.82.206.8
   port: 1270
   udp: true
@@ -81,7 +81,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 08 6673K ⚠P⚠U - NEKO
+- name: 🇱🇻 拉脱维亚 (Latvia) 08 7083K ⚠P⚠U - NEKO
   server: 104.165.205.42
   port: 8443
   udp: true
@@ -89,45 +89,31 @@ proxies:
   password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
   sni: speedtestmark.com
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 09 1902K 🇨🇳 - NEKO
-  server: 82.24.145.222
-  port: 443
-  udp: true
-  type: vless
-  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
-  tls: true
-  reality-opts:
-    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
-    short-id: 0b33dbeefa773325
-  servername: e842det.lv1.hopnode.icu
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇻 拉脱维亚 (Latvia) 01 6517K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 02 4688K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 03 10652K ⚠P - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 04 10745K ⚠P - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 05 10684K ⚠P - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 06 10424K ⚠P - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 07 11150K ⚠P - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 08 6673K ⚠P⚠U - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 09 1902K 🇨🇳 - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 01 9926K 🇨🇳 - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 02 9391K 🇨🇳 - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 03 9822K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 04 10943K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 05 11232K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 06 10567K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 07 10862K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 08 7083K ⚠P⚠U - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇻 拉脱维亚 (Latvia) 01 6517K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 02 4688K 🇨🇳 - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 03 10652K ⚠P - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 04 10745K ⚠P - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 05 10684K ⚠P - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 06 10424K ⚠P - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 07 11150K ⚠P - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 08 6673K ⚠P⚠U - NEKO
-  - 🇱🇻 拉脱维亚 (Latvia) 09 1902K 🇨🇳 - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 01 9926K 🇨🇳 - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 02 9391K 🇨🇳 - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 03 9822K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 04 10943K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 05 11232K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 06 10567K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 07 10862K ⚠P - NEKO
+  - 🇱🇻 拉脱维亚 (Latvia) 08 7083K ⚠P⚠U - NEKO
 rules:
 - MATCH,PROXIES

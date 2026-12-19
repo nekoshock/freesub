@@ -4,21 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇿 新西兰 (New Zealand) 01 10819K ⚠P - NEKO
+- name: 🇳🇿 新西兰 (New Zealand) 01 10749K ⚠P - NEKO
   server: 151.241.36.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇿 新西兰 (New Zealand) 02 11089K ⚠P - NEKO
-  server: 151.241.36.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇿 新西兰 (New Zealand) 03 11079K ⚠P - NEKO
+- name: 🇳🇿 新西兰 (New Zealand) 02 11041K ⚠P - NEKO
   server: 151.241.36.15
   port: 11371
   udp: true
@@ -29,7 +22,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇿 新西兰 (New Zealand) 04 4870K ⚠P - NEKO
+- name: 🇳🇿 新西兰 (New Zealand) 03 10923K ⚠P - NEKO
+  server: 151.241.36.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇿 新西兰 (New Zealand) 04 10230K ⚠P - NEKO
   server: 62.93.164.113
   port: 1270
   udp: true
@@ -45,18 +45,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇳🇿 新西兰 (New Zealand) 01 10819K ⚠P - NEKO
-  - 🇳🇿 新西兰 (New Zealand) 02 11089K ⚠P - NEKO
-  - 🇳🇿 新西兰 (New Zealand) 03 11079K ⚠P - NEKO
-  - 🇳🇿 新西兰 (New Zealand) 04 4870K ⚠P - NEKO
+  - 🇳🇿 新西兰 (New Zealand) 01 10749K ⚠P - NEKO
+  - 🇳🇿 新西兰 (New Zealand) 02 11041K ⚠P - NEKO
+  - 🇳🇿 新西兰 (New Zealand) 03 10923K ⚠P - NEKO
+  - 🇳🇿 新西兰 (New Zealand) 04 10230K ⚠P - NEKO
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇿 新西兰 (New Zealand) 01 10819K ⚠P - NEKO
-  - 🇳🇿 新西兰 (New Zealand) 02 11089K ⚠P - NEKO
-  - 🇳🇿 新西兰 (New Zealand) 03 11079K ⚠P - NEKO
-  - 🇳🇿 新西兰 (New Zealand) 04 4870K ⚠P - NEKO
+  - 🇳🇿 新西兰 (New Zealand) 01 10749K ⚠P - NEKO
+  - 🇳🇿 新西兰 (New Zealand) 02 11041K ⚠P - NEKO
+  - 🇳🇿 新西兰 (New Zealand) 03 10923K ⚠P - NEKO
+  - 🇳🇿 新西兰 (New Zealand) 04 10230K ⚠P - NEKO
 rules:
 - MATCH,PROXIES
